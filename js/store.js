@@ -5,7 +5,7 @@
   var DB_NAME = 'kelime-kartlari';
   var DB_VERSION = 1;
   var APP_ID = 'kelime-kartlari';
-  var DEFAULT_SETTINGS = { sessionSize: 10, newPerDay: 5, unlimitedNew: true, direction: 'en-tr' };
+  var DEFAULT_SETTINGS = { sessionSize: 10, newPerDay: 5, unlimitedNew: true, newSource: 'mix', direction: 'en-tr' };
 
   /* ---------- Yardımcılar ---------- */
 
@@ -286,6 +286,7 @@
       if (+s.sessionSize >= 1 && +s.sessionSize <= 100) settings.sessionSize = +s.sessionSize;
       if (+s.newPerDay >= 0 && +s.newPerDay <= 100) settings.newPerDay = +s.newPerDay;
       if (typeof s.unlimitedNew === 'boolean') settings.unlimitedNew = s.unlimitedNew;
+      if (['mix', 'daily', 'work', 'A1', 'A2', 'B1', 'claude'].indexOf(s.newSource) >= 0) settings.newSource = s.newSource;
       if (s.direction === 'tr-en' || s.direction === 'en-tr') settings.direction = s.direction;
     }
     return { errors: errors, cards: cards, settings: settings, drill: cleanDrill(data.drill) };

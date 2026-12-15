@@ -121,6 +121,44 @@
     return cards.filter(function (c) { return c.srs && c.srs.firstSeenDay === today; }).length;
   }
 
+  /* Yeni kelime kaynağı: kartın Excel sayfası / Claude etiketi */
+  function sourceOf(card) {
+    var u = (card.units && card.units[0]) || '';
+    if (/^Mesleki/.test(u)) return 'work';
+    if (/^Claude/.test(u)) return (card.tags || []).indexOf('iş') >= 0 ? 'work' : 'claude';
+    var m = /^(A1|A2|B1|B2)\b/.exec(u);
+    if (m) return m[1];
+    var tags = card.tags || [];
+    if (tags.indexOf('iş') >= 0) return 'work';
+    for (var i = 0; i < tags.length; i++) if (/^(A1|A2|B1|B2)$/.test(tags[i])) return tags[i];
+    return 'other';
+  }
+
+  /* Karışık sıra: A1, A2, B1 ikişer, Mesleki ve Claude birer pay (iş İngilizcesi ~%12).
+   * Her kaynağın kendi içindeki sırası (dosya sırası) korunur. */
+  var MIX = ['A1', 'A2', 'B1', 'work', 'A1', 'A2', 'B1', 'claude', 'B2', 'other'];
+  function orderNew(cards, source) {
+    if (source && source !== 'mix') {
+      return cards.filter(function (c) {
+        var s = sourceOf(c);
+        if (source === 'daily') return s !== 'work' && (c.tags || []).indexOf('iş') < 0;
+        return s === source;
+      });
+    }
+    var groups = {};
+    cards.forEach(function (c) { var s = sourceOf(c); (groups[s] = groups[s] || []).push(c); });
+    var out = [], idx = {}, left = cards.length;
+    while (left > 0) {
+      var took = false;
+      for (var i = 0; i < MIX.length; i++) {
+        var g = groups[MIX[i]], k = idx[MIX[i]] || 0;
+        if (g && k < g.length) { out.push(g[k]); idx[MIX[i]] = k + 1; left--; took = true; }
+      }
+      if (!took) break;
+    }
+    return out;
+  }
+
   /* Bugünün planı: gecikmiş + zamanı gelen tekrarlar ve izin verilen yeni kart sayısı. */
   function plan(cards, settings, today, tag) {
     var pool = cards.filter(function (c) { return hasContent(c) && hasTag(c, tag); });
@@ -129,9 +167,9 @@
         return (a.srs.due < b.srs.due ? -1 : a.srs.due > b.srs.due ? 1 : 0) ||
           ((a.srs.lastReviewDay || '') < (b.srs.lastReviewDay || '') ? -1 : 1);
       });
-    var newCards = pool.filter(isNew).sort(function (a, b) {
+    var newCards = orderNew(pool.filter(isNew).sort(function (a, b) {
       return (a.order || 0) - (b.order || 0) || (a.createdAt || 0) - (b.createdAt || 0);
-    });
+    }), settings.newSource || 'mix');
     var size = settings.sessionSize;
     var unlimited = settings.unlimitedNew !== false;
     var newLeft, newAllowed, dueInSession;
@@ -209,7 +247,7 @@
     dayStr: dayStr, addDays: addDays, diffDays: diffDays,
     newState: newState, rate: rate, hasContent: hasContent,
     isDue: isDue, isNew: isNew, isWeak: isWeak, hasTag: hasTag,
-    plan: plan, buildQueue: buildQueue, requeue: requeue, introducedToday: introducedToday
+    plan: plan, buildQueue: buildQueue, sourceOf: sourceOf, orderNew: orderNew, requeue: requeue, introducedToday: introducedToday
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.SRS = api;

@@ -109,6 +109,7 @@
     var weak = S.cards.filter(function (c) { return SRS.hasContent(c) && SRS.hasTag(c, tag) && SRS.isWeak(c); }).length;
     $('#weak-count').textContent = weak;
     $$('input[name=dir]').forEach(function (r) { r.checked = r.value === S.settings.direction; });
+    $('#new-source').value = S.settings.newSource || 'mix';
 
     var mode = currentMode();
     var btn = $('#btn-start'), msg = $('#home-msg'), extra = $('#btn-extra');
@@ -839,6 +840,10 @@
     });
     $$('input[name=mode]').forEach(function (r) { r.addEventListener('change', renderHome); });
     $('#study-tag').addEventListener('change', renderHome);
+    $('#new-source').addEventListener('change', function (e) {
+      S.settings.newSource = e.target.value;
+      Store.setMeta('settings', S.settings).then(renderHome).catch(showError);
+    });
     $$('input[name=dir]').forEach(function (r) {
       r.addEventListener('change', function () {
         S.settings.direction = r.value;
@@ -977,7 +982,7 @@
   }
 
   /* Sürüm kontrolü: sunucuda daha yeni sürüm varsa yenileme önerir (tarayıcı önbelleği eski kodu tutabilir). */
-  var APP_VERSION = '1.4';
+  var APP_VERSION = '1.5';
   function checkVersion() {
     if (!window.fetch || location.protocol === 'file:') return;
     fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
