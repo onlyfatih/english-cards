@@ -202,3 +202,9 @@ dialog h2 { margin-top: 0; }
 }
 .toast .link { color: var(--bg); }
 @media (min-width: 760px) { .toast { bottom: 24px; } }
+
+/* Ünite / sayfa etiketleri */
+.card-units, .word-item .units { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; margin: 6px 0 0; }
+.word-item .units { justify-content: flex-start; margin-top: 4px; }
+.unit { font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--border); color: var(--muted); white-space: nowrap; }
+.unit.claude { color: var(--primary); border-color: currentColor; }

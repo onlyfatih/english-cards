@@ -40,7 +40,7 @@ Yayın adresi: https://onlyfatih.github.io/english-cards/
 
 Yeni kelimeler dosyadaki sırayla gelir. Önce `is-ingilizcesi.json`, sonra diğerlerini yüklemeni öneririm. Aynı dosyayı tekrar yüklemek kopya oluşturmaz.
 
-JSON biçimi (yalnızca `word` zorunlu):
+JSON biçimi (yalnızca `word` zorunlu; `units` Excel ünitesini gösterir, ör. `"A1 · Ünite 3"`, `"Mesleki İngilizce · Daily"`, Claude'un eklediği kelimelerde `"Claude · B1"`):
 
 ```json
 [

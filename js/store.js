@@ -57,6 +57,7 @@
         exampleTr: clean(o.exampleTr),
         note: clean(o.note),
         tags: cleanTags(o.tags),
+        units: cleanTags(o.units),
         createdAt: now,
         updatedAt: now,
         order: now,
@@ -212,6 +213,8 @@
         });
         var merged = cleanTags((target.tags || []).concat(c.tags));
         if (merged.length !== (target.tags || []).length) { target.tags = merged; changed = true; }
+        var mu = cleanTags((target.units || []).concat(c.units || []));
+        if (mu.length !== (target.units || []).length) { target.units = mu; changed = true; }
         if (changed && !isNewOne) { target.updatedAt = Date.now(); updMap[target.id] = target; byKey[k] = target; }
         if (!changed) dup++;
         return;
@@ -262,7 +265,7 @@
       cards.push({
         id: c.id, word: clean(c.word), meaning: clean(c.meaning), pos: clean(c.pos), ipa: clean(c.ipa),
         example: clean(c.example), exampleTr: clean(c.exampleTr), note: clean(c.note),
-        tags: cleanTags(c.tags || []), createdAt: +c.createdAt || Date.now(), updatedAt: +c.updatedAt || 0,
+        tags: cleanTags(c.tags || []), units: cleanTags(c.units || []), createdAt: +c.createdAt || Date.now(), updatedAt: +c.updatedAt || 0,
         order: +c.order || +c.createdAt || 0, srs: c.srs || null
       });
     });

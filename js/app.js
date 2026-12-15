@@ -189,6 +189,7 @@
       (enFirst ? ' · Türkçesi ne?' : ' · İngilizcesi ne?');
     $('#card-q').textContent = enFirst ? c.word : (c.meaning || 'İçerik eksik');
     $('#card-q-sub').textContent = c.pos || '';
+    $('#card-units').innerHTML = unitChips(c);
     $('#card-a').textContent = enFirst ? (c.meaning || '') : c.word;
     $('#card-a-sub').textContent = c.ipa || '';
     var ex = '';
@@ -283,6 +284,13 @@
     show('done');
   }
 
+  /* Excel'deki ünite / sayfa etiketleri (A1 · Ünite 3, Mesleki İngilizce · Daily, Claude · B1) */
+  function unitChips(c) {
+    return (c.units || []).map(function (u) {
+      return '<span class="unit' + (/^Claude\b/.test(u) ? ' claude' : '') + '">' + esc(u) + '</span>';
+    }).join('');
+  }
+
   /* ---------- KELİMELERİM ---------- */
   function matches(c, q, st, tag, d) {
     if (tag && !SRS.hasTag(c, tag)) return false;
@@ -293,7 +301,7 @@
       else if (statusOf(c) !== st) return false;
     }
     if (q) {
-      var hay = (c.word + ' ' + c.meaning + ' ' + c.example + ' ' + c.exampleTr + ' ' + (c.tags || []).join(' ')).toLocaleLowerCase('tr');
+      var hay = (c.word + ' ' + c.meaning + ' ' + c.example + ' ' + c.exampleTr + ' ' + (c.tags || []).join(' ') + ' ' + (c.units || []).join(' ')).toLocaleLowerCase('tr');
       if (hay.indexOf(q) < 0) return false;
     }
     return true;
@@ -310,7 +318,9 @@
       var stt = statusOf(c);
       var m = c.meaning ? '<span class="m">' + esc(c.meaning) + '</span>' : '<span class="m miss">İçerik eksik</span>';
       return '<li><button class="word-item" data-id="' + esc(c.id) + '"><span><span class="w" lang="en">' + esc(c.word) +
-        '</span>' + m + '</span><span class="badge ' + stt + '">' + STATUS_TR[stt] + '</span></button></li>';
+        '</span>' + m +
+        (c.units && c.units.length ? '<span class="units">' + unitChips(c) + '</span>' : '') +
+        '</span><span class="badge ' + stt + '">' + STATUS_TR[stt] + '</span></button></li>';
     }).join('');
     $('#btn-more').hidden = list.length <= S.listLimit;
   }
@@ -556,13 +566,26 @@
     });
   }
 
-  function seedIfNeeded() {
-    return Store.getMeta('seedFull').then(function (done) {
+  /* Eski kartlara ünite etiketlerini bir kez ekler; yeni kart eklemez. */
+  function addUnitsIfNeeded() {
+    return Store.getMeta('unitsAdded').then(function (done) {
       if (done) return;
       return fetchFullList().then(function (records) {
         var plan = Store.planImport(S.cards, records);
+        return Store.putCards(plan.update).then(function () {
+          return Store.setMeta('unitsAdded', true);
+        }).then(function () { if (plan.update.length) return loadAll(); });
+      }, function () {});
+    });
+  }
+
+  function seedIfNeeded() {
+    return Store.getMeta('seedFull').then(function (done) {
+      if (done) return addUnitsIfNeeded();
+      return fetchFullList().then(function (records) {
+        var plan = Store.planImport(S.cards, records);
         return Store.putCards(plan.add.concat(plan.update)).then(function () {
-          return Promise.all([Store.setMeta('seedFull', true), Store.setMeta('seeded', true)]);
+          return Promise.all([Store.setMeta('seedFull', true), Store.setMeta('seeded', true), Store.setMeta('unitsAdded', true)]);
         }).then(loadAll);
       }, function (err) {
         console.warn('Kelime listesi yüklenemedi, örnek kartlar kullanılacak:', err);

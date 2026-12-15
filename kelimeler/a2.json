@@ -10,7 +10,10 @@
    "günlük"
   ],
   "ipa": "/ˈfluːənt/",
-  "note": "be fluent in + dil"
+  "note": "be fluent in + dil",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "typical",
@@ -22,7 +25,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtɪpɪkl/"
+  "ipa": "/ˈtɪpɪkl/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "unemployed",
@@ -34,7 +40,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌʌnɪmˈplɔɪd/"
+  "ipa": "/ˌʌnɪmˈplɔɪd/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "cereal",
@@ -46,7 +55,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɪəriəl/"
+  "ipa": "/ˈsɪəriəl/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "free",
@@ -58,7 +70,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/friː/"
+  "ipa": "/friː/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "reply",
@@ -71,7 +86,10 @@
    "günlük"
   ],
   "ipa": "/rɪˈplaɪ/",
-  "note": "reply to + kişi/mesaj"
+  "note": "reply to + kişi/mesaj",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "seal",
@@ -83,7 +101,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/siːl/"
+  "ipa": "/siːl/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "sleeping bag",
@@ -95,7 +116,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsliːpɪŋ bæɡ/"
+  "ipa": "/ˈsliːpɪŋ bæɡ/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "earn",
@@ -107,7 +131,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɜːn/"
+  "ipa": "/ɜːn/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "inside",
@@ -119,7 +146,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌɪnˈsaɪd/"
+  "ipa": "/ˌɪnˈsaɪd/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "journalist",
@@ -131,7 +161,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdʒɜːnəlɪst/"
+  "ipa": "/ˈdʒɜːnəlɪst/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "lonely",
@@ -143,7 +176,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈləʊnli/"
+  "ipa": "/ˈləʊnli/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "lookout",
@@ -155,7 +191,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈlʊkaʊt/"
+  "ipa": "/ˈlʊkaʊt/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "place of work",
@@ -167,7 +206,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌpleɪs əv ˈwɜːk/"
+  "ipa": "/ˌpleɪs əv ˈwɜːk/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "retired",
@@ -179,7 +221,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/rɪˈtaɪəd/"
+  "ipa": "/rɪˈtaɪəd/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "well-paid",
@@ -191,7 +236,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/wel ˈpeɪd/"
+  "ipa": "/wel ˈpeɪd/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "work freelance",
@@ -203,7 +251,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/wɜːk ˈfriːlɑːns/"
+  "ipa": "/wɜːk ˈfriːlɑːns/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "work long hours",
@@ -215,7 +266,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/wɜːk lɒŋ ˈaʊəz/"
+  "ipa": "/wɜːk lɒŋ ˈaʊəz/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "above",
@@ -227,7 +281,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/əˈbʌv/"
+  "ipa": "/əˈbʌv/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "armchair",
@@ -239,7 +296,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɑːmtʃeə(r)/"
+  "ipa": "/ˈɑːmtʃeə(r)/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "behind",
@@ -251,7 +311,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bɪˈhaɪnd/"
+  "ipa": "/bɪˈhaɪnd/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "booking form",
@@ -263,7 +326,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbʊkɪŋ fɔːm/"
+  "ipa": "/ˈbʊkɪŋ fɔːm/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "campsite",
@@ -275,7 +341,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkæmpsaɪt/"
+  "ipa": "/ˈkæmpsaɪt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "cooker",
@@ -287,7 +356,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkʊkə(r)/"
+  "ipa": "/ˈkʊkə(r)/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "dishwasher",
@@ -299,7 +371,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdɪʃwɒʃə(r)/"
+  "ipa": "/ˈdɪʃwɒʃə(r)/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "furniture",
@@ -311,7 +386,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfɜːnɪtʃə(r)/"
+  "ipa": "/ˈfɜːnɪtʃə(r)/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "messy",
@@ -323,7 +401,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmesi/"
+  "ipa": "/ˈmesi/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "mine",
@@ -335,7 +416,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/maɪn/"
+  "ipa": "/maɪn/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "organized",
@@ -347,7 +431,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɔːɡənaɪzd/"
+  "ipa": "/ˈɔːɡənaɪzd/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "scarf",
@@ -359,7 +446,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/skɑːf/"
+  "ipa": "/skɑːf/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "shelf",
@@ -371,7 +461,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ʃelf/"
+  "ipa": "/ʃelf/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "sink",
@@ -383,7 +476,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/sɪŋk/"
+  "ipa": "/sɪŋk/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "tidy",
@@ -395,7 +491,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtaɪdi/"
+  "ipa": "/ˈtaɪdi/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "butcher's",
@@ -407,7 +506,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbʊtʃəz/"
+  "ipa": "/ˈbʊtʃəz/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "button",
@@ -419,7 +521,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbʌtn/"
+  "ipa": "/ˈbʌtn/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "coat",
@@ -431,7 +536,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kəʊt/"
+  "ipa": "/kəʊt/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "disappointed",
@@ -443,7 +551,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌdɪsəˈpɔɪntɪd/"
+  "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "newsagent's",
@@ -455,7 +566,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈnjuːzeɪdʒənts/"
+  "ipa": "/ˈnjuːzeɪdʒənts/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "postcard",
@@ -467,7 +581,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpəʊstkɑːd/"
+  "ipa": "/ˈpəʊstkɑːd/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "tie",
@@ -479,7 +596,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/taɪ/"
+  "ipa": "/taɪ/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "vending machine",
@@ -491,7 +611,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈvendɪŋ məˌʃiːn/"
+  "ipa": "/ˈvendɪŋ məˌʃiːn/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "virtual",
@@ -503,7 +626,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈvɜːtʃuəl/"
+  "ipa": "/ˈvɜːtʃuəl/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "worth",
@@ -516,7 +642,10 @@
    "günlük"
   ],
   "ipa": "/wɜːθ/",
-  "note": "be worth + tutar veya fiil-ing"
+  "note": "be worth + tutar veya fiil-ing",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "decide",
@@ -528,7 +657,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/dɪˈsaɪd/"
+  "ipa": "/dɪˈsaɪd/",
+  "units": [
+   "A2 · Ünite 6",
+   "B1 · Ünite 5"
+  ]
  },
  {
   "word": "label",
@@ -540,7 +673,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈleɪbl/"
+  "ipa": "/ˈleɪbl/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "notice",
@@ -552,7 +688,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈnəʊtɪs/"
+  "ipa": "/ˈnəʊtɪs/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "post",
@@ -564,7 +703,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/pəʊst/"
+  "ipa": "/pəʊst/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "quite",
@@ -576,7 +718,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kwaɪt/"
+  "ipa": "/kwaɪt/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "receive",
@@ -588,7 +733,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/rɪˈsiːv/"
+  "ipa": "/rɪˈsiːv/",
+  "units": [
+   "A2 · Ünite 6",
+   "B1 · Ünite 4"
+  ]
  },
  {
   "word": "sculpture",
@@ -600,7 +749,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈskʌlptʃə(r)/"
+  "ipa": "/ˈskʌlptʃə(r)/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "shout",
@@ -612,7 +764,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ʃaʊt/"
+  "ipa": "/ʃaʊt/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "ban",
@@ -624,7 +779,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bæn/"
+  "ipa": "/bæn/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "borrow",
@@ -637,7 +795,10 @@
    "günlük"
   ],
   "ipa": "/ˈbɒrəʊ/",
-  "note": "borrow something from someone"
+  "note": "borrow something from someone",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "bring",
@@ -649,7 +810,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/brɪŋ/"
+  "ipa": "/brɪŋ/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "bucket",
@@ -661,7 +825,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbʌkɪt/"
+  "ipa": "/ˈbʌkɪt/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "gadget",
@@ -673,7 +840,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɡædʒɪt/"
+  "ipa": "/ˈɡædʒɪt/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "habit",
@@ -685,7 +855,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhæbɪt/"
+  "ipa": "/ˈhæbɪt/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "jog",
@@ -697,7 +870,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/dʒɒɡ/"
+  "ipa": "/dʒɒɡ/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "lend",
@@ -710,7 +886,10 @@
    "günlük"
   ],
   "ipa": "/lend/",
-  "note": "lend something to someone"
+  "note": "lend something to someone",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "lightning",
@@ -722,7 +901,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈlaɪtnɪŋ/"
+  "ipa": "/ˈlaɪtnɪŋ/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "mayor",
@@ -734,7 +916,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/meə(r)/"
+  "ipa": "/meə(r)/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "opinion",
@@ -746,7 +931,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/əˈpɪnjən/"
+  "ipa": "/əˈpɪnjən/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "paper clip",
@@ -758,7 +946,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpeɪpə klɪp/"
+  "ipa": "/ˈpeɪpə klɪp/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "progress",
@@ -770,7 +961,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈprəʊɡres/"
+  "ipa": "/ˈprəʊɡres/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "reduce",
@@ -782,7 +976,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/rɪˈdjuːs/"
+  "ipa": "/rɪˈdjuːs/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "subtitle",
@@ -794,7 +991,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsʌbtaɪtl/"
+  "ipa": "/ˈsʌbtaɪtl/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "thunderstorm",
@@ -806,7 +1006,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈθʌndəstɔːm/"
+  "ipa": "/ˈθʌndəstɔːm/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "air-conditioned",
@@ -818,7 +1021,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈeə kənˌdɪʃnd/"
+  "ipa": "/ˈeə kənˌdɪʃnd/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "city break",
@@ -830,7 +1036,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɪti ˌbreɪk/"
+  "ipa": "/ˈsɪti ˌbreɪk/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "countryside",
@@ -842,7 +1051,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkʌntrisaɪd/"
+  "ipa": "/ˈkʌntrisaɪd/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "get around",
@@ -855,7 +1067,10 @@
    "günlük"
   ],
   "ipa": "/ɡet əˈraʊnd/",
-  "note": "Bir şehir veya bölgede ulaşım sağlamak."
+  "note": "Bir şehir veya bölgede ulaşım sağlamak.",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "guest house",
@@ -867,7 +1082,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɡest haʊs/"
+  "ipa": "/ˈɡest haʊs/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "helmet",
@@ -879,7 +1097,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhelmɪt/"
+  "ipa": "/ˈhelmɪt/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "lie",
@@ -891,7 +1112,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/laɪ/"
+  "ipa": "/laɪ/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "queue",
@@ -903,7 +1127,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kjuː/"
+  "ipa": "/kjuː/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "ruins",
@@ -915,7 +1142,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈruːɪnz/"
+  "ipa": "/ˈruːɪnz/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "sightseeing",
@@ -927,7 +1157,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsaɪtsiːɪŋ/"
+  "ipa": "/ˈsaɪtsiːɪŋ/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "chop",
@@ -939,7 +1172,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/tʃɒp/"
+  "ipa": "/tʃɒp/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "food processor",
@@ -951,7 +1187,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfuːd ˌprəʊsesə(r)/"
+  "ipa": "/ˈfuːd ˌprəʊsesə(r)/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "fork",
@@ -963,7 +1202,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fɔːk/"
+  "ipa": "/fɔːk/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "fry",
@@ -975,7 +1217,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fraɪ/"
+  "ipa": "/fraɪ/",
+  "units": [
+   "A2 · Ünite 9",
+   "B1 · Ünite 10"
+  ]
  },
  {
   "word": "frying pan",
@@ -987,7 +1233,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfraɪɪŋ pæn/"
+  "ipa": "/ˈfraɪɪŋ pæn/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "ingredient",
@@ -999,7 +1248,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɪnˈɡriːdiənt/"
+  "ipa": "/ɪnˈɡriːdiənt/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "jam",
@@ -1011,7 +1263,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/dʒæm/"
+  "ipa": "/dʒæm/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "main course",
@@ -1023,7 +1278,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmeɪn kɔːs/"
+  "ipa": "/ˈmeɪn kɔːs/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "oven",
@@ -1035,7 +1293,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈʌvn/"
+  "ipa": "/ˈʌvn/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "plate",
@@ -1047,7 +1308,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/pleɪt/"
+  "ipa": "/pleɪt/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "ready-made",
@@ -1059,7 +1323,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌredi ˈmeɪd/"
+  "ipa": "/ˌredi ˈmeɪd/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "roast",
@@ -1071,7 +1338,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/rəʊst/"
+  "ipa": "/rəʊst/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "rooftop",
@@ -1083,7 +1353,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈruːftɒp/"
+  "ipa": "/ˈruːftɒp/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "saucepan",
@@ -1095,7 +1368,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɔːspən/"
+  "ipa": "/ˈsɔːspən/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "spoon",
@@ -1107,7 +1383,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/spuːn/"
+  "ipa": "/spuːn/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "starter",
@@ -1119,7 +1398,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈstɑːtə(r)/"
+  "ipa": "/ˈstɑːtə(r)/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "survey",
@@ -1131,7 +1413,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɜːveɪ/"
+  "ipa": "/ˈsɜːveɪ/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "blow",
@@ -1143,7 +1428,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bləʊ/"
+  "ipa": "/bləʊ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "climate",
@@ -1155,7 +1443,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈklaɪmət/"
+  "ipa": "/ˈklaɪmət/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "coast",
@@ -1167,7 +1458,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kəʊst/"
+  "ipa": "/kəʊst/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "compass",
@@ -1179,7 +1473,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkʌmpəs/"
+  "ipa": "/ˈkʌmpəs/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "first-aid kit",
@@ -1191,7 +1488,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fɜːst ˈeɪd kɪt/"
+  "ipa": "/fɜːst ˈeɪd kɪt/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "foggy",
@@ -1203,7 +1503,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfɒɡi/"
+  "ipa": "/ˈfɒɡi/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "jungle",
@@ -1215,7 +1518,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdʒʌŋɡl/"
+  "ipa": "/ˈdʒʌŋɡl/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "mild",
@@ -1227,7 +1533,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/maɪld/"
+  "ipa": "/maɪld/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "oasis",
@@ -1239,7 +1548,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/əʊˈeɪsɪs/"
+  "ipa": "/əʊˈeɪsɪs/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "stove",
@@ -1251,7 +1563,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/stəʊv/"
+  "ipa": "/stəʊv/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "survival",
@@ -1263,7 +1578,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/səˈvaɪvl/"
+  "ipa": "/səˈvaɪvl/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "tent",
@@ -1275,7 +1593,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/tent/"
+  "ipa": "/tent/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "thunder",
@@ -1287,7 +1608,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈθʌndə(r)/"
+  "ipa": "/ˈθʌndə(r)/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "torch",
@@ -1299,7 +1623,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/tɔːtʃ/"
+  "ipa": "/tɔːtʃ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "windy",
@@ -1311,7 +1638,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwɪndi/"
+  "ipa": "/ˈwɪndi/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "annually",
@@ -1323,7 +1653,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈænjuəli/"
+  "ipa": "/ˈænjuəli/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "award",
@@ -1335,7 +1668,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/əˈwɔːd/"
+  "ipa": "/əˈwɔːd/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "awful",
@@ -1347,7 +1683,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɔːfl/"
+  "ipa": "/ˈɔːfl/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "bark",
@@ -1359,7 +1698,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bɑːk/"
+  "ipa": "/bɑːk/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "brilliant",
@@ -1371,7 +1713,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbrɪliənt/"
+  "ipa": "/ˈbrɪliənt/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "common",
@@ -1383,7 +1728,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɒmən/"
+  "ipa": "/ˈkɒmən/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "constantly",
@@ -1395,7 +1743,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɒnstəntli/"
+  "ipa": "/ˈkɒnstəntli/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "crucial",
@@ -1407,7 +1758,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkruːʃl/"
+  "ipa": "/ˈkruːʃl/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "delighted",
@@ -1419,7 +1773,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/dɪˈlaɪtɪd/"
+  "ipa": "/dɪˈlaɪtɪd/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "dietician",
@@ -1431,7 +1788,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌdaɪəˈtɪʃn/"
+  "ipa": "/ˌdaɪəˈtɪʃn/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "elderly",
@@ -1443,7 +1803,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈeldəli/"
+  "ipa": "/ˈeldəli/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "improve",
@@ -1455,7 +1818,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɪmˈpruːv/"
+  "ipa": "/ɪmˈpruːv/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "individual",
@@ -1467,7 +1833,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌɪndɪˈvɪdʒuəl/"
+  "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "look after",
@@ -1480,7 +1849,10 @@
    "günlük"
   ],
   "ipa": "/ˌlʊk ˈɑːftə(r)/",
-  "note": "look after + bakılan kişi/şey"
+  "note": "look after + bakılan kişi/şey",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "massive",
@@ -1492,7 +1864,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmæsɪv/"
+  "ipa": "/ˈmæsɪv/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "plant",
@@ -1504,7 +1879,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/plɑːnt/"
+  "ipa": "/plɑːnt/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "soil",
@@ -1516,7 +1894,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/sɔɪl/"
+  "ipa": "/sɔɪl/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "tiny",
@@ -1528,7 +1909,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtaɪni/"
+  "ipa": "/ˈtaɪni/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "worried",
@@ -1540,7 +1924,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwʌrid/"
+  "ipa": "/ˈwʌrid/",
+  "units": [
+   "A2 · Ünite 11",
+   "B1 · Ünite 7"
+  ]
  },
  {
   "word": "began (past simple of begin)",
@@ -1553,7 +1941,10 @@
    "günlük"
   ],
   "ipa": "/bɪˈɡæn/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "circus",
@@ -1565,7 +1956,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɜːkəs/"
+  "ipa": "/ˈsɜːkəs/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "American",
@@ -1577,7 +1971,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/əˈmerɪkən/"
+  "ipa": "/əˈmerɪkən/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Arabic",
@@ -1589,7 +1986,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈærəbɪk/"
+  "ipa": "/ˈærəbɪk/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "aunt",
@@ -1601,7 +2001,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɑːnt/"
+  "ipa": "/ɑːnt/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "British",
@@ -1613,7 +2016,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbrɪtɪʃ/"
+  "ipa": "/ˈbrɪtɪʃ/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "brother-in-law",
@@ -1625,7 +2031,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbrʌðə(r) ɪn lɔː/"
+  "ipa": "/ˈbrʌðə(r) ɪn lɔː/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "business management",
@@ -1637,7 +2046,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌbɪznəs ˈmænɪdʒmənt/"
+  "ipa": "/ˌbɪznəs ˈmænɪdʒmənt/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "car mechanic",
@@ -1649,7 +2061,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɑː məˌkænɪk/"
+  "ipa": "/ˈkɑː məˌkænɪk/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Chinese",
@@ -1661,7 +2076,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌtʃaɪˈniːz/"
+  "ipa": "/ˌtʃaɪˈniːz/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "communicate",
@@ -1673,7 +2091,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kəˈmjuːnɪkeɪt/"
+  "ipa": "/kəˈmjuːnɪkeɪt/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "cousin",
@@ -1685,7 +2106,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkʌzn/"
+  "ipa": "/ˈkʌzn/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Emirati",
@@ -1697,7 +2121,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/emɪˈrɑːti/"
+  "ipa": "/emɪˈrɑːti/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "family name",
@@ -1709,7 +2136,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfæməli neɪm/"
+  "ipa": "/ˈfæməli neɪm/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "French",
@@ -1721,7 +2151,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/frentʃ/"
+  "ipa": "/frentʃ/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "genetic",
@@ -1733,7 +2166,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/dʒəˈnetɪk/"
+  "ipa": "/dʒəˈnetɪk/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "granddaughter",
@@ -1745,7 +2181,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɡrændɔːtə(r)/"
+  "ipa": "/ˈɡrændɔːtə(r)/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "grandfather",
@@ -1757,7 +2196,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɡrænfɑːðə(r)/"
+  "ipa": "/ˈɡrænfɑːðə(r)/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "grandson",
@@ -1769,7 +2211,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɡrænsʌn/"
+  "ipa": "/ˈɡrænsʌn/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Greek",
@@ -1781,7 +2226,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɡriːk/"
+  "ipa": "/ɡriːk/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Hungarian",
@@ -1793,7 +2241,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/hʌŋˈɡeəriən/"
+  "ipa": "/hʌŋˈɡeəriən/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Italian",
@@ -1805,7 +2256,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɪˈtæliən/"
+  "ipa": "/ɪˈtæliən/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Japanese",
@@ -1817,7 +2271,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌdʒæpəˈniːz/"
+  "ipa": "/ˌdʒæpəˈniːz/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Lebanese",
@@ -1829,7 +2286,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌlebəˈniːz/"
+  "ipa": "/ˌlebəˈniːz/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Mexican",
@@ -1841,7 +2301,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmeksɪkən/"
+  "ipa": "/ˈmeksɪkən/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "nationality",
@@ -1853,7 +2316,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌnæʃəˈnæləti/"
+  "ipa": "/ˌnæʃəˈnæləti/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "nephew",
@@ -1865,7 +2331,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈnefjuː/"
+  "ipa": "/ˈnefjuː/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "niece",
@@ -1877,7 +2346,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/niːs/"
+  "ipa": "/niːs/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Nigerian",
@@ -1889,7 +2361,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/naɪˈdʒɪəriən/"
+  "ipa": "/naɪˈdʒɪəriən/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Pakistani",
@@ -1901,7 +2376,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌpækɪˈstɑːni/"
+  "ipa": "/ˌpækɪˈstɑːni/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Polish",
@@ -1913,7 +2391,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpəʊlɪʃ/"
+  "ipa": "/ˈpəʊlɪʃ/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Portuguese",
@@ -1925,7 +2406,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌpɔːtʃuˈɡiːz/"
+  "ipa": "/ˌpɔːtʃuˈɡiːz/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Russian",
@@ -1937,7 +2421,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈrʌʃn/"
+  "ipa": "/ˈrʌʃn/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "saxophone",
@@ -1949,7 +2436,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsæksəfəʊn/"
+  "ipa": "/ˈsæksəfəʊn/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "single",
@@ -1962,7 +2452,10 @@
    "günlük"
   ],
   "ipa": "/ˈsɪŋɡl/",
-  "note": "Bilette single = tek yön."
+  "note": "Bilette single = tek yön.",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Spanish",
@@ -1974,7 +2467,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈspænɪʃ/"
+  "ipa": "/ˈspænɪʃ/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "stepfather",
@@ -1986,7 +2482,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈstepfɑːðər/"
+  "ipa": "/ˈstepfɑːðər/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Turkish",
@@ -1998,7 +2497,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtɜːkɪʃ/"
+  "ipa": "/ˈtɜːkɪʃ/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "twin",
@@ -2010,7 +2512,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/twɪn/"
+  "ipa": "/twɪn/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "uncle",
@@ -2022,7 +2527,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈʌŋkl/"
+  "ipa": "/ˈʌŋkl/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Urdu",
@@ -2034,7 +2542,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɜːduː/"
+  "ipa": "/ˈɜːduː/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "Vietnamese",
@@ -2046,7 +2557,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌvjetnəˈmiːz/"
+  "ipa": "/ˌvjetnəˈmiːz/",
+  "units": [
+   "A2 · Ünite 1"
+  ]
  },
  {
   "word": "agree (with)",
@@ -2059,7 +2573,10 @@
    "günlük"
   ],
   "ipa": "/əˈɡriː/",
-  "note": "agree with + kişi"
+  "note": "agree with + kişi",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "alone",
@@ -2071,7 +2588,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/əˈləʊn/"
+  "ipa": "/əˈləʊn/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "ask (for)",
@@ -2084,7 +2604,10 @@
    "günlük"
   ],
   "ipa": "/ɑːsk/",
-  "note": "ask for + istenen şey"
+  "note": "ask for + istenen şey",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "body clock",
@@ -2096,7 +2619,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbɒdi klɒk/"
+  "ipa": "/ˈbɒdi klɒk/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "break",
@@ -2108,7 +2634,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/breɪk/"
+  "ipa": "/breɪk/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "breakfast",
@@ -2120,7 +2649,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbrekfəst/"
+  "ipa": "/ˈbrekfəst/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "canteen",
@@ -2132,7 +2664,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kænˈtiːn/"
+  "ipa": "/kænˈtiːn/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "class",
@@ -2144,7 +2679,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/klɑːs/"
+  "ipa": "/klɑːs/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "dangerous",
@@ -2156,7 +2694,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdeɪndʒərəs/"
+  "ipa": "/ˈdeɪndʒərəs/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "discount",
@@ -2168,7 +2709,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdɪskaʊnt/"
+  "ipa": "/ˈdɪskaʊnt/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "expert",
@@ -2180,7 +2724,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈekspɜːt/"
+  "ipa": "/ˈekspɜːt/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "eyesight",
@@ -2192,7 +2739,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈaɪsaɪt/"
+  "ipa": "/ˈaɪsaɪt/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "feel well",
@@ -2204,7 +2754,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fiːl ˈwel/"
+  "ipa": "/fiːl ˈwel/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "free time",
@@ -2216,7 +2769,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/friː ˈtaɪm/"
+  "ipa": "/friː ˈtaɪm/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "fresh air",
@@ -2228,7 +2784,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/freʃ ˈeə(r)/"
+  "ipa": "/freʃ ˈeə(r)/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "get up",
@@ -2240,7 +2799,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɡet ˈʌp/"
+  "ipa": "/ɡet ˈʌp/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "go clubbing",
@@ -2252,7 +2814,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/gəʊ ˈklʌbɪŋ/"
+  "ipa": "/gəʊ ˈklʌbɪŋ/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "half past",
@@ -2265,7 +2830,10 @@
    "günlük"
   ],
   "ipa": "/ˈhɑːf pɑːst/",
-  "note": "half past + saat"
+  "note": "half past + saat",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "have lunch",
@@ -2277,7 +2845,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/hæv ˈlʌntʃ/"
+  "ipa": "/hæv ˈlʌntʃ/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "hungry",
@@ -2289,7 +2860,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhʌŋɡri/"
+  "ipa": "/ˈhʌŋɡri/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "idea",
@@ -2301,7 +2875,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/aɪˈdɪə/"
+  "ipa": "/aɪˈdɪə/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "lab",
@@ -2313,7 +2890,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/læb/"
+  "ipa": "/læb/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "pay",
@@ -2325,7 +2905,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/peɪ/"
+  "ipa": "/peɪ/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "penguin",
@@ -2337,7 +2920,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpeŋɡwɪn/"
+  "ipa": "/ˈpeŋɡwɪn/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "perfect",
@@ -2349,7 +2935,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpɜːfɪkt/"
+  "ipa": "/ˈpɜːfɪkt/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "physics",
@@ -2361,7 +2950,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfɪzɪks/"
+  "ipa": "/ˈfɪzɪks/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "plan",
@@ -2373,7 +2965,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/plæn/"
+  "ipa": "/plæn/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "professor",
@@ -2385,7 +2980,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/prəˈfesə(r)/"
+  "ipa": "/prəˈfesə(r)/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "quarter past",
@@ -2398,7 +2996,10 @@
    "günlük"
   ],
   "ipa": "/ˈkwɔːtə pɑːst/",
-  "note": "quarter past + saat"
+  "note": "quarter past + saat",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "quarter to",
@@ -2411,7 +3012,10 @@
    "günlük"
   ],
   "ipa": "/ˈkwɔːtə tə/",
-  "note": "quarter to + bir sonraki saat"
+  "note": "quarter to + bir sonraki saat",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "rise",
@@ -2423,7 +3027,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/raɪz/"
+  "ipa": "/raɪz/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "scientific",
@@ -2435,7 +3042,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsaɪənˈtɪfɪk/"
+  "ipa": "/ˈsaɪənˈtɪfɪk/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "shop",
@@ -2447,7 +3057,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ʃɒp/"
+  "ipa": "/ʃɒp/",
+  "units": [
+   "A1 · Ünite 3"
+  ]
  },
  {
   "word": "sickness",
@@ -2459,7 +3072,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɪknəs/"
+  "ipa": "/ˈsɪknəs/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "soup",
@@ -2471,7 +3087,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/suːp/"
+  "ipa": "/suːp/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "space",
@@ -2483,7 +3102,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/speɪs/"
+  "ipa": "/speɪs/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "spacesuit",
@@ -2495,7 +3117,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈspeɪssuːt/"
+  "ipa": "/ˈspeɪssuːt/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "start",
@@ -2507,7 +3132,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/stɑːt/"
+  "ipa": "/stɑːt/",
+  "units": [
+   "A2 · Ünite 2",
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "stop",
@@ -2519,7 +3148,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/stɒp/"
+  "ipa": "/stɒp/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "student card",
@@ -2531,7 +3163,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈstjuːdnt kɑːd/"
+  "ipa": "/ˈstjuːdnt kɑːd/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "think (about)",
@@ -2544,7 +3179,10 @@
    "günlük"
   ],
   "ipa": "/ˈθɪŋk/",
-  "note": "think about + konu"
+  "note": "think about + konu",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "tired",
@@ -2556,7 +3194,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtaɪəd/"
+  "ipa": "/ˈtaɪəd/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "title",
@@ -2568,7 +3209,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtaɪtl/"
+  "ipa": "/ˈtaɪtl/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "toast",
@@ -2580,7 +3224,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/təʊst/"
+  "ipa": "/təʊst/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "trainee",
@@ -2592,7 +3239,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌtreɪˈniː/"
+  "ipa": "/ˌtreɪˈniː/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "volcano",
@@ -2604,7 +3254,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/vɒlˈkeɪnəʊ/"
+  "ipa": "/vɒlˈkeɪnəʊ/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "wait",
@@ -2616,7 +3269,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/weɪt/"
+  "ipa": "/weɪt/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "wake up",
@@ -2628,7 +3284,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/weɪk ˈʌp/"
+  "ipa": "/weɪk ˈʌp/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "wall",
@@ -2640,7 +3299,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/wɔːl/"
+  "ipa": "/wɔːl/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "watch a film",
@@ -2652,7 +3314,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌwɒtʃ ə ˈfɪlm/"
+  "ipa": "/ˌwɒtʃ ə ˈfɪlm/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "watch TV",
@@ -2664,7 +3329,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌwɒtʃ tiː viː/"
+  "ipa": "/ˌwɒtʃ tiː viː/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "zoology",
@@ -2676,7 +3344,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/zuˈɒlədʒi/"
+  "ipa": "/zuˈɒlədʒi/",
+  "units": [
+   "A2 · Ünite 2"
+  ]
  },
  {
   "word": "administrator",
@@ -2688,7 +3359,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ədˈmɪnɪstreɪtə(r)/"
+  "ipa": "/ədˈmɪnɪstreɪtə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "airline",
@@ -2700,7 +3374,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈeəlaɪn/"
+  "ipa": "/ˈeəlaɪn/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "answer",
@@ -2712,7 +3389,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɑːnsə(r)/"
+  "ipa": "/ˈɑːnsə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "author",
@@ -2724,7 +3404,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɔːθə(r)/"
+  "ipa": "/ˈɔːθə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "baker",
@@ -2736,7 +3419,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbeɪkə(r)/"
+  "ipa": "/ˈbeɪkə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "beginner",
@@ -2748,7 +3434,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bɪˈɡɪnə(r)/"
+  "ipa": "/bɪˈɡɪnə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "builder",
@@ -2760,7 +3449,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbɪldə(r)/"
+  "ipa": "/ˈbɪldə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "bus driver",
@@ -2772,7 +3464,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbʌs ˌdraɪvə(r)/"
+  "ipa": "/ˈbʌs ˌdraɪvə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "businessman",
@@ -2784,7 +3479,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbɪznəsmæn/"
+  "ipa": "/ˈbɪznəsmæn/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "businesswoman",
@@ -2796,7 +3494,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbɪznəswʊmən/"
+  "ipa": "/ˈbɪznəswʊmən/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "calm",
@@ -2808,7 +3509,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kɑːm/"
+  "ipa": "/kɑːm/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "cleaner",
@@ -2820,7 +3524,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkliːnə(r)/"
+  "ipa": "/ˈkliːnə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "colleague",
@@ -2832,7 +3539,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɒliːɡ/"
+  "ipa": "/ˈkɒliːɡ/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "dancer",
@@ -2844,7 +3554,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdɑːnsə(r)/"
+  "ipa": "/ˈdɑːnsə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "dentist",
@@ -2856,7 +3569,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdentɪst/"
+  "ipa": "/ˈdentɪst/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "driver",
@@ -2868,7 +3584,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdraɪvə(r)/"
+  "ipa": "/ˈdraɪvə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "farmer",
@@ -2880,7 +3599,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfɑːmə(r)/"
+  "ipa": "/ˈfɑːmə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "fix",
@@ -2892,7 +3614,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fɪks/"
+  "ipa": "/fɪks/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "hairdresser",
@@ -2904,7 +3629,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈheədresə(r)/"
+  "ipa": "/ˈheədresə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "later",
@@ -2916,7 +3644,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈleɪtə(r)/"
+  "ipa": "/ˈleɪtə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "manager",
@@ -2928,7 +3659,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmænɪdʒə(r)/"
+  "ipa": "/ˈmænɪdʒə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "money",
@@ -2940,7 +3674,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmʌni/"
+  "ipa": "/ˈmʌni/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "MP3 player",
@@ -2952,7 +3689,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌem piː ˈθriː ˌpleɪə(r)/"
+  "ipa": "/ˌem piː ˈθriː ˌpleɪə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "office worker",
@@ -2964,7 +3704,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɒfɪs ˌwɜːkə(r)/"
+  "ipa": "/ˈɒfɪs ˌwɜːkə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "painter",
@@ -2976,7 +3719,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpeɪntə(r)/"
+  "ipa": "/ˈpeɪntə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "part-time",
@@ -2988,7 +3734,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌpɑːt ˈtaɪm/"
+  "ipa": "/ˌpɑːt ˈtaɪm/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "photographer",
@@ -3000,7 +3749,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fəˈtɒɡrəfə(r)/"
+  "ipa": "/fəˈtɒɡrəfə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "piano",
@@ -3012,7 +3764,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/piˈænəʊ/"
+  "ipa": "/piˈænəʊ/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "pilot",
@@ -3024,7 +3779,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpaɪlət/"
+  "ipa": "/ˈpaɪlət/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "police officer",
@@ -3036,7 +3794,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/pəˈliːs ˌɒfɪsə(r)/"
+  "ipa": "/pəˈliːs ˌɒfɪsə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "salary",
@@ -3048,7 +3809,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsæləri/"
+  "ipa": "/ˈsæləri/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "silent",
@@ -3060,7 +3824,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsaɪlənt/"
+  "ipa": "/ˈsaɪlənt/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "singer",
@@ -3072,7 +3839,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɪŋə(r)/"
+  "ipa": "/ˈsɪŋə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "tower",
@@ -3084,7 +3854,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtaʊə(r)/"
+  "ipa": "/ˈtaʊə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "uniform",
@@ -3096,7 +3869,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈjuːnɪfɔːm/"
+  "ipa": "/ˈjuːnɪfɔːm/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "winner",
@@ -3108,7 +3884,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwɪnə(r)/"
+  "ipa": "/ˈwɪnə(r)/",
+  "units": [
+   "A2 · Ünite 3"
+  ]
  },
  {
   "word": "between",
@@ -3120,7 +3899,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bɪˈtwiːn/"
+  "ipa": "/bɪˈtwiːn/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "capital",
@@ -3132,7 +3914,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkæpɪtl/"
+  "ipa": "/ˈkæpɪtl/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "carpet",
@@ -3144,7 +3929,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɑːpɪt/"
+  "ipa": "/ˈkɑːpɪt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "chemist",
@@ -3156,7 +3944,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkemɪst/"
+  "ipa": "/ˈkemɪst/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "easy",
@@ -3168,7 +3959,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈiːzi/"
+  "ipa": "/ˈiːzi/",
+  "units": [
+   "A2 · Ünite 4",
+   "B1 · Ünite 9"
+  ]
  },
  {
   "word": "fantastic",
@@ -3180,7 +3975,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fænˈtæstɪk/"
+  "ipa": "/fænˈtæstɪk/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "garage",
@@ -3192,7 +3990,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɡærɑːʒ, ˈɡærɪdʒ/"
+  "ipa": "/ˈɡærɑːʒ, ˈɡærɪdʒ/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "hairdresser's",
@@ -3204,7 +4005,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈheədresəz/"
+  "ipa": "/ˈheədresəz/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "housemate",
@@ -3216,7 +4020,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhaʊsmeɪt/"
+  "ipa": "/ˈhaʊsmeɪt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "in front of",
@@ -3228,7 +4035,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌɪn ˈfrʌnt əv/"
+  "ipa": "/ˌɪn ˈfrʌnt əv/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "launderette",
@@ -3240,7 +4050,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/lɔːnˈdret/"
+  "ipa": "/lɔːnˈdret/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "lazy",
@@ -3252,7 +4065,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈleɪzi/"
+  "ipa": "/ˈleɪzi/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "library",
@@ -3264,7 +4080,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈlaɪbrəri/"
+  "ipa": "/ˈlaɪbrəri/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "light",
@@ -3276,7 +4095,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/laɪt/"
+  "ipa": "/laɪt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "market",
@@ -3288,7 +4110,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmɑːkɪt/"
+  "ipa": "/ˈmɑːkɪt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "old",
@@ -3300,7 +4125,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/əʊld/"
+  "ipa": "/əʊld/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "old-fashioned",
@@ -3312,7 +4140,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌəʊːld ˈfæʃnd/"
+  "ipa": "/ˌəʊːld ˈfæʃnd/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "on",
@@ -3324,7 +4155,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɒn/"
+  "ipa": "/ɒn/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "opal",
@@ -3336,7 +4170,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈəʊpl/"
+  "ipa": "/ˈəʊpl/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "opposite",
@@ -3348,7 +4185,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɒpəzɪt/"
+  "ipa": "/ˈɒpəzɪt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "palace",
@@ -3360,7 +4200,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpæləs/"
+  "ipa": "/ˈpæləs/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "passport",
@@ -3372,7 +4215,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpɑːspɔːt/"
+  "ipa": "/ˈpɑːspɔːt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "post office",
@@ -3384,7 +4230,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpəʊst ˌɒfɪs/"
+  "ipa": "/ˈpəʊst ˌɒfɪs/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "railway station",
@@ -3396,7 +4245,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈreɪlweɪ ˌsteɪʃn/"
+  "ipa": "/ˈreɪlweɪ ˌsteɪʃn/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "studio flat",
@@ -3408,7 +4260,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈstjuːdiəʊ flæt/"
+  "ipa": "/ˈstjuːdiəʊ flæt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "temple",
@@ -3420,7 +4275,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtempl/"
+  "ipa": "/ˈtempl/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "tourist information centre",
@@ -3432,7 +4290,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌtɔːrɪst ˌɪnfəˈmeɪʃn ˌsentə(r)/"
+  "ipa": "/ˌtɔːrɪst ˌɪnfəˈmeɪʃn ˌsentə(r)/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "ugly",
@@ -3444,7 +4305,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈʌɡli/"
+  "ipa": "/ˈʌɡli/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "under",
@@ -3456,7 +4320,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈʌndə(r)/"
+  "ipa": "/ˈʌndə(r)/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "underground",
@@ -3468,7 +4335,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌʌndəˈɡraʊnd/"
+  "ipa": "/ˌʌndəˈɡraʊnd/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "visit",
@@ -3480,7 +4350,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈvɪzɪt/"
+  "ipa": "/ˈvɪzɪt/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "washing machine",
@@ -3492,7 +4365,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwɒʃɪŋ məˌʃiːn/"
+  "ipa": "/ˈwɒʃɪŋ məˌʃiːn/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "window",
@@ -3504,7 +4380,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwɪndəʊ/"
+  "ipa": "/ˈwɪndəʊ/",
+  "units": [
+   "A2 · Ünite 4"
+  ]
  },
  {
   "word": "baker's",
@@ -3516,7 +4395,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbeɪkəz/"
+  "ipa": "/ˈbeɪkəz/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "careful",
@@ -3528,7 +4410,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkeəfl/"
+  "ipa": "/ˈkeəfl/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "carefully",
@@ -3540,7 +4425,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkeəfəli/"
+  "ipa": "/ˈkeəfəli/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "cash",
@@ -3552,7 +4440,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kæʃ/"
+  "ipa": "/kæʃ/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "changing room",
@@ -3564,7 +4455,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtʃeɪndʒɪŋ ruːm/"
+  "ipa": "/ˈtʃeɪndʒɪŋ ruːm/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "clear",
@@ -3576,7 +4470,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/klɪə(r)/"
+  "ipa": "/klɪə(r)/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "clearly",
@@ -3588,7 +4485,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈklɪəli/"
+  "ipa": "/ˈklɪəli/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "correctly",
@@ -3600,7 +4500,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kəˈrektli/"
+  "ipa": "/kəˈrektli/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "dangerously",
@@ -3612,7 +4515,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdeɪndʒərəsli/"
+  "ipa": "/ˈdeɪndʒərəsli/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "designer shoes",
@@ -3624,7 +4530,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/dɪˌzaɪnə ˈʃuːz/"
+  "ipa": "/dɪˌzaɪnə ˈʃuːz/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "gloves",
@@ -3636,7 +4545,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɡlʌvz/"
+  "ipa": "/ɡlʌvz/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "hat",
@@ -3648,7 +4560,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/hæt/"
+  "ipa": "/hæt/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "heavy",
@@ -3660,7 +4575,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhevi/"
+  "ipa": "/ˈhevi/",
+  "units": [
+   "A2 · Ünite 5",
+   "B1 · Ünite 5"
+  ]
  },
  {
   "word": "hoodie",
@@ -3672,7 +4591,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhʊdi/"
+  "ipa": "/ˈhʊdi/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "jewellery",
@@ -3684,7 +4606,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdʒuːəlri/"
+  "ipa": "/ˈdʒuːəlri/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "online",
@@ -3696,7 +4621,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɒnˈlaɪn/"
+  "ipa": "/ɒnˈlaɪn/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "poor",
@@ -3708,7 +4636,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/pɔː(r)/"
+  "ipa": "/pɔː(r)/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "quietly",
@@ -3720,7 +4651,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkwaɪətli/"
+  "ipa": "/ˈkwaɪətli/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "rainwater",
@@ -3732,7 +4666,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈreɪnwɔːtə(r)/"
+  "ipa": "/ˈreɪnwɔːtə(r)/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "reading glasses",
@@ -3744,7 +4681,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈriːdɪŋ ˌɡlɑːsɪz/"
+  "ipa": "/ˈriːdɪŋ ˌɡlɑːsɪz/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "recommend",
@@ -3756,7 +4696,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌrekəˈmend/"
+  "ipa": "/ˌrekəˈmend/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "relax",
@@ -3768,7 +4711,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/rɪˈlæks/"
+  "ipa": "/rɪˈlæks/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "return",
@@ -3781,7 +4727,10 @@
    "günlük"
   ],
   "ipa": "/rɪˈtɜːn/",
-  "note": "Bağlama göre geri dönmek, iade etmek veya gidiş-dönüş bilet."
+  "note": "Bağlama göre geri dönmek, iade etmek veya gidiş-dönüş bilet.",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "sales",
@@ -3793,7 +4742,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/seɪlz/"
+  "ipa": "/seɪlz/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "serious",
@@ -3805,7 +4757,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɪəriəs/"
+  "ipa": "/ˈsɪəriəs/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "shopping centre",
@@ -3817,7 +4772,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈʃɒpɪŋ ˌsentə(r)/"
+  "ipa": "/ˈʃɒpɪŋ ˌsentə(r)/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "shorts",
@@ -3829,7 +4787,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ʃɔːts/"
+  "ipa": "/ʃɔːts/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "simple",
@@ -3841,7 +4802,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsɪmpl/"
+  "ipa": "/ˈsɪmpl/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "slow",
@@ -3853,7 +4817,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/sləʊ/"
+  "ipa": "/sləʊ/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "socks",
@@ -3865,7 +4832,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/sɒks/"
+  "ipa": "/sɒks/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "spend",
@@ -3878,7 +4848,10 @@
    "günlük"
   ],
   "ipa": "/spend/",
-  "note": "spend money on + şey / spend time + fiil-ing"
+  "note": "spend money on + şey / spend time + fiil-ing",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "suit",
@@ -3890,7 +4863,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/suːt/"
+  "ipa": "/suːt/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "value",
@@ -3902,7 +4878,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈvæljuː/"
+  "ipa": "/ˈvæljuː/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "wedding",
@@ -3914,7 +4893,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwedɪŋ/"
+  "ipa": "/ˈwedɪŋ/",
+  "units": [
+   "A2 · Ünite 5"
+  ]
  },
  {
   "word": "a bit",
@@ -3926,7 +4908,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ə ˈbɪt/"
+  "ipa": "/ə ˈbɪt/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "believe",
@@ -3938,7 +4923,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bɪˈliːv/"
+  "ipa": "/bɪˈliːv/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "bobsleigh",
@@ -3950,7 +4938,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbɒbsleɪ/"
+  "ipa": "/ˈbɒbsleɪ/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "classroom",
@@ -3962,7 +4953,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈklɑːsruːm/"
+  "ipa": "/ˈklɑːsruːm/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "copy",
@@ -3974,7 +4968,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɒpi/"
+  "ipa": "/ˈkɒpi/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "fashion designer",
@@ -3986,7 +4983,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfæʃn dɪˌzaɪnə(r)/"
+  "ipa": "/ˈfæʃn dɪˌzaɪnə(r)/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "finish",
@@ -3998,7 +4998,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfɪnɪʃ/"
+  "ipa": "/ˈfɪnɪʃ/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "founder",
@@ -4010,7 +5013,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfaʊndə(r)/"
+  "ipa": "/ˈfaʊndə(r)/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "ice skater",
@@ -4022,7 +5028,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈaɪs ˌskeɪtə(r)/"
+  "ipa": "/ˈaɪs ˌskeɪtə(r)/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "like",
@@ -4034,7 +5043,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/laɪk/"
+  "ipa": "/laɪk/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "live",
@@ -4046,7 +5058,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/lɪv/"
+  "ipa": "/lɪv/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "look",
@@ -4058,7 +5073,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/lʊk/"
+  "ipa": "/lʊk/",
+  "units": [
+   "A2 · Ünite 6",
+   "B1 · Ünite 1"
+  ]
  },
  {
   "word": "modern art",
@@ -4070,7 +5089,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌmɒdn ˈɑːt/"
+  "ipa": "/ˌmɒdn ˈɑːt/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "move",
@@ -4082,7 +5104,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/muːv/"
+  "ipa": "/muːv/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "naughty",
@@ -4094,7 +5119,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈnɔːti/"
+  "ipa": "/ˈnɔːti/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "open",
@@ -4106,7 +5134,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈəʊpən/"
+  "ipa": "/ˈəʊpən/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "play",
@@ -4118,7 +5149,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/pleɪ/"
+  "ipa": "/pleɪ/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "prepare",
@@ -4130,7 +5164,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/prɪˈpeə(r)/"
+  "ipa": "/prɪˈpeə(r)/",
+  "units": [
+   "A2 · Ünite 6",
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "product",
@@ -4142,7 +5180,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈprɒdʌkt/"
+  "ipa": "/ˈprɒdʌkt/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "really",
@@ -4154,7 +5195,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈriːəli/"
+  "ipa": "/ˈriːəli/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "return",
@@ -4167,7 +5211,10 @@
    "günlük"
   ],
   "ipa": "/rɪˈtɜːn/",
-  "note": "Bağlama göre geri dönmek, iade etmek veya gidiş-dönüş bilet."
+  "note": "Bağlama göre geri dönmek, iade etmek veya gidiş-dönüş bilet.",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "study",
@@ -4179,7 +5226,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈstʌdi/"
+  "ipa": "/ˈstʌdi/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "successful",
@@ -4191,7 +5241,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/səkˈsesfl/"
+  "ipa": "/səkˈsesfl/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "thank",
@@ -4203,7 +5256,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/θæŋk/"
+  "ipa": "/θæŋk/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "very",
@@ -4215,7 +5271,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈveri/"
+  "ipa": "/ˈveri/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "want",
@@ -4227,7 +5286,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/wɒnt/"
+  "ipa": "/wɒnt/",
+  "units": [
+   "A2 · Ünite 6"
+  ]
  },
  {
   "word": "app",
@@ -4239,7 +5301,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/æp/"
+  "ipa": "/æp/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "athletics",
@@ -4251,7 +5316,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/æθˈletɪks/"
+  "ipa": "/æθˈletɪks/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "do",
@@ -4263,7 +5331,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/duː/"
+  "ipa": "/duː/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "drink",
@@ -4275,7 +5346,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/drɪŋk/"
+  "ipa": "/drɪŋk/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "fit",
@@ -4287,7 +5361,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fɪt/"
+  "ipa": "/fɪt/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "football",
@@ -4299,7 +5376,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfʊtbɔːl/"
+  "ipa": "/ˈfʊtbɔːl/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "go fishing",
@@ -4311,7 +5391,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɡəʊ ˈfɪʃɪŋ/"
+  "ipa": "/ɡəʊ ˈfɪʃɪŋ/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "healthy",
@@ -4323,7 +5406,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhelθi/"
+  "ipa": "/ˈhelθi/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "hero",
@@ -4335,7 +5421,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhɪərəʊ/"
+  "ipa": "/ˈhɪərəʊ/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "judo",
@@ -4347,7 +5436,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdʒuːdəʊ/"
+  "ipa": "/ˈdʒuːdəʊ/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "learn",
@@ -4359,7 +5451,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/lɜːn/"
+  "ipa": "/lɜːn/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "lift",
@@ -4371,7 +5466,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/lɪft/"
+  "ipa": "/lɪft/",
+  "units": [
+   "A1 · Ünite 6",
+   "B1 · Ünite 3"
+  ]
  },
  {
   "word": "marathon",
@@ -4383,7 +5482,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmærəθən/"
+  "ipa": "/ˈmærəθən/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "physical",
@@ -4395,7 +5497,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfɪzɪkl/"
+  "ipa": "/ˈfɪzɪkl/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "routine",
@@ -4407,7 +5512,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ruːˈtiːn/"
+  "ipa": "/ruːˈtiːn/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "studio",
@@ -4419,7 +5527,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈstjuːdiəʊ/"
+  "ipa": "/ˈstjuːdiəʊ/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "take",
@@ -4431,7 +5542,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/teɪk/"
+  "ipa": "/teɪk/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "violent",
@@ -4443,7 +5557,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈvaɪələnt/"
+  "ipa": "/ˈvaɪələnt/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "win",
@@ -4455,7 +5572,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/wɪn/"
+  "ipa": "/wɪn/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "yoga",
@@ -4467,7 +5587,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈjəʊɡə/"
+  "ipa": "/ˈjəʊɡə/",
+  "units": [
+   "A2 · Ünite 7"
+  ]
  },
  {
   "word": "apartment",
@@ -4479,7 +5602,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/əˈpɑːtmənt/"
+  "ipa": "/əˈpɑːtmənt/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "art gallery",
@@ -4491,7 +5617,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɑːt ˌɡæləri/"
+  "ipa": "/ˈɑːt ˌɡæləri/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "bike",
@@ -4503,7 +5632,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/baɪk/"
+  "ipa": "/baɪk/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "culture",
@@ -4515,7 +5647,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkʌltʃə(r)/"
+  "ipa": "/ˈkʌltʃə(r)/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "dinner",
@@ -4527,7 +5662,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdɪnə(r)/"
+  "ipa": "/ˈdɪnə(r)/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "employee",
@@ -4539,7 +5677,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɪmˈplɔɪiː/"
+  "ipa": "/ɪmˈplɔɪiː/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "get",
@@ -4551,7 +5692,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɡet/"
+  "ipa": "/ɡet/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "group",
@@ -4563,7 +5707,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɡruːp/"
+  "ipa": "/ɡruːp/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "hold",
@@ -4575,7 +5722,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/həʊld/"
+  "ipa": "/həʊld/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "miss",
@@ -4587,7 +5737,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/mɪs/"
+  "ipa": "/mɪs/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "passenger",
@@ -4599,7 +5752,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpæsɪndʒə(r)/"
+  "ipa": "/ˈpæsɪndʒə(r)/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "platform",
@@ -4611,7 +5767,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈplætfɔːm/"
+  "ipa": "/ˈplætfɔːm/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "railway",
@@ -4623,7 +5782,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈreɪlweɪ/"
+  "ipa": "/ˈreɪlweɪ/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "rainforest",
@@ -4635,7 +5797,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈreɪnfɒrɪst/"
+  "ipa": "/ˈreɪnfɒrɪst/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "rent",
@@ -4647,7 +5812,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/rent/"
+  "ipa": "/rent/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "return",
@@ -4660,7 +5828,10 @@
    "günlük"
   ],
   "ipa": "/rɪˈtɜːn/",
-  "note": "a return ticket = gidiş-dönüş bileti"
+  "note": "a return ticket = gidiş-dönüş bileti",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "seat belt",
@@ -4672,7 +5843,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsiːt belt/"
+  "ipa": "/ˈsiːt belt/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "single",
@@ -4685,7 +5859,10 @@
    "günlük"
   ],
   "ipa": "/ˈsɪŋɡl/",
-  "note": "Bilette single = tek yön."
+  "note": "Bilette single = tek yön.",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "street life",
@@ -4697,7 +5874,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈstriːt laɪf/"
+  "ipa": "/ˈstriːt laɪf/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "sunrise",
@@ -4709,7 +5889,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsʌnraɪz/"
+  "ipa": "/ˈsʌnraɪz/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "taxi",
@@ -4721,7 +5904,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtæksi/"
+  "ipa": "/ˈtæksi/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "tradition",
@@ -4733,7 +5919,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/trəˈdɪʃn/"
+  "ipa": "/trəˈdɪʃn/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "trek",
@@ -4745,7 +5934,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/trek/"
+  "ipa": "/trek/",
+  "units": [
+   "A2 · Ünite 8"
+  ]
  },
  {
   "word": "bake",
@@ -4757,7 +5949,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/beɪk/"
+  "ipa": "/beɪk/",
+  "units": [
+   "A2 · Ünite 9",
+   "B1 · Ünite 10"
+  ]
  },
  {
   "word": "beef",
@@ -4769,7 +5965,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/biːf/"
+  "ipa": "/biːf/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "boil",
@@ -4781,7 +5980,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bɔɪl/"
+  "ipa": "/bɔɪl/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "bowl",
@@ -4793,7 +5995,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bəʊl/"
+  "ipa": "/bəʊl/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "bread",
@@ -4805,7 +6010,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bred/"
+  "ipa": "/bred/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "castle",
@@ -4817,7 +6025,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɑːsl/"
+  "ipa": "/ˈkɑːsl/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "chicken",
@@ -4829,7 +6040,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtʃɪkɪn/"
+  "ipa": "/ˈtʃɪkɪn/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "cube",
@@ -4841,7 +6055,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kjuːb/"
+  "ipa": "/kjuːb/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "delicious",
@@ -4853,7 +6070,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/dɪˈlɪʃəs/"
+  "ipa": "/dɪˈlɪʃəs/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "fruit",
@@ -4865,7 +6085,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/fruːt/"
+  "ipa": "/fruːt/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "honey",
@@ -4877,7 +6100,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhʌni/"
+  "ipa": "/ˈhʌni/",
+  "units": [
+   "A2 · Ünite 9",
+   "B1 · Ünite 10"
+  ]
  },
  {
   "word": "kettle",
@@ -4889,7 +6116,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈketl/"
+  "ipa": "/ˈketl/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "lemon",
@@ -4901,7 +6131,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈlemən/"
+  "ipa": "/ˈlemən/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "lemonade",
@@ -4913,7 +6146,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌleməˈneɪd/"
+  "ipa": "/ˌleməˈneɪd/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "mix",
@@ -4925,7 +6161,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/mɪks/"
+  "ipa": "/mɪks/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "mushroom",
@@ -4937,7 +6176,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmʌʃrʊm/"
+  "ipa": "/ˈmʌʃrʊm/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "noodles",
@@ -4949,7 +6191,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈnuːdlz/"
+  "ipa": "/ˈnuːdlz/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "olive",
@@ -4961,7 +6206,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɒlɪv/"
+  "ipa": "/ˈɒlɪv/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "pasta",
@@ -4973,7 +6221,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpæstə/"
+  "ipa": "/ˈpæstə/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "pear",
@@ -4985,7 +6236,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/peə(r)/"
+  "ipa": "/peə(r)/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "secret",
@@ -4997,7 +6251,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsiːkrət/"
+  "ipa": "/ˈsiːkrət/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "sweetcorn",
@@ -5009,7 +6266,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈswiːtkɔːn/"
+  "ipa": "/ˈswiːtkɔːn/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "takeaway food",
@@ -5021,7 +6281,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈteɪkəweɪ fuːd/"
+  "ipa": "/ˈteɪkəweɪ fuːd/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "unhealthy",
@@ -5033,7 +6296,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ʌnˈhelθi/"
+  "ipa": "/ʌnˈhelθi/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "vegetable",
@@ -5045,7 +6311,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈvedʒtəbl/"
+  "ipa": "/ˈvedʒtəbl/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "view",
@@ -5057,7 +6326,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/vjuː/"
+  "ipa": "/vjuː/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "wonderful",
@@ -5069,7 +6341,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwʌndəfl/"
+  "ipa": "/ˈwʌndəfl/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "yoghurt",
@@ -5081,7 +6356,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈjɒɡət/"
+  "ipa": "/ˈjɒɡət/",
+  "units": [
+   "A2 · Ünite 9"
+  ]
  },
  {
   "word": "accent",
@@ -5093,7 +6371,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈæksent/"
+  "ipa": "/ˈæksent/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "busy",
@@ -5105,7 +6386,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈbɪzi/"
+  "ipa": "/ˈbɪzi/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "camp",
@@ -5117,7 +6401,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kæmp/"
+  "ipa": "/kæmp/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "close",
@@ -5129,7 +6416,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kləʊs/"
+  "ipa": "/kləʊs/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "crazy",
@@ -5141,7 +6431,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkreɪzi/"
+  "ipa": "/ˈkreɪzi/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "deep",
@@ -5153,7 +6446,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/diːp/"
+  "ipa": "/diːp/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "desert",
@@ -5165,7 +6461,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdezət/"
+  "ipa": "/ˈdezət/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "dry",
@@ -5177,7 +6476,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/draɪ/"
+  "ipa": "/draɪ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "east",
@@ -5189,7 +6491,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/iːst/"
+  "ipa": "/iːst/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "equipment",
@@ -5201,7 +6506,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɪˈkwɪpmənt/"
+  "ipa": "/ɪˈkwɪpmənt/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "freeze",
@@ -5213,7 +6521,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/friːz/"
+  "ipa": "/friːz/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "freezing",
@@ -5225,7 +6536,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfriːzɪŋ/"
+  "ipa": "/ˈfriːzɪŋ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "hard worker",
@@ -5237,7 +6551,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/hɑːd ˈwɜːkə(r)/"
+  "ipa": "/hɑːd ˈwɜːkə(r)/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "high",
@@ -5249,7 +6566,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/haɪ/"
+  "ipa": "/haɪ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "icy",
@@ -5261,7 +6581,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈaɪsi/"
+  "ipa": "/ˈaɪsi/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "lake",
@@ -5273,7 +6596,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/leɪk/"
+  "ipa": "/leɪk/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "large",
@@ -5285,7 +6611,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈlɑːdʒ/"
+  "ipa": "/ˈlɑːdʒ/",
+  "units": [
+   "A2 · Ünite 10",
+   "B1 · Ünite 5"
+  ]
  },
  {
   "word": "lighter",
@@ -5297,7 +6627,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈlaɪtə(r)/"
+  "ipa": "/ˈlaɪtə(r)/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "low",
@@ -5309,7 +6642,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ləʊ/"
+  "ipa": "/ləʊ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "north",
@@ -5321,7 +6657,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/nɔːθ/"
+  "ipa": "/nɔːθ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "rain",
@@ -5333,7 +6672,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/reɪn/"
+  "ipa": "/reɪn/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "sandy",
@@ -5345,7 +6687,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsændi/"
+  "ipa": "/ˈsændi/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "score",
@@ -5357,7 +6702,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/skɔː(r)/"
+  "ipa": "/skɔː(r)/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "shine",
@@ -5369,7 +6717,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ʃaɪn/"
+  "ipa": "/ʃaɪn/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "sleeper",
@@ -5381,7 +6732,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈsliːpə(r)/"
+  "ipa": "/ˈsliːpə(r)/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "snow",
@@ -5393,7 +6747,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/snəʊ/"
+  "ipa": "/snəʊ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "south",
@@ -5405,7 +6762,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/saʊθ/"
+  "ipa": "/saʊθ/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "storm",
@@ -5417,7 +6777,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/stɔːm/"
+  "ipa": "/stɔːm/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "survive",
@@ -5429,7 +6792,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/səˈvaɪv/"
+  "ipa": "/səˈvaɪv/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "traffic",
@@ -5441,7 +6807,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtræfɪk/"
+  "ipa": "/ˈtræfɪk/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "tropical",
@@ -5453,7 +6822,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈtrɒpɪkl/"
+  "ipa": "/ˈtrɒpɪkl/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "waterfall",
@@ -5465,7 +6837,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwɔːtəfɔːl/"
+  "ipa": "/ˈwɔːtəfɔːl/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "weather forecast",
@@ -5477,7 +6852,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈweðə ˌfɔːkɑːst/"
+  "ipa": "/ˈweðə ˌfɔːkɑːst/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "west",
@@ -5489,7 +6867,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/west/"
+  "ipa": "/west/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "wet",
@@ -5501,7 +6882,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/wet/"
+  "ipa": "/wet/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "worker",
@@ -5513,7 +6897,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈwɜːkə(r)/"
+  "ipa": "/ˈwɜːkə(r)/",
+  "units": [
+   "A2 · Ünite 10"
+  ]
  },
  {
   "word": "celebrate",
@@ -5525,7 +6912,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈselɪbreɪt/"
+  "ipa": "/ˈselɪbreɪt/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "coach",
@@ -5537,7 +6927,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kəʊtʃ/"
+  "ipa": "/kəʊtʃ/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "community",
@@ -5549,7 +6942,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kəˈmjuːnəti/"
+  "ipa": "/kəˈmjuːnəti/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "excellent",
@@ -5561,7 +6957,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈeksələnt/"
+  "ipa": "/ˈeksələnt/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "fail",
@@ -5573,7 +6972,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/feɪl/"
+  "ipa": "/feɪl/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "focus",
@@ -5586,7 +6988,10 @@
    "günlük"
   ],
   "ipa": "/ˈfəʊkəs/",
-  "note": "focus on + konu"
+  "note": "focus on + konu",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "homeless",
@@ -5598,7 +7003,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhəʊmləs/"
+  "ipa": "/ˈhəʊmləs/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "maximum",
@@ -5610,7 +7018,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmæksɪməm/"
+  "ipa": "/ˈmæksɪməm/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "member",
@@ -5622,7 +7033,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmembə(r)/"
+  "ipa": "/ˈmembə(r)/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "organize",
@@ -5634,7 +7048,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɔːɡənaɪz/"
+  "ipa": "/ˈɔːɡənaɪz/",
+  "units": [
+   "A2 · Ünite 11",
+   "B1 · Ünite 8"
+  ]
  },
  {
   "word": "paint",
@@ -5646,7 +7064,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/peɪnt/"
+  "ipa": "/peɪnt/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "player",
@@ -5658,7 +7079,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpleɪə(r)/"
+  "ipa": "/ˈpleɪə(r)/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "repair",
@@ -5670,7 +7094,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/rɪˈpeə(r)/"
+  "ipa": "/rɪˈpeə(r)/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "resident",
@@ -5682,7 +7109,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈrezɪdənt/"
+  "ipa": "/ˈrezɪdənt/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "scared",
@@ -5694,7 +7124,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/skeəd/"
+  "ipa": "/skeəd/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "tax",
@@ -5706,7 +7139,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/tæks/"
+  "ipa": "/tæks/",
+  "units": [
+   "A2 · Ünite 11"
+  ]
  },
  {
   "word": "acrobat",
@@ -5718,7 +7154,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈækrəbæt/"
+  "ipa": "/ˈækrəbæt/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "action film",
@@ -5730,7 +7169,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈækʃn fɪlm/"
+  "ipa": "/ˈækʃn fɪlm/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "album",
@@ -5742,7 +7184,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈælbəm/"
+  "ipa": "/ˈælbəm/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "animation",
@@ -5754,7 +7199,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌænɪˈmeɪʃn/"
+  "ipa": "/ˌænɪˈmeɪʃn/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "ate (past simple of eat)",
@@ -5767,7 +7215,10 @@
    "günlük"
   ],
   "ipa": "/et, eɪt/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "autistic",
@@ -5779,7 +7230,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɔːˈtɪstɪk/"
+  "ipa": "/ɔːˈtɪstɪk/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "band",
@@ -5791,7 +7245,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/bænd/"
+  "ipa": "/bænd/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "begun (past participle of begin)",
@@ -5804,7 +7261,10 @@
    "günlük"
   ],
   "ipa": "/bɪˈɡʌn/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "black and white",
@@ -5816,7 +7276,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌblæk ən ˈwaɪt/"
+  "ipa": "/ˌblæk ən ˈwaɪt/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "blind",
@@ -5828,7 +7291,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/blaɪnd/"
+  "ipa": "/blaɪnd/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "bought (past simple of buy)",
@@ -5841,7 +7307,10 @@
    "günlük"
   ],
   "ipa": "/bɔːt/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "broke (past simple of break)",
@@ -5854,7 +7323,10 @@
    "günlük"
   ],
   "ipa": "/brəʊk/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "broken (past participle of break)",
@@ -5867,7 +7339,10 @@
    "günlük"
   ],
   "ipa": "/ˈbrəʊkən/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "clap",
@@ -5879,7 +7354,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/klæp/"
+  "ipa": "/klæp/",
+  "units": [
+   "A2 · Ünite 12",
+   "B1 · Ünite 9"
+  ]
  },
  {
   "word": "collection",
@@ -5891,7 +7370,11 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/kəˈlekʃn/"
+  "ipa": "/kəˈlekʃn/",
+  "units": [
+   "A2 · Ünite 12",
+   "B1 · Ünite 5"
+  ]
  },
  {
   "word": "comedy",
@@ -5903,7 +7386,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɒmədi/"
+  "ipa": "/ˈkɒmədi/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "concert",
@@ -5915,7 +7401,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈkɒnsət/"
+  "ipa": "/ˈkɒnsət/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "deaf",
@@ -5927,7 +7416,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/def/"
+  "ipa": "/def/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "drama",
@@ -5939,7 +7431,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈdrɑːmə/"
+  "ipa": "/ˈdrɑːmə/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "drank (past simple of drink)",
@@ -5952,7 +7447,10 @@
    "günlük"
   ],
   "ipa": "/dræŋk/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "driven (past participle of drive)",
@@ -5965,7 +7463,10 @@
    "günlük"
   ],
   "ipa": "/ˈdrɪvn/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "drove (past simple of drive)",
@@ -5978,7 +7479,10 @@
    "günlük"
   ],
   "ipa": "/drəʊv/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "drum",
@@ -5990,7 +7494,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/drʌm/"
+  "ipa": "/drʌm/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "drunk (past participle of drink)",
@@ -6003,7 +7510,10 @@
    "günlük"
   ],
   "ipa": "/drʌŋk/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "eaten (past participle of eat)",
@@ -6016,7 +7526,10 @@
    "günlük"
   ],
   "ipa": "/ˈiːtn/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "experience",
@@ -6028,7 +7541,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ɪkˈspɪəriəns/"
+  "ipa": "/ɪkˈspɪəriəns/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "future",
@@ -6040,7 +7556,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈfjuːtʃə(r)/"
+  "ipa": "/ˈfjuːtʃə(r)/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "gallery",
@@ -6052,7 +7571,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɡæləri/"
+  "ipa": "/ˈɡæləri/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "gave (past simple of give)",
@@ -6065,7 +7587,10 @@
    "günlük"
   ],
   "ipa": "/ɡeɪv/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "given (past participle of give)",
@@ -6078,7 +7603,10 @@
    "günlük"
   ],
   "ipa": "/ˈɡɪvn/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "gone (past participle of go)",
@@ -6091,7 +7619,10 @@
    "günlük"
   ],
   "ipa": "/ɡɒn/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "grew (past simple of grow)",
@@ -6104,7 +7635,10 @@
    "günlük"
   ],
   "ipa": "/ɡruː/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "grown (past participle of grow)",
@@ -6117,7 +7651,10 @@
    "günlük"
   ],
   "ipa": "/ɡrəʊn/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "hang on",
@@ -6129,7 +7666,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhæŋ ɒn/"
+  "ipa": "/ˈhæŋ ɒn/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "heard (past participle of hear)",
@@ -6142,7 +7682,10 @@
    "günlük"
   ],
   "ipa": "/hɜːd/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "helicopter",
@@ -6154,7 +7697,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈhelɪkɒptə(r)/"
+  "ipa": "/ˈhelɪkɒptə(r)/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "independence",
@@ -6166,7 +7712,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌɪndɪˈpendəns/"
+  "ipa": "/ˌɪndɪˈpendəns/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "instrument",
@@ -6178,7 +7727,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɪnstrəmənt/"
+  "ipa": "/ˈɪnstrəmənt/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "lesson",
@@ -6190,7 +7742,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈlesn/"
+  "ipa": "/ˈlesn/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "love story",
@@ -6202,7 +7757,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈlʌv ˌstɔːri/"
+  "ipa": "/ˈlʌv ˌstɔːri/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "met (past participle of meet)",
@@ -6215,7 +7773,10 @@
    "günlük"
   ],
   "ipa": "/met/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "music festival",
@@ -6227,7 +7788,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmjuːzɪk ˌfestɪvl/"
+  "ipa": "/ˈmjuːzɪk ˌfestɪvl/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "musical",
@@ -6239,7 +7803,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈmjuːzɪkl/"
+  "ipa": "/ˈmjuːzɪkl/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "opera",
@@ -6251,7 +7818,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈɒprə/"
+  "ipa": "/ˈɒprə/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "painting lesson",
@@ -6263,7 +7833,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈpeɪntɪŋ ˌlesn/"
+  "ipa": "/ˈpeɪntɪŋ ˌlesn/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "play",
@@ -6275,7 +7848,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/pleɪ/"
+  "ipa": "/pleɪ/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "prefer",
@@ -6288,7 +7864,10 @@
    "günlük"
   ],
   "ipa": "/prɪˈfɜː(r)/",
-  "note": "prefer A to B / prefer to + fiil"
+  "note": "prefer A to B / prefer to + fiil",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "prize",
@@ -6300,7 +7879,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/praɪz/"
+  "ipa": "/praɪz/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "ran (past simple of run)",
@@ -6313,7 +7895,10 @@
    "günlük"
   ],
   "ipa": "/ræn/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "romantic film",
@@ -6325,7 +7910,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/rəʊˈmæntɪk fɪlm/"
+  "ipa": "/rəʊˈmæntɪk fɪlm/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "saw (past simple of see)",
@@ -6338,7 +7926,10 @@
    "günlük"
   ],
   "ipa": "/sɔː/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "scary",
@@ -6350,7 +7941,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˈskeəri/"
+  "ipa": "/ˈskeəri/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "science fiction film",
@@ -6362,7 +7956,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/ˌsaɪəns ˈfɪkʃn fɪlm/"
+  "ipa": "/ˌsaɪəns ˈfɪkʃn fɪlm/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "seen (past participle of see)",
@@ -6375,7 +7972,10 @@
    "günlük"
   ],
   "ipa": "/siːn/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "set (past participle of set)",
@@ -6388,7 +7988,10 @@
    "günlük"
   ],
   "ipa": "/set/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "spoke (past simple of speak)",
@@ -6401,7 +8004,10 @@
    "günlük"
   ],
   "ipa": "/spəʊk/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "spoken (past participle of speak)",
@@ -6414,7 +8020,10 @@
    "günlük"
   ],
   "ipa": "/ˈspəʊkən/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "stage",
@@ -6426,7 +8035,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/steɪdʒ/"
+  "ipa": "/steɪdʒ/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "star",
@@ -6438,7 +8050,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/stɑː(r)/"
+  "ipa": "/stɑː(r)/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "surprise",
@@ -6450,7 +8065,10 @@
    "A2",
    "günlük"
   ],
-  "ipa": "/səˈpraɪz/"
+  "ipa": "/səˈpraɪz/",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "went (past simple of go)",
@@ -6463,7 +8081,10 @@
    "günlük"
   ],
   "ipa": "/went/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "woke up (past simple of wake up)",
@@ -6476,7 +8097,10 @@
    "günlük"
   ],
   "ipa": "/wəʊk ˈʌp/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "woken (past participle of wake)",
@@ -6489,7 +8113,10 @@
    "günlük"
   ],
   "ipa": "/ˈwəʊkən/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "written (past participle of write)",
@@ -6502,7 +8129,10 @@
    "günlük"
   ],
   "ipa": "/ˈrɪtn/",
-  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır."
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  },
  {
   "word": "wrote (past simple of write)",
@@ -6515,6 +8145,9 @@
    "günlük"
   ],
   "ipa": "/rəʊt/",
-  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır."
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ]
  }
 ]
