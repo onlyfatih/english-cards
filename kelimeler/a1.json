@@ -62,7 +62,8 @@
   "ipa": "/ˈkɒntækt/",
   "units": [
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "contact – contacted – contacted"
  },
  {
   "word": "cost",
@@ -73,12 +74,14 @@
   "tags": [
    "A1",
    "günlük",
-   "öncelikli"
+   "öncelikli",
+   "düzensiz fiil"
   ],
   "ipa": "/kɒst/",
   "units": [
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "cost – cost – cost"
  },
  {
   "word": "each other",
@@ -306,7 +309,8 @@
    "A1 · Ünite 8",
    "A2 · Ünite 6",
    "B1 · Ünite 2"
-  ]
+  ],
+  "forms": "collect – collected – collected"
  },
  {
   "word": "foundation",
@@ -354,7 +358,8 @@
   "ipa": "/rɪˈtɜːn/",
   "units": [
    "A1 · Ünite 8"
-  ]
+  ],
+  "forms": "return – returned – returned"
  },
  {
   "word": "storyteller",
@@ -467,7 +472,8 @@
   "units": [
    "A1 · Ünite 9",
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "happen – happened – happened"
  },
  {
   "word": "in fact",
@@ -516,7 +522,8 @@
   "ipa": "/mɪs/",
   "units": [
    "A1 · Ünite 9"
-  ]
+  ],
+  "forms": "miss – missed – missed"
  },
  {
   "word": "mistake",
@@ -549,7 +556,8 @@
   "ipa": "/ˈrɪəlaɪz/",
   "units": [
    "A1 · Ünite 9"
-  ]
+  ],
+  "forms": "realize – realized – realized"
  },
  {
   "word": "receipt",
@@ -627,12 +635,14 @@
   "tags": [
    "A1",
    "günlük",
-   "öncelikli"
+   "öncelikli",
+   "düzensiz fiil"
   ],
   "ipa": "/ˌθrəʊ əˈweɪ/",
   "units": [
    "A1 · Ünite 9"
-  ]
+  ],
+  "forms": "throw away – threw away – thrown away"
  },
  {
   "word": "chance",
@@ -842,7 +852,8 @@
   "ipa": "/ˈɑːnsə(r)/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "answer – answered – answered"
  },
  {
   "word": "ask",
@@ -852,12 +863,17 @@
   "exampleTr": "Bana bir soru sor.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
   ],
   "ipa": "/ɑːsk/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "ask – asked – asked",
+  "pattern": "to",
+  "patternEx": "She asked to see the test results."
  },
  {
   "word": "check",
@@ -872,7 +888,8 @@
   "ipa": "/tʃek/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "check – checked – checked"
  },
  {
   "word": "circle",
@@ -887,7 +904,8 @@
   "ipa": "/ˈsɜːkl/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "circle – circled – circled"
  },
  {
   "word": "compare",
@@ -903,7 +921,8 @@
   "note": "compare A with/to B veya compare + çoğul isim",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "compare – compared – compared"
  },
  {
   "word": "complete",
@@ -918,7 +937,8 @@
   "ipa": "/kəmˈpliːt/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "complete – completed – completed"
  },
  {
   "word": "conversation",
@@ -964,7 +984,8 @@
   "ipa": "/kəˈrekt/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "correct – corrected – corrected"
  },
  {
   "word": "exercise",
@@ -989,12 +1010,14 @@
   "exampleTr": "Hatayı bul.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/faɪnd/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "find – found – found"
  },
  {
   "word": "full stop",
@@ -1042,7 +1065,8 @@
    "A1 · Sınıf Dili",
    "A1 · Ünite 4",
    "A2 · Ünite 11"
-  ]
+  ],
+  "forms": "help – helped – helped"
  },
  {
   "word": "listen",
@@ -1059,7 +1083,8 @@
   "units": [
    "A1 · Sınıf Dili",
    "A2 · Ünite 2"
-  ]
+  ],
+  "forms": "listen – listened – listened"
  },
  {
   "word": "look at",
@@ -1075,7 +1100,8 @@
   "note": "look at + bakılan şey",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "look at – looked at – looked at"
  },
  {
   "word": "mark",
@@ -1090,7 +1116,8 @@
   "ipa": "/mɑːk/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "mark – marked – marked"
  },
  {
   "word": "match",
@@ -1106,7 +1133,8 @@
   "note": "match A to B",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "match – matched – matched"
  },
  {
   "word": "noun",
@@ -1161,13 +1189,18 @@
   "exampleTr": "Partnerinle İngilizce konuşma pratiği yap.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
   ],
   "ipa": "/ˈpræktɪs/",
   "note": "practise + fiil-ing. Amerikan İngilizcesinde practice yazılır.",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "practise – practised – practised",
+  "pattern": "ing",
+  "patternEx": "I practise speaking English every day."
  },
  {
   "word": "prompt",
@@ -1192,12 +1225,14 @@
   "exampleTr": "Kelimeleri doğru sıraya koy.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/pʊt/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "put – put – put"
  },
  {
   "word": "question",
@@ -1222,14 +1257,16 @@
   "exampleTr": "Cümleyi tekrar oku.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/riːd/",
   "units": [
    "A1 · Sınıf Dili",
    "A1 · Ünite 4",
    "A2 · Ünite 2"
-  ]
+  ],
+  "forms": "read – read – read"
  },
  {
   "word": "recognize",
@@ -1244,7 +1281,8 @@
   "ipa": "/ˈrekəɡnaɪz/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "recognize – recognized – recognized"
  },
  {
   "word": "repeat",
@@ -1259,7 +1297,8 @@
   "ipa": "/rɪˈpiːt/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "repeat – repeated – repeated"
  },
  {
   "word": "respond",
@@ -1275,7 +1314,8 @@
   "note": "respond to + kişi/şey",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "respond – responded – responded"
  },
  {
   "word": "say",
@@ -1285,12 +1325,14 @@
   "exampleTr": "Adını söyle.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/seɪ/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "say – said – said"
  },
  {
   "word": "statement",
@@ -1336,7 +1378,8 @@
   "note": "swap + değiş tokuş edilen şey",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "swap – swapped – swapped"
  },
  {
   "word": "take turns",
@@ -1369,7 +1412,8 @@
   "units": [
    "A1 · Sınıf Dili",
    "A2 · Ünite 6"
-  ]
+  ],
+  "forms": "talk – talked – talked"
  },
  {
   "word": "underline",
@@ -1384,7 +1428,8 @@
   "ipa": "/ˌʌndəˈlaɪn/",
   "units": [
    "A1 · Sınıf Dili"
-  ]
+  ],
+  "forms": "underline – underlined – underlined"
  },
  {
   "word": "understand",
@@ -1394,13 +1439,15 @@
   "exampleTr": "Soruyu anlamıyorum.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ˌʌndəˈstænd/",
   "units": [
    "A1 · Sınıf Dili",
    "B1 · Ünite 8"
-  ]
+  ],
+  "forms": "understand – understood – understood"
  },
  {
   "word": "use",
@@ -1417,7 +1464,8 @@
    "A1 · Sınıf Dili",
    "A2 · Ünite 6",
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "use – used – used"
  },
  {
   "word": "with",
@@ -1450,7 +1498,8 @@
    "A1 · Sınıf Dili",
    "A1 · Ünite 4",
    "A2 · Ünite 2"
-  ]
+  ],
+  "forms": "work – worked – worked"
  },
  {
   "word": "write",
@@ -1460,13 +1509,15 @@
   "exampleTr": "Adını en üste yaz.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/raɪt/",
   "units": [
    "A1 · Sınıf Dili",
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "write – wrote – written"
  },
  {
   "word": "address",
@@ -1513,7 +1564,8 @@
   "note": "I ile kullanılır.",
   "units": [
    "A1 · Ünite 1"
-  ]
+  ],
+  "forms": "be – was/were – been"
  },
  {
   "word": "and",
@@ -1544,7 +1596,8 @@
   "note": "You, we, they ve çoğul isimlerle kullanılır.",
   "units": [
    "A1 · Ünite 1"
-  ]
+  ],
+  "forms": "be – was/were – been"
  },
  {
   "word": "be",
@@ -1554,12 +1607,14 @@
   "exampleTr": "Doktor olmak istiyorum.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/biː/",
   "units": [
    "A1 · Ünite 1"
-  ]
+  ],
+  "forms": "be – was/were – been"
  },
  {
   "word": "business",
@@ -1847,7 +1902,8 @@
   "units": [
    "A1 · Ünite 1",
    "A2 · Ünite 1"
-  ]
+  ],
+  "forms": "introduce – introduced – introduced"
  },
  {
   "word": "is",
@@ -1863,7 +1919,8 @@
   "note": "He, she, it ve tekil isimlerle kullanılır.",
   "units": [
    "A1 · Ünite 1"
-  ]
+  ],
+  "forms": "be – was/were – been"
  },
  {
   "word": "last name",
@@ -2026,12 +2083,14 @@
   "exampleTr": "Adını nasıl heceliyorsun?",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/spel/",
   "units": [
    "A1 · Ünite 1"
-  ]
+  ],
+  "forms": "spell – spelt/spelled – spelt/spelled"
  },
  {
   "word": "study",
@@ -2047,7 +2106,8 @@
   "units": [
    "A1 · Ünite 1",
    "A1 · Ünite 4"
-  ]
+  ],
+  "forms": "study – studied – studied"
  },
  {
   "word": "thanks",
@@ -4566,7 +4626,8 @@
   "ipa": "/ˈmesɪdʒ/",
   "units": [
    "A1 · Ünite 3"
-  ]
+  ],
+  "forms": "message – messaged – messaged"
  },
  {
   "word": "mobile phone",
@@ -5286,7 +5347,8 @@
   "units": [
    "A1 · Ünite 4",
    "A2 · Ünite 6"
-  ]
+  ],
+  "forms": "call – called – called"
  },
  {
   "word": "card games",
@@ -5394,7 +5456,8 @@
   "units": [
    "A1 · Ünite 4",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "cycle – cycled – cycled"
  },
  {
   "word": "Denmark",
@@ -5465,12 +5528,14 @@
   "exampleTr": "İşe arabayla gideriz.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/draɪv/",
   "units": [
    "A1 · Ünite 4"
-  ]
+  ],
+  "forms": "drive – drove – driven"
  },
  {
   "word": "early",
@@ -5618,12 +5683,14 @@
   "exampleTr": "Saat kaçta kalkarsın?",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ɡet ˈʌp/",
   "units": [
    "A1 · Ünite 4"
-  ]
+  ],
+  "forms": "get up – got up – got up"
  },
  {
   "word": "go",
@@ -5633,13 +5700,15 @@
   "exampleTr": "İşe trenle giderim.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ɡəʊ/",
   "units": [
    "A1 · Ünite 4",
    "A2 · Ünite 2"
-  ]
+  ],
+  "forms": "go – went – gone"
  },
  {
   "word": "go abroad",
@@ -5664,12 +5733,14 @@
   "exampleTr": "Cumartesileri arkadaşlarla dışarı çıkarız.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ɡəʊ ˈaʊt/",
   "units": [
    "A1 · Ünite 4"
-  ]
+  ],
+  "forms": "go out – went out – gone out"
  },
  {
   "word": "go to bed",
@@ -5724,12 +5795,14 @@
   "exampleTr": "Arabam yok.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/hæv/",
   "units": [
    "A1 · Ünite 4"
-  ]
+  ],
+  "forms": "have – had – had"
  },
  {
   "word": "have a bath",
@@ -5846,12 +5919,17 @@
   "exampleTr": "Bryan ve Anna müziği sever.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
   ],
   "ipa": "/laɪk/",
   "units": [
    "A1 · Ünite 4"
-  ]
+  ],
+  "forms": "like – liked – liked",
+  "pattern": "both",
+  "patternEx": "I like reading. / I like to read."
  },
  {
   "word": "live",
@@ -5866,7 +5944,8 @@
   "ipa": "/lɪv/",
   "units": [
    "A1 · Ünite 4"
-  ]
+  ],
+  "forms": "live – lived – lived"
  },
  {
   "word": "lives",
@@ -5921,12 +6000,17 @@
   "exampleTr": "Bir not defterine ihtiyacım var.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
   ],
   "ipa": "/niːd/",
   "units": [
    "A1 · Ünite 4"
-  ]
+  ],
+  "forms": "need – needed – needed",
+  "pattern": "to",
+  "patternEx": "I need to call the client."
  },
  {
   "word": "newspaper",
@@ -6016,7 +6100,8 @@
   "ipa": "/pleɪ/",
   "units": [
    "A2 · Ünite 6"
-  ]
+  ],
+  "forms": "play – played – played"
  },
  {
   "word": "pound",
@@ -6162,13 +6247,15 @@
   "exampleTr": "Yoksul ailelerden gelen gençlere ders veriyorlar.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/tiːtʃ/",
   "units": [
    "A1 · Ünite 4",
    "A2 · Ünite 11"
-  ]
+  ],
+  "forms": "teach – taught – taught"
  },
  {
   "word": "tennis",
@@ -6262,7 +6349,8 @@
   "units": [
    "A1 · Ünite 4",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "walk – walked – walked"
  },
  {
   "word": "watch",
@@ -6278,7 +6366,8 @@
   "units": [
    "A1 · Ünite 4",
    "A2 · Ünite 6"
-  ]
+  ],
+  "forms": "watch – watched – watched"
  },
  {
   "word": "writer",
@@ -6683,13 +6772,15 @@
   "exampleTr": "Bileti nereden alabilirim?",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/baɪ/",
   "units": [
    "A1 · Ünite 5",
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "buy – bought – bought"
  },
  {
   "word": "casual",
@@ -6720,7 +6811,8 @@
   "units": [
    "A1 · Ünite 5",
    "A2 · Ünite 6"
-  ]
+  ],
+  "forms": "change – changed – changed"
  },
  {
   "word": "cinema",
@@ -6751,7 +6843,8 @@
   "ipa": "/kləʊz/",
   "units": [
    "A1 · Ünite 5"
-  ]
+  ],
+  "forms": "close – closed – closed"
  },
  {
   "word": "clothes",
@@ -6854,13 +6947,15 @@
   "exampleTr": "Ailen akşam yemeğini ne zaman yer?",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/iːt/",
   "units": [
    "A1 · Ünite 5",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "eat – ate – eaten"
  },
  {
   "word": "Europe",
@@ -7328,12 +7423,14 @@
   "exampleTr": "Otobüs 9.35'te kalkıyor.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/liːv/",
   "units": [
    "A1 · Ünite 5"
-  ]
+  ],
+  "forms": "leave – left – left"
  },
  {
   "word": "leg",
@@ -7545,7 +7642,8 @@
   "ipa": "/ˈəʊpən/",
   "units": [
    "A1 · Ünite 5"
-  ]
+  ],
+  "forms": "open – opened – opened"
  },
  {
   "word": "opening times",
@@ -7768,12 +7866,14 @@
   "exampleTr": "İngilizce konuşuyor musun?",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/spiːk/",
   "units": [
    "A1 · Ünite 5"
-  ]
+  ],
+  "forms": "speak – spoke – spoken"
  },
  {
   "word": "sports",
@@ -7907,12 +8007,14 @@
   "exampleTr": "Ayakkabıların ayaklarına zararlı olduğunu düşünüyorlar.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/θɪŋk/",
   "units": [
    "A1 · Ünite 5"
-  ]
+  ],
+  "forms": "think – thought – thought"
  },
  {
   "word": "top",
@@ -7991,7 +8093,8 @@
    "A1 · Ünite 5",
    "A2 · Ünite 4",
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "travel – travelled – travelled"
  },
  {
   "word": "trousers",
@@ -8095,12 +8198,14 @@
   "exampleTr": "İşte sık sık şık kıyafetler giyerim.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/weə(r)/",
   "units": [
    "A1 · Ünite 5"
-  ]
+  ],
+  "forms": "wear – wore – worn"
  },
  {
   "word": "white",
@@ -8266,7 +8371,8 @@
   "units": [
    "A1 · Ünite 6",
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "arrive – arrived – arrived"
  },
  {
   "word": "bakery",
@@ -8358,7 +8464,8 @@
   "ipa": "/bʊk/",
   "units": [
    "A1 · Ünite 6"
-  ]
+  ],
+  "forms": "book – booked – booked"
  },
  {
   "word": "broken",
@@ -8676,12 +8783,14 @@
   "exampleTr": "Lütfen bana kodu ver.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ɡɪv/",
   "units": [
    "A1 · Ünite 6"
-  ]
+  ],
+  "forms": "give – gave – given"
  },
  {
   "word": "golf course",
@@ -8924,13 +9033,18 @@
   "exampleTr": "Lewisburg'da yaşıyorum ve burayı çok seviyorum.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
   ],
   "ipa": "/lʌv/",
   "units": [
    "A1 · Ünite 6",
    "A2 · Ünite 6"
-  ]
+  ],
+  "forms": "love – loved – loved",
+  "pattern": "both",
+  "patternEx": "I love travelling."
  },
  {
   "word": "lucky",
@@ -9170,12 +9284,14 @@
   "exampleTr": "Yardım etmesi için birini göndereceğim.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/send/",
   "units": [
    "A1 · Ünite 6"
-  ]
+  ],
+  "forms": "send – sent – sent"
  },
  {
   "word": "shower",
@@ -9356,12 +9472,18 @@
   "exampleTr": "Pencerenin yanındaki dolaba bak.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
   ],
   "ipa": "/traɪ/",
   "units": [
    "A1 · Ünite 6"
-  ]
+  ],
+  "forms": "try – tried – tried",
+  "pattern": "diff",
+  "patternEx": "Try restarting the app. / I tried to open it, but I couldn't.",
+  "patternNote": "try doing: bir yöntem olarak denemek · try to do: yapmaya çalışmak (zor)"
  },
  {
   "word": "visitor",
@@ -9575,7 +9697,8 @@
   "ipa": "/kʊk/",
   "units": [
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "cook – cooked – cooked"
  },
  {
   "word": "dance",
@@ -9590,7 +9713,8 @@
   "ipa": "/dɑːns/",
   "units": [
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "dance – danced – danced"
  },
  {
   "word": "dolphin",
@@ -9660,12 +9784,14 @@
   "exampleTr": "Kuşlar uçabilir.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/flaɪ/",
   "units": [
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "fly – flew – flown"
  },
  {
   "word": "foreign language",
@@ -9765,12 +9891,17 @@
   "exampleTr": "Tenis oynamaktan nefret ederim.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
   ],
   "ipa": "/heɪt/",
   "units": [
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "hate – hated – hated",
+  "pattern": "both",
+  "patternEx": "I hate waking up early."
  },
  {
   "word": "hobby",
@@ -9795,12 +9926,14 @@
   "exampleTr": "Zeki hayvanlar biliyor musun?",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/nəʊ/",
   "units": [
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "know – knew – known"
  },
  {
   "word": "Lebanon",
@@ -9921,7 +10054,8 @@
   "units": [
    "A1 · Ünite 7",
    "B1 · Ünite 1"
-  ]
+  ],
+  "forms": "record – recorded – recorded"
  },
  {
   "word": "remember",
@@ -9931,13 +10065,19 @@
   "exampleTr": "İnsanların yüzlerini hatırlar.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
   ],
   "ipa": "/rɪˈmembə(r)/",
   "units": [
    "A1 · Ünite 7",
    "B1 · Ünite 8"
-  ]
+  ],
+  "forms": "remember – remembered – remembered",
+  "pattern": "diff",
+  "patternEx": "Remember to lock the door. / I remember locking the door.",
+  "patternNote": "remember to do: yapmayı unutmamak (gelecek) · remember doing: yaptığını hatırlamak (geçmiş)"
  },
  {
   "word": "research",
@@ -9963,13 +10103,15 @@
   "exampleTr": "Motosiklet sürebiliyor.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/raɪd/",
   "units": [
    "A1 · Ünite 7",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "ride – rode – ridden"
  },
  {
   "word": "run",
@@ -9979,13 +10121,15 @@
   "exampleTr": "Hızlı koşamam.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/rʌn/",
   "units": [
    "A1 · Ünite 7",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "run – ran – run"
  },
  {
   "word": "seat",
@@ -10041,13 +10185,15 @@
   "exampleTr": "Murphy şarkı söyleyebiliyor ve konuşabiliyor.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/sɪŋ/",
   "units": [
    "A1 · Ünite 7",
    "A1 · Ünite 10"
-  ]
+  ],
+  "forms": "sing – sang – sung"
  },
  {
   "word": "skill",
@@ -10119,13 +10265,15 @@
   "exampleTr": "İyi yüzebiliyorsun.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/swɪm/",
   "units": [
    "A1 · Ünite 7",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "swim – swam – swum"
  },
  {
   "word": "swimmer",
@@ -10216,7 +10364,8 @@
   "ipa": "/taɪp/",
   "units": [
    "A1 · Ünite 7"
-  ]
+  ],
+  "forms": "type – typed – typed"
  },
  {
   "word": "typist",
@@ -10444,7 +10593,8 @@
   "ipa": "/daɪ/",
   "units": [
    "A1 · Ünite 8"
-  ]
+  ],
+  "forms": "die – died – died"
  },
  {
   "word": "document",
@@ -10484,13 +10634,15 @@
   "exampleTr": "Onun büyüyüşünü izliyoruz.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ɡrəʊ ˈʌp/",
   "units": [
    "A1 · Ünite 8",
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "grow up – grew up – grown up"
  },
  {
   "word": "horse",
@@ -11136,13 +11288,15 @@
   "exampleTr": "Deborah, Clive'ı ziyaret etmek için sık sık İngiltere'ye gelirdi.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/kʌm/",
   "units": [
    "A1 · Ünite 9",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "come – came – come"
  },
  {
   "word": "comedian",
@@ -11212,13 +11366,15 @@
   "exampleTr": "Mutfaktaydım ve buzdolabı üstüme düştü.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/fɔːl/",
   "units": [
    "A1 · Ünite 9",
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "fall – fell – fallen"
  },
  {
   "word": "fall in love",
@@ -11243,13 +11399,20 @@
   "exampleTr": "Ekiple toplantımın saatini unuttum.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
   ],
   "ipa": "/fəˈɡet/",
   "units": [
    "A1 · Ünite 9",
    "A2 · Ünite 3"
-  ]
+  ],
+  "forms": "forget – forgot – forgotten",
+  "pattern": "diff",
+  "patternEx": "Don't forget to call me. / I'll never forget meeting you.",
+  "patternNote": "forget to do: yapmayı unutmak · forget doing: yaptığını unutmak"
  },
  {
   "word": "get",
@@ -11259,12 +11422,14 @@
   "exampleTr": "Bugün neden otobüse bindin?",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ɡet/",
   "units": [
    "A1 · Ünite 9"
-  ]
+  ],
+  "forms": "get – got – got"
  },
  {
   "word": "have a good time",
@@ -11352,12 +11517,14 @@
   "exampleTr": "Diaz, onu sıcak tutmak için cüzdanını ve ceketini verdi.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/kiːp/",
   "units": [
    "A1 · Ünite 9"
-  ]
+  ],
+  "forms": "keep – kept – kept"
  },
  {
   "word": "knife",
@@ -11383,13 +11550,15 @@
   "exampleTr": "Çok hastalandı ve hafızasını kaybetti.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/luːz/",
   "units": [
    "A1 · Ünite 9",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "lose – lost – lost"
  },
  {
   "word": "meet",
@@ -11399,12 +11568,14 @@
   "exampleTr": "Kocam John ile beş yaşındayken tanıştım!",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/miːt/",
   "units": [
    "A1 · Ünite 9"
-  ]
+  ],
+  "forms": "meet – met – met"
  },
  {
   "word": "memory",
@@ -11460,12 +11631,14 @@
   "exampleTr": "Festivalde birçok farklı şey gördük.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/siː/",
   "units": [
    "A1 · Ünite 9"
-  ]
+  ],
+  "forms": "see – saw – seen"
  },
  {
   "word": "sell",
@@ -11475,12 +11648,14 @@
   "exampleTr": "Deborah Londra'daki dairelerini sattı ve ABD'ye geri taşındı.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/sel/",
   "units": [
    "A1 · Ünite 9"
-  ]
+  ],
+  "forms": "sell – sold – sold"
  },
  {
   "word": "service",
@@ -11505,13 +11680,15 @@
   "exampleTr": "Kötü uyudum, bu yüzden çok geç kalktım.",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/sliːp/",
   "units": [
    "A1 · Ünite 9",
    "A2 · Ünite 7"
-  ]
+  ],
+  "forms": "sleep – slept – slept"
  },
  {
   "word": "snowy",
@@ -12016,7 +12193,8 @@
   "ipa": "/dʒɔɪn/",
   "units": [
    "A1 · Ünite 10"
-  ]
+  ],
+  "forms": "join – joined – joined"
  },
  {
   "word": "learn a new language",
@@ -12122,7 +12300,8 @@
   "ipa": "/ˈɔːdə(r)/",
   "units": [
    "A1 · Ünite 10"
-  ]
+  ],
+  "forms": "order – ordered – ordered"
  },
  {
   "word": "organization",
@@ -12288,12 +12467,16 @@
   "exampleTr": "Yiyecek bir şey ister misin?",
   "tags": [
    "A1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
   ],
   "ipa": "/wʊd ˈlaɪk/",
   "note": "would like + isim veya to + fiil.",
   "units": [
    "A1 · Ünite 10"
-  ]
+  ],
+  "pattern": "to",
+  "patternEx": "I would like to ask a question."
  }
 ]

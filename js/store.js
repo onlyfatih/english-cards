@@ -24,6 +24,9 @@
     return clean(s).toLocaleLowerCase('tr').replace(/[.!?;:,]+$/g, '').trim();
   }
 
+  var PATTERNS = ['ing', 'to', 'both', 'diff'];
+  function cleanPattern(p) { p = clean(p).toLowerCase(); return PATTERNS.indexOf(p) >= 0 ? p : ''; }
+
   // Aynı kelime + aynı anlam => aynı kart
   function dedupeKey(word, meaning) { return norm(word) + '|' + norm(meaning); }
 
@@ -56,6 +59,10 @@
         example: clean(o.example),
         exampleTr: clean(o.exampleTr),
         note: clean(o.note),
+        forms: clean(o.forms),
+        pattern: cleanPattern(o.pattern),
+        patternEx: clean(o.patternEx),
+        patternNote: clean(o.patternNote),
         tags: cleanTags(o.tags),
         units: cleanTags(o.units),
         createdAt: now,
@@ -93,7 +100,8 @@
     var header = rows[0].map(function (h) { return h.trim().toLowerCase(); });
     var map = { word: 'word', kelime: 'word', meaning: 'meaning', anlam: 'meaning', pos: 'pos', tur: 'pos', 'tür': 'pos',
       example: 'example', ornek: 'example', 'örnek': 'example', exampletr: 'exampleTr', tags: 'tags', etiket: 'tags',
-      etiketler: 'tags', note: 'note', not: 'note', ipa: 'ipa' };
+      etiketler: 'tags', note: 'note', not: 'note', ipa: 'ipa', forms: 'forms', 'v1-v2-v3': 'forms', pattern: 'pattern',
+      patternex: 'patternEx', patternnote: 'patternNote' };
     var cols = header.map(function (h) { return map[h] || null; });
     if (cols.indexOf('word') < 0) return { records: [], errors: ['İlk satırda "word" sütunu bulunamadı.'] };
     var records = rows.slice(1).map(function (r) {
@@ -191,6 +199,7 @@
   /* ---------- İçerik içe aktarma (kelime listesi) ----------
    * Mevcut kartlarla karşılaştırır, tek bir işlemde yazar. Kopya eklenmez.
    * Mevcut kartta örnek/tür eksikse ve gelen kayıtta varsa eksikler tamamlanır. */
+  var FILL_FIELDS = ['pos', 'ipa', 'example', 'exampleTr', 'note', 'forms', 'pattern', 'patternEx', 'patternNote'];
   function planImport(existing, records, extraTags) {
     var byKey = {};
     existing.forEach(function (c) { byKey[dedupeKey(c.word, c.meaning)] = c; });
@@ -208,7 +217,7 @@
         var isNewOne = newIds[ex.id];
         var target = isNewOne ? ex : (updMap[ex.id] || JSON.parse(JSON.stringify(ex)));
         var changed = false;
-        ['pos', 'ipa', 'example', 'exampleTr', 'note'].forEach(function (f) {
+        FILL_FIELDS.forEach(function (f) {
           if (!target[f] && c[f]) { target[f] = c[f]; changed = true; }
         });
         var merged = cleanTags((target.tags || []).concat(c.tags));
@@ -228,8 +237,9 @@
 
   /* ---------- Yedek ---------- */
 
-  function makeBackup(cards, settings) {
+  function makeBackup(cards, settings, drill) {
     return {
+      drill: drill || {},
       app: APP_ID,
       type: 'backup',
       version: 1,
@@ -265,6 +275,7 @@
       cards.push({
         id: c.id, word: clean(c.word), meaning: clean(c.meaning), pos: clean(c.pos), ipa: clean(c.ipa),
         example: clean(c.example), exampleTr: clean(c.exampleTr), note: clean(c.note),
+        forms: clean(c.forms), pattern: cleanPattern(c.pattern), patternEx: clean(c.patternEx), patternNote: clean(c.patternNote),
         tags: cleanTags(c.tags || []), units: cleanTags(c.units || []), createdAt: +c.createdAt || Date.now(), updatedAt: +c.updatedAt || 0,
         order: +c.order || +c.createdAt || 0, srs: c.srs || null
       });
@@ -276,7 +287,30 @@
       if (+s.newPerDay >= 0 && +s.newPerDay <= 100) settings.newPerDay = +s.newPerDay;
       if (s.direction === 'tr-en' || s.direction === 'en-tr') settings.direction = s.direction;
     }
-    return { errors: errors, cards: cards, settings: settings };
+    return { errors: errors, cards: cards, settings: settings, drill: cleanDrill(data.drill) };
+  }
+
+  /* Alıştırma sonuçları: { soruId: { r: doğru, w: yanlış, d: 'YYYY-AA-GG', last: 1|0 } } */
+  function cleanDrill(d) {
+    var out = {};
+    if (!d || typeof d !== 'object' || Array.isArray(d)) return out;
+    Object.keys(d).slice(0, 20000).forEach(function (k) {
+      var v = d[k];
+      if (!v || typeof v !== 'object' || k.length > 100) return;
+      out[k] = { r: Math.max(0, Math.floor(+v.r) || 0), w: Math.max(0, Math.floor(+v.w) || 0),
+        d: /^\d{4}-\d{2}-\d{2}$/.test(v.d) ? v.d : '', last: v.last ? 1 : 0 };
+    });
+    return out;
+  }
+
+  /* İki sonuç kümesini birleştirir; her soru için daha çok denemesi olan kalır. */
+  function mergeDrill(a, b) {
+    var out = Object.assign({}, a || {});
+    Object.keys(b || {}).forEach(function (k) {
+      var x = out[k], y = b[k];
+      if (!x || (y.r + y.w) > (x.r + x.w)) out[k] = y;
+    });
+    return out;
   }
 
   /* Birleştirme: aynı id veya aynı kelime+anlam varsa kopya oluşmaz; daha yeni olan kalır. */
@@ -296,13 +330,14 @@
     return { put: put, del: del, added: added, updated: updated, same: same };
   }
 
-  function applyRestore(planR, settings, replaceAll) {
+  function applyRestore(planR, settings, replaceAll, drill) {
     return tx(['cards', 'meta'], 'readwrite', function (t) {
       var s = t.objectStore('cards');
       if (replaceAll) s.clear();
       planR.del.forEach(function (id) { s.delete(id); });
       planR.put.forEach(function (c) { s.put(c); });
       t.objectStore('meta').put({ k: 'settings', v: settings });
+      if (drill) t.objectStore('meta').put({ k: 'drill', v: drill });
       t.objectStore('meta').delete('session');
     });
   }
@@ -311,7 +346,7 @@
     DEFAULT_SETTINGS: DEFAULT_SETTINGS, APP_ID: APP_ID,
     uid: uid, clean: clean, norm: norm, dedupeKey: dedupeKey, cleanTags: cleanTags, toCard: toCard,
     parseCSV: parseCSV, parsePaste: parsePaste, planImport: planImport,
-    makeBackup: makeBackup, validateBackup: validateBackup, planRestore: planRestore,
+    makeBackup: makeBackup, validateBackup: validateBackup, planRestore: planRestore, cleanDrill: cleanDrill, mergeDrill: mergeDrill,
     open: open, getAll: getAll, putCards: putCards, deleteCard: deleteCard,
     getMeta: getMeta, setMeta: setMeta, clearAll: clearAll, applyRestore: applyRestore
   };

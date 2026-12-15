@@ -73,7 +73,8 @@
   "ipa": "/tʃæt/",
   "units": [
    "B1 · Ünite 1"
-  ]
+  ],
+  "forms": "chat – chatted – chatted"
  },
  {
   "word": "chess",
@@ -178,7 +179,8 @@
   "ipa": "/fɪlm/",
   "units": [
    "B1 · Ünite 1"
-  ]
+  ],
+  "forms": "film – filmed – filmed"
  },
  {
   "word": "fun",
@@ -478,7 +480,8 @@
   "ipa": "/pəʊst/",
   "units": [
    "B1 · Ünite 1"
-  ]
+  ],
+  "forms": "post – posted – posted"
  },
  {
   "word": "promise",
@@ -623,12 +626,14 @@
   "exampleTr": "Akrabalarınla daha fazla vakit geçirmeye çalışmalısın.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/spend ˈtaɪm/",
   "units": [
    "B1 · Ünite 1"
-  ]
+  ],
+  "forms": "spend time – spent time – spent time"
  },
  {
   "word": "stay in",
@@ -643,7 +648,8 @@
   "ipa": "/steɪ ˈɪn/",
   "units": [
    "B1 · Ünite 1"
-  ]
+  ],
+  "forms": "stay in – stayed in – stayed in"
  },
  {
   "word": "swimming",
@@ -793,7 +799,8 @@
   "ipa": "/blɒk/",
   "units": [
    "B1 · Ünite 2"
-  ]
+  ],
+  "forms": "block – blocked – blocked"
  },
  {
   "word": "candle",
@@ -883,7 +890,8 @@
   "ipa": "/dɪˈstrɔɪ/",
   "units": [
    "B1 · Ünite 2"
-  ]
+  ],
+  "forms": "destroy – destroyed – destroyed"
  },
  {
   "word": "dull",
@@ -958,7 +966,8 @@
   "ipa": "/faɪn/",
   "units": [
    "B1 · Ünite 2"
-  ]
+  ],
+  "forms": "fine – fined – fined"
  },
  {
   "word": "flower stall",
@@ -998,12 +1007,14 @@
   "exampleTr": "Felix bir arkadaşı yokken evine bakıyor.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ˈhaʊs sɪt/",
   "units": [
    "B1 · Ünite 2"
-  ]
+  ],
+  "forms": "house-sit – house-sat – house-sat"
  },
  {
   "word": "industry",
@@ -1333,7 +1344,8 @@
   "ipa": "/ˌriːˈsaɪkl/",
   "units": [
    "B1 · Ünite 2"
-  ]
+  ],
+  "forms": "recycle – recycled – recycled"
  },
  {
   "word": "robot",
@@ -1703,13 +1715,18 @@
   "exampleTr": "Göz temasından kaçınmaya çalışırım.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
   ],
   "ipa": "/əˈvɔɪd/",
   "note": "avoid + isim veya fiil-ing",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "avoid – avoided – avoided",
+  "pattern": "ing",
+  "patternEx": "Try to avoid deploying on Fridays."
  },
  {
   "word": "backwards",
@@ -1754,7 +1771,8 @@
   "ipa": "/ˈbɒðə(r)/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "bother – bothered – bothered"
  },
  {
   "word": "calmly",
@@ -1799,7 +1817,8 @@
   "ipa": "/klaɪm/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "climb – climbed – climbed"
  },
  {
   "word": "confused",
@@ -1839,12 +1858,14 @@
   "exampleTr": "Havuza atlayışını izle.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/daɪv/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "dive – dived – dived"
  },
  {
   "word": "drop",
@@ -1859,7 +1880,8 @@
   "ipa": "/drɒp/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "drop – dropped – dropped"
  },
  {
   "word": "easily",
@@ -2084,7 +2106,8 @@
   "ipa": "/dʒʌmp/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "jump – jumped – jumped"
  },
  {
   "word": "land",
@@ -2099,7 +2122,8 @@
   "ipa": "/lænd/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "land – landed – landed"
  },
  {
   "word": "loudly",
@@ -2204,7 +2228,8 @@
   "ipa": "/ˈpærəʃuːt/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "parachute – parachuted – parachuted"
  },
  {
   "word": "pleased",
@@ -2249,7 +2274,8 @@
   "ipa": "/pʊl ˈaʊt/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "pull out – pulled out – pulled out"
  },
  {
   "word": "quickly",
@@ -2424,12 +2450,14 @@
   "exampleTr": "Gel, uçağın havalanışını izle.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/teɪk ˈɒf/",
   "units": [
    "B1 · Ünite 3"
-  ]
+  ],
+  "forms": "take off – took off – taken off"
  },
  {
   "word": "through",
@@ -2549,7 +2577,8 @@
   "ipa": "/əˈtæk/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "attack – attacked – attacked"
  },
  {
   "word": "become",
@@ -2559,12 +2588,14 @@
   "exampleTr": "Bunu düşündükçe daha da endişelendi.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/bɪˈkʌm/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "become – became – become"
  },
  {
   "word": "boxer",
@@ -2619,12 +2650,18 @@
   "exampleTr": "Bir meslek seçmem gerekiyor ama ne yapacağımı bilmiyorum.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "fiil + to"
   ],
   "ipa": "/tʃuːz/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "choose – chose – chosen",
+  "pattern": "to",
+  "patternEx": "She chose to work from home today."
  },
  {
   "word": "concert hall",
@@ -2664,13 +2701,15 @@
   "exampleTr": "Bu e-postalarla ilgilenmem gerekiyor.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ˈdiːl wɪð/",
   "note": "deal with + sorun/kişi",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "deal with – dealt with – dealt with"
  },
  {
   "word": "download",
@@ -2685,7 +2724,8 @@
   "ipa": "/ˌdaʊnˈləʊd/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "download – downloaded – downloaded"
  },
  {
   "word": "engaged",
@@ -2740,12 +2780,14 @@
   "exampleTr": "Üniversiteye gitmek istiyor.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ˈɡəʊ tuː, tə/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "go to – went to – gone to"
  },
  {
   "word": "in (your) late twenties",
@@ -2785,12 +2827,14 @@
   "exampleTr": "Yüzmeyi öğrenmek istiyorum.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ˌlɜːn tə ˈswɪm/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "learn to swim – learnt/learned to swim – learnt/learned to swim"
  },
  {
   "word": "live with",
@@ -2805,7 +2849,8 @@
   "ipa": "/ˈlɪv wɪð/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "live with – lived with – lived with"
  },
  {
   "word": "mid",
@@ -2865,7 +2910,8 @@
   "ipa": "/əbˈteɪn/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "obtain – obtained – obtained"
  },
  {
   "word": "perform",
@@ -2880,7 +2926,8 @@
   "ipa": "/pəˈfɔːm/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "perform – performed – performed"
  },
  {
   "word": "pianist",
@@ -2940,7 +2987,8 @@
   "ipa": "/rɪˈtaɪə(r)/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "retire – retired – retired"
  },
  {
   "word": "review",
@@ -2985,7 +3033,8 @@
   "ipa": "/ʃeə(r)/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "share – shared – shared"
  },
  {
   "word": "take up",
@@ -2995,13 +3044,15 @@
   "exampleTr": "Yeni bir hobiye başlamak istiyorum.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/ˌteɪk ʌp/",
   "note": "take up + hobi/etkinlik",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "take up – took up – taken up"
  },
  {
   "word": "talk",
@@ -3046,7 +3097,8 @@
   "ipa": "/twiːt/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "tweet – tweeted – tweeted"
  },
  {
   "word": "update",
@@ -3061,7 +3113,8 @@
   "ipa": "/ˌʌpˈdeɪt/",
   "units": [
    "B1 · Ünite 4"
-  ]
+  ],
+  "forms": "update – updated – updated"
  },
  {
   "word": "vase",
@@ -3101,13 +3154,18 @@
   "exampleTr": "Almak isteyip şu anda gücünün yetmediği şey ne?",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
   ],
   "ipa": "/əˈfɔːd/",
   "note": "can afford + isim veya to + fiil",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "afford – afforded – afforded",
+  "pattern": "to",
+  "patternEx": "We can't afford to miss the deadline."
  },
  {
   "word": "antique",
@@ -3272,7 +3330,8 @@
   "ipa": "/ˈkʌmfət/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "comfort – comforted – comforted"
  },
  {
   "word": "comfortable",
@@ -3302,7 +3361,8 @@
   "ipa": "/kəmˈpjuːt/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "compute – computed – computed"
  },
  {
   "word": "condition",
@@ -3462,13 +3522,18 @@
   "exampleTr": "Tatilin keyifli geçti mi?",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
   ],
   "ipa": "/ɪnˈdʒɔɪ/",
   "note": "enjoy + isim veya fiil-ing",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "enjoy – enjoyed – enjoyed",
+  "pattern": "ing",
+  "patternEx": "I enjoy reading in the evening."
  },
  {
   "word": "enjoyable",
@@ -3498,7 +3563,8 @@
   "ipa": "/ɪˈkwɪp/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "equip – equipped – equipped"
  },
  {
   "word": "essential",
@@ -3618,7 +3684,8 @@
   "ipa": "/əʊ/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "owe – owed – owed"
  },
  {
   "word": "pale",
@@ -3643,12 +3710,14 @@
   "exampleTr": "Parayı sana yarın geri öderim.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/peɪ ˈbæk/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "pay back – paid back – paid back"
  },
  {
   "word": "personal",
@@ -3693,7 +3762,8 @@
   "ipa": "/pəˈzes/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "possess – possessed – possessed"
  },
  {
   "word": "purse",
@@ -3783,7 +3853,8 @@
   "ipa": "/seɪv ˈʌp/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "save up – saved up – saved up"
  },
  {
   "word": "scooter",
@@ -3858,7 +3929,8 @@
   "ipa": "/stres/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "stress – stressed – stressed"
  },
  {
   "word": "stressful",
@@ -3933,7 +4005,8 @@
   "ipa": "/trænsˈfɜː(r)/",
   "units": [
    "B1 · Ünite 5"
-  ]
+  ],
+  "forms": "transfer – transferred – transferred"
  },
  {
   "word": "valuable",
@@ -3963,7 +4036,8 @@
   "ipa": "/əˈdɒpt/",
   "units": [
    "B1 · Ünite 6"
-  ]
+  ],
+  "forms": "adopt – adopted – adopted"
  },
  {
   "word": "bad manners",
@@ -4353,7 +4427,8 @@
   "ipa": "/ˈsepəreɪt/",
   "units": [
    "B1 · Ünite 6"
-  ]
+  ],
+  "forms": "separate – separated – separated"
  },
  {
   "word": "shy",
@@ -4383,7 +4458,8 @@
   "ipa": "/slɜːp/",
   "units": [
    "B1 · Ünite 6"
-  ]
+  ],
+  "forms": "slurp – slurped – slurped"
  },
  {
   "word": "smart",
@@ -4654,7 +4730,8 @@
   "note": "apply for + iş; apply to + kurum",
   "units": [
    "B1 · Ünite 7"
-  ]
+  ],
+  "forms": "apply – applied – applied"
  },
  {
   "word": "book in advance",
@@ -4879,7 +4956,8 @@
   "ipa": "/fləʊt/",
   "units": [
    "B1 · Ünite 7"
-  ]
+  ],
+  "forms": "float – floated – floated"
  },
  {
   "word": "foreign",
@@ -4984,7 +5062,8 @@
   "ipa": "/ˈhaɪə(r)/",
   "units": [
    "B1 · Ünite 7"
-  ]
+  ],
+  "forms": "hire – hired – hired"
  },
  {
   "word": "hostel",
@@ -5149,7 +5228,8 @@
   "ipa": "/prɪˈdɪkt/",
   "units": [
    "B1 · Ünite 7"
-  ]
+  ],
+  "forms": "predict – predicted – predicted"
  },
  {
   "word": "reality",
@@ -5269,7 +5349,8 @@
   "ipa": "/rɪˈpleɪs/",
   "units": [
    "B1 · Ünite 7"
-  ]
+  ],
+  "forms": "replace – replaced – replaced"
  },
  {
   "word": "self-catering",
@@ -5419,7 +5500,8 @@
   "ipa": "/əˈtʃiːv/",
   "units": [
    "B1 · Ünite 8"
-  ]
+  ],
+  "forms": "achieve – achieved – achieved"
  },
  {
   "word": "after-school",
@@ -5624,12 +5706,17 @@
   "exampleTr": "Bir şeyleri açık bir şekilde anlatmakta pek iyi olduğunu düşünmüyorum.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
   ],
   "ipa": "/ɪkˈspleɪn/",
   "units": [
    "B1 · Ünite 8"
-  ]
+  ],
+  "forms": "explain – explained – explained",
+  "pattern": "ing",
+  "patternEx": "He explained being late because of traffic."
  },
  {
   "word": "fully-qualified",
@@ -5974,7 +6061,8 @@
   "ipa": "/sɒlv/",
   "units": [
    "B1 · Ünite 8"
-  ]
+  ],
+  "forms": "solve – solved – solved"
  },
  {
   "word": "spelling",
@@ -6110,7 +6198,8 @@
   "ipa": "/treɪn/",
   "units": [
    "B1 · Ünite 8"
-  ]
+  ],
+  "forms": "train – trained – trained"
  },
  {
   "word": "active",
@@ -6185,7 +6274,8 @@
   "ipa": "/bɪˈliːv ɪn/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "believe in – believed in – believed in"
  },
  {
   "word": "belong to",
@@ -6201,7 +6291,8 @@
   "note": "belong to + sahip",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "belong to – belonged to – belonged to"
  },
  {
   "word": "bump",
@@ -6216,7 +6307,8 @@
   "ipa": "/bʌmp/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "bump – bumped – bumped"
  },
  {
   "word": "cancer",
@@ -6306,7 +6398,8 @@
   "ipa": "/kənˈɡrætʃuleɪt/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "congratulate – congratulated – congratulated"
  },
  {
   "word": "consist of",
@@ -6321,7 +6414,8 @@
   "ipa": "/kənˈsɪst əv/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "consist of – consisted of – consisted of"
  },
  {
   "word": "cycling",
@@ -6352,7 +6446,8 @@
   "note": "depend on + kişi/şey",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "depend – depended – depended"
  },
  {
   "word": "depressed",
@@ -6422,12 +6517,14 @@
   "exampleTr": "Hiç New York'u ziyaret etmenin hayalini kurar mısın?",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/driːm əv/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "dream of – dreamt/dreamed of – dreamt/dreamed of"
  },
  {
   "word": "elbow",
@@ -6547,7 +6644,8 @@
   "ipa": "/ɡriːt/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "greet – greeted – greeted"
  },
  {
   "word": "greeting",
@@ -6607,7 +6705,8 @@
   "ipa": "/hʌɡ/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "hug – hugged – hugged"
  },
  {
   "word": "impression",
@@ -6667,7 +6766,8 @@
   "ipa": "/kɪs/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "kiss – kissed – kissed"
  },
  {
   "word": "lip",
@@ -6742,7 +6842,8 @@
   "ipa": "/nɒd/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "nod – nodded – nodded"
  },
  {
   "word": "painkiller",
@@ -6802,7 +6903,8 @@
   "ipa": "/pres/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "press – pressed – pressed"
  },
  {
   "word": "reserve",
@@ -6817,7 +6919,8 @@
   "ipa": "/rɪˈzɜːv/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "reserve – reserved – reserved"
  },
  {
   "word": "respect",
@@ -6832,7 +6935,8 @@
   "ipa": "/rɪˈspekt/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "respect – respected – respected"
  },
  {
   "word": "ridiculous",
@@ -6922,7 +7026,8 @@
   "ipa": "/smaɪl/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "smile – smiled – smiled"
  },
  {
   "word": "stick",
@@ -6932,12 +7037,14 @@
   "exampleTr": "Birbirlerine dil çıkarıyorlar.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/stɪk/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "stick – stuck – stuck"
  },
  {
   "word": "succeed in",
@@ -6953,7 +7060,8 @@
   "note": "succeed in + fiil-ing",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "succeed in – succeeded in – succeeded in"
  },
  {
   "word": "thumb",
@@ -6998,7 +7106,8 @@
   "ipa": "/tʌtʃ/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "touch – touched – touched"
  },
  {
   "word": "trend",
@@ -7073,7 +7182,8 @@
   "ipa": "/ˈwɜːk fɔː(r), fə(r)/",
   "units": [
    "B1 · Ünite 9"
-  ]
+  ],
+  "forms": "work for – worked for – worked for"
  },
  {
   "word": "alcoholic drink",
@@ -7208,7 +7318,8 @@
   "ipa": "/tʃɑːdʒ/",
   "units": [
    "B1 · Ünite 10"
-  ]
+  ],
+  "forms": "charge – charged – charged"
  },
  {
   "word": "chocolate",
@@ -7398,12 +7509,14 @@
   "exampleTr": "Sana biraz kek bıraktım.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/liːv/",
   "units": [
    "B1 · Ünite 10"
-  ]
+  ],
+  "forms": "leave – left – left"
  },
  {
   "word": "left",
@@ -7478,7 +7591,8 @@
   "ipa": "/prɪˈzɜːv/",
   "units": [
    "B1 · Ünite 10"
-  ]
+  ],
+  "forms": "preserve – preserved – preserved"
  },
  {
   "word": "pretty",
@@ -7583,7 +7697,8 @@
   "ipa": "/sɜːv/",
   "units": [
    "B1 · Ünite 10"
-  ]
+  ],
+  "forms": "serve – served – served"
  },
  {
   "word": "several",
@@ -7959,7 +8074,8 @@
   "units": [
    "B1 · Ünite 5",
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "benefit – benefited – benefited"
  },
  {
   "word": "bunch",
@@ -7989,7 +8105,8 @@
   "ipa": "/ˌkæri ˈɒn/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "carry on – carried on – carried on"
  },
  {
   "word": "continent",
@@ -8079,7 +8196,8 @@
   "ipa": "/ɪˈrʌpt/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "erupt – erupted – erupted"
  },
  {
   "word": "extreme",
@@ -8119,12 +8237,14 @@
   "exampleTr": "Cevabı kendin bulman gerekiyor.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/faɪnd ˈaʊt/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "find out – found out – found out"
  },
  {
   "word": "flock",
@@ -8179,13 +8299,19 @@
   "exampleTr": "Sigarayı bırakmak istiyorum.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "fiil + ing"
   ],
   "ipa": "/ɡɪv ˈʌp/",
   "note": "give up + isim veya fiil-ing",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "give up – gave up – given up",
+  "pattern": "ing",
+  "patternEx": "He gave up smoking last year."
  },
  {
   "word": "global",
@@ -8375,12 +8501,14 @@
   "exampleTr": "Heykelleri dikkatlice yere bıraktı.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/pʊt ˈdaʊn/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "put down – put down – put down"
  },
  {
   "word": "put on",
@@ -8390,12 +8518,14 @@
   "exampleTr": "Sanırım kilo almış.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/pʊt ˈɒn/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "put on – put on – put on"
  },
  {
   "word": "reach",
@@ -8410,7 +8540,8 @@
   "ipa": "/riːtʃ/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "reach – reached – reached"
  },
  {
   "word": "report",
@@ -8426,7 +8557,8 @@
   "units": [
    "B1 · Ünite 11",
    "B1 · Ünite 12"
-  ]
+  ],
+  "forms": "report – reported – reported"
  },
  {
   "word": "robbery",
@@ -8481,12 +8613,14 @@
   "exampleTr": "Bu yıl bir iş kurmak istiyorlar.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/set ˈʌp/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "set up – set up – set up"
  },
  {
   "word": "spread",
@@ -8496,12 +8630,14 @@
   "exampleTr": "Haber saniyeler içinde dünyaya yayıldı.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/spred/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "spread – spread – spread"
  },
  {
   "word": "steal",
@@ -8511,12 +8647,14 @@
   "exampleTr": "İş dosyalarını ya da dizüstü bilgisayarını arabada bırakma, biri çalabilir.",
   "tags": [
    "B1",
-   "günlük"
+   "günlük",
+   "düzensiz fiil"
   ],
   "ipa": "/stiːl/",
   "units": [
    "B1 · Ünite 11"
-  ]
+  ],
+  "forms": "steal – stole – stolen"
  },
  {
   "word": "strike",
@@ -8801,7 +8939,8 @@
   "ipa": "/ˌentəˈteɪn/",
   "units": [
    "B1 · Ünite 12"
-  ]
+  ],
+  "forms": "entertain – entertained – entertained"
  },
  {
   "word": "health care",
@@ -9146,7 +9285,8 @@
   "ipa": "/rɪˈkruːt/",
   "units": [
    "B1 · Ünite 12"
-  ]
+  ],
+  "forms": "recruit – recruited – recruited"
  },
  {
   "word": "report",
@@ -9176,7 +9316,8 @@
   "ipa": "/ˈstʌdi/",
   "units": [
    "B1 · Ünite 8"
-  ]
+  ],
+  "forms": "study – studied – studied"
  },
  {
   "word": "tattoo",

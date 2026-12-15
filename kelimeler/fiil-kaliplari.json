@@ -1,0 +1,2657 @@
+[
+ {
+  "word": "ask",
+  "meaning": "sormak",
+  "pos": "fiil",
+  "example": "Ask me a question.",
+  "exampleTr": "Bana bir soru sor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/ɑːsk/",
+  "units": [
+   "A1 · Sınıf Dili"
+  ],
+  "forms": "ask – asked – asked",
+  "pattern": "to",
+  "patternEx": "She asked to see the test results."
+ },
+ {
+  "word": "practise",
+  "meaning": "pratik yapmak",
+  "pos": "fiil",
+  "example": "Practise speaking English with your partner.",
+  "exampleTr": "Partnerinle İngilizce konuşma pratiği yap.",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/ˈpræktɪs/",
+  "note": "practise + fiil-ing. Amerikan İngilizcesinde practice yazılır.",
+  "units": [
+   "A1 · Sınıf Dili"
+  ],
+  "forms": "practise – practised – practised",
+  "pattern": "ing",
+  "patternEx": "I practise speaking English every day."
+ },
+ {
+  "word": "like",
+  "meaning": "sevmek",
+  "pos": "fiil",
+  "example": "Bryan and Anna like music.",
+  "exampleTr": "Bryan ve Anna müziği sever.",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "ipa": "/laɪk/",
+  "units": [
+   "A1 · Ünite 4"
+  ],
+  "forms": "like – liked – liked",
+  "pattern": "both",
+  "patternEx": "I like reading. / I like to read."
+ },
+ {
+  "word": "need",
+  "meaning": "ihtiyaç duymak",
+  "pos": "fiil",
+  "example": "I need a notepad.",
+  "exampleTr": "Bir not defterine ihtiyacım var.",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/niːd/",
+  "units": [
+   "A1 · Ünite 4"
+  ],
+  "forms": "need – needed – needed",
+  "pattern": "to",
+  "patternEx": "I need to call the client."
+ },
+ {
+  "word": "love",
+  "meaning": "çok sevmek",
+  "pos": "fiil",
+  "example": "I live in Lewisburg and I love the place.",
+  "exampleTr": "Lewisburg'da yaşıyorum ve burayı çok seviyorum.",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "ipa": "/lʌv/",
+  "units": [
+   "A1 · Ünite 6",
+   "A2 · Ünite 6"
+  ],
+  "forms": "love – loved – loved",
+  "pattern": "both",
+  "patternEx": "I love travelling."
+ },
+ {
+  "word": "try",
+  "meaning": "denemek",
+  "pos": "fiil",
+  "example": "Try in the cupboard near the window.",
+  "exampleTr": "Pencerenin yanındaki dolaba bak.",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
+  ],
+  "ipa": "/traɪ/",
+  "units": [
+   "A1 · Ünite 6"
+  ],
+  "forms": "try – tried – tried",
+  "pattern": "diff",
+  "patternEx": "Try restarting the app. / I tried to open it, but I couldn't.",
+  "patternNote": "try doing: bir yöntem olarak denemek · try to do: yapmaya çalışmak (zor)"
+ },
+ {
+  "word": "hate",
+  "meaning": "nefret etmek",
+  "pos": "fiil",
+  "example": "I hate playing tennis.",
+  "exampleTr": "Tenis oynamaktan nefret ederim.",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "ipa": "/heɪt/",
+  "units": [
+   "A1 · Ünite 7"
+  ],
+  "forms": "hate – hated – hated",
+  "pattern": "both",
+  "patternEx": "I hate waking up early."
+ },
+ {
+  "word": "remember",
+  "meaning": "hatırlamak",
+  "pos": "fiil",
+  "example": "She remembers people's faces.",
+  "exampleTr": "İnsanların yüzlerini hatırlar.",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
+  ],
+  "ipa": "/rɪˈmembə(r)/",
+  "units": [
+   "A1 · Ünite 7",
+   "B1 · Ünite 8"
+  ],
+  "forms": "remember – remembered – remembered",
+  "pattern": "diff",
+  "patternEx": "Remember to lock the door. / I remember locking the door.",
+  "patternNote": "remember to do: yapmayı unutmamak (gelecek) · remember doing: yaptığını hatırlamak (geçmiş)"
+ },
+ {
+  "word": "forget",
+  "meaning": "unutmak",
+  "pos": "fiil",
+  "example": "I forgot the time of my meeting with the team.",
+  "exampleTr": "Ekiple toplantımın saatini unuttum.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
+  ],
+  "ipa": "/fəˈɡet/",
+  "units": [
+   "A1 · Ünite 9",
+   "A2 · Ünite 3"
+  ],
+  "forms": "forget – forgot – forgotten",
+  "pattern": "diff",
+  "patternEx": "Don't forget to call me. / I'll never forget meeting you.",
+  "patternNote": "forget to do: yapmayı unutmak · forget doing: yaptığını unutmak"
+ },
+ {
+  "word": "would like",
+  "meaning": "istemek (kibarca)",
+  "pos": "ifade",
+  "example": "Would you like something to eat?",
+  "exampleTr": "Yiyecek bir şey ister misin?",
+  "tags": [
+   "A1",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/wʊd ˈlaɪk/",
+  "note": "would like + isim veya to + fiil.",
+  "units": [
+   "A1 · Ünite 10"
+  ],
+  "pattern": "to",
+  "patternEx": "I would like to ask a question."
+ },
+ {
+  "word": "decide",
+  "meaning": "karar vermek",
+  "pos": "fiil",
+  "example": "Bernardo Paz decided to use the space for something very different.",
+  "exampleTr": "Bernardo Paz alanı çok farklı bir şey için kullanmaya karar verdi.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/dɪˈsaɪd/",
+  "units": [
+   "A2 · Ünite 6",
+   "B1 · Ünite 5"
+  ],
+  "forms": "decide – decided – decided",
+  "pattern": "to",
+  "patternEx": "We decided to postpone the release."
+ },
+ {
+  "word": "start",
+  "meaning": "başlamak",
+  "pos": "fiil",
+  "example": "School starts at eight o'clock in the morning.",
+  "exampleTr": "Okul sabah saat sekizde başlıyor.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "ipa": "/stɑːt/",
+  "units": [
+   "A2 · Ünite 2",
+   "A2 · Ünite 6"
+  ],
+  "forms": "start – started – started",
+  "pattern": "both",
+  "patternEx": "It started to rain. / It started raining."
+ },
+ {
+  "word": "stop",
+  "meaning": "durmak / durdurmak",
+  "pos": "fiil",
+  "example": "Public transport usually stops at 11 o'clock at night.",
+  "exampleTr": "Toplu taşıma genellikle gece saat 11'de duruyor.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
+  ],
+  "ipa": "/stɒp/",
+  "units": [
+   "A2 · Ünite 2"
+  ],
+  "forms": "stop – stopped – stopped",
+  "pattern": "diff",
+  "patternEx": "I stopped smoking. / I stopped to smoke.",
+  "patternNote": "stop doing: bırakmak · stop to do: bir şey yapmak için durmak"
+ },
+ {
+  "word": "wait",
+  "meaning": "beklemek",
+  "pos": "fiil",
+  "example": "Do people often wait for buses and trains in your city?",
+  "exampleTr": "Şehrinde insanlar sık sık otobüs ve tren bekler mi?",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/weɪt/",
+  "units": [
+   "A2 · Ünite 2"
+  ],
+  "forms": "wait – waited – waited",
+  "pattern": "to",
+  "patternEx": "I'm waiting to hear from the client."
+ },
+ {
+  "word": "recommend",
+  "meaning": "tavsiye etmek",
+  "pos": "fiil",
+  "example": "I recommend it to everyone.",
+  "exampleTr": "Herkese tavsiye ederim.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/ˌrekəˈmend/",
+  "units": [
+   "A2 · Ünite 5"
+  ],
+  "forms": "recommend – recommended – recommended",
+  "pattern": "ing",
+  "patternEx": "I recommend running the tests locally first."
+ },
+ {
+  "word": "finish",
+  "meaning": "bitirmek",
+  "pos": "fiil",
+  "example": "He finished work at 2 a.m.",
+  "exampleTr": "İşi gece 2'de bitirdi.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/ˈfɪnɪʃ/",
+  "units": [
+   "A2 · Ünite 6"
+  ],
+  "forms": "finish – finished – finished",
+  "pattern": "ing",
+  "patternEx": "I finished writing the test cases."
+ },
+ {
+  "word": "like",
+  "meaning": "sevmek / hoşlanmak",
+  "pos": "fiil",
+  "example": "The Ancient Egyptians liked wearing their money on their fingers as rings.",
+  "exampleTr": "Eski Mısırlılar paralarını parmaklarında yüzük olarak taşımayı severdi.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "ipa": "/laɪk/",
+  "units": [
+   "A2 · Ünite 6"
+  ],
+  "forms": "like – liked – liked",
+  "pattern": "both",
+  "patternEx": "I like reading. / I like to read."
+ },
+ {
+  "word": "prepare",
+  "meaning": "hazırlamak",
+  "pos": "fiil",
+  "example": "When was the last time you prepared a meal?",
+  "exampleTr": "En son ne zaman yemek hazırladın?",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/prɪˈpeə(r)/",
+  "units": [
+   "A2 · Ünite 6",
+   "A2 · Ünite 9"
+  ],
+  "forms": "prepare – prepared – prepared",
+  "pattern": "to",
+  "patternEx": "We are preparing to launch the new app."
+ },
+ {
+  "word": "want",
+  "meaning": "istemek",
+  "pos": "fiil",
+  "example": "We wanted it.",
+  "exampleTr": "Onu istedik.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/wɒnt/",
+  "units": [
+   "A2 · Ünite 6"
+  ],
+  "forms": "want – wanted – wanted",
+  "pattern": "to",
+  "patternEx": "I want to improve my English."
+ },
+ {
+  "word": "learn",
+  "meaning": "öğrenmek",
+  "pos": "fiil",
+  "example": "I do sport to learn something new.",
+  "exampleTr": "Yeni bir şey öğrenmek için spor yapıyorum.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/lɜːn/",
+  "units": [
+   "A2 · Ünite 7"
+  ],
+  "forms": "learn – learnt/learned – learnt/learned",
+  "pattern": "to",
+  "patternEx": "I want to learn to drive."
+ },
+ {
+  "word": "miss",
+  "meaning": "kaçırmak",
+  "pos": "fiil",
+  "example": "Did you miss your bus?",
+  "exampleTr": "Otobüsünü kaçırdın mı?",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/mɪs/",
+  "units": [
+   "A2 · Ünite 8"
+  ],
+  "forms": "miss – missed – missed",
+  "pattern": "ing",
+  "patternEx": "I miss playing football with my friends."
+ },
+ {
+  "word": "celebrate",
+  "meaning": "kutlamak",
+  "pos": "fiil",
+  "example": "People are telling us how they're going to celebrate the day.",
+  "exampleTr": "İnsanlar bize günü nasıl kutlayacaklarını anlatıyor.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/ˈselɪbreɪt/",
+  "units": [
+   "A2 · Ünite 11"
+  ],
+  "forms": "celebrate – celebrated – celebrated",
+  "pattern": "ing",
+  "patternEx": "We celebrated finishing the project."
+ },
+ {
+  "word": "fail",
+  "meaning": "başarısız olmak",
+  "pos": "fiil",
+  "example": "I failed my driving test!",
+  "exampleTr": "Sürücü sınavından kaldım!",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/feɪl/",
+  "units": [
+   "A2 · Ünite 11"
+  ],
+  "forms": "fail – failed – failed",
+  "pattern": "to",
+  "patternEx": "The script failed to connect to the database."
+ },
+ {
+  "word": "prefer",
+  "meaning": "tercih etmek",
+  "pos": "fiil",
+  "example": "I prefer comedies.",
+  "exampleTr": "Komedileri tercih ederim.",
+  "tags": [
+   "A2",
+   "günlük",
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "ipa": "/prɪˈfɜː(r)/",
+  "note": "prefer A to B / prefer to + fiil",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "prefer – preferred – preferred",
+  "pattern": "both",
+  "patternEx": "I prefer working in the morning."
+ },
+ {
+  "word": "avoid",
+  "meaning": "kaçınmak",
+  "pos": "fiil",
+  "example": "I try to avoid eye contact.",
+  "exampleTr": "Göz temasından kaçınmaya çalışırım.",
+  "tags": [
+   "B1",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/əˈvɔɪd/",
+  "note": "avoid + isim veya fiil-ing",
+  "units": [
+   "B1 · Ünite 3"
+  ],
+  "forms": "avoid – avoided – avoided",
+  "pattern": "ing",
+  "patternEx": "Try to avoid deploying on Fridays."
+ },
+ {
+  "word": "choose",
+  "meaning": "seçmek",
+  "pos": "fiil",
+  "example": "I need to choose a career, but I don't know what to do.",
+  "exampleTr": "Bir meslek seçmem gerekiyor ama ne yapacağımı bilmiyorum.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/tʃuːz/",
+  "units": [
+   "B1 · Ünite 4"
+  ],
+  "forms": "choose – chose – chosen",
+  "pattern": "to",
+  "patternEx": "She chose to work from home today."
+ },
+ {
+  "word": "afford",
+  "meaning": "maddi gücü yetmek",
+  "pos": "fiil",
+  "example": "What would you like to buy, but can't afford right now?",
+  "exampleTr": "Almak isteyip şu anda gücünün yetmediği şey ne?",
+  "tags": [
+   "B1",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/əˈfɔːd/",
+  "note": "can afford + isim veya to + fiil",
+  "units": [
+   "B1 · Ünite 5"
+  ],
+  "forms": "afford – afforded – afforded",
+  "pattern": "to",
+  "patternEx": "We can't afford to miss the deadline."
+ },
+ {
+  "word": "enjoy",
+  "meaning": "keyif almak",
+  "pos": "fiil",
+  "example": "Did you enjoy your holiday?",
+  "exampleTr": "Tatilin keyifli geçti mi?",
+  "tags": [
+   "B1",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/ɪnˈdʒɔɪ/",
+  "note": "enjoy + isim veya fiil-ing",
+  "units": [
+   "B1 · Ünite 5"
+  ],
+  "forms": "enjoy – enjoyed – enjoyed",
+  "pattern": "ing",
+  "patternEx": "I enjoy reading in the evening."
+ },
+ {
+  "word": "explain",
+  "meaning": "açıklamak",
+  "pos": "fiil",
+  "example": "I don't think he's very good at explaining things clearly.",
+  "exampleTr": "Bir şeyleri açık bir şekilde anlatmakta pek iyi olduğunu düşünmüyorum.",
+  "tags": [
+   "B1",
+   "günlük",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/ɪkˈspleɪn/",
+  "units": [
+   "B1 · Ünite 8"
+  ],
+  "forms": "explain – explained – explained",
+  "pattern": "ing",
+  "patternEx": "He explained being late because of traffic."
+ },
+ {
+  "word": "give up",
+  "meaning": "bırakmak / vazgeçmek",
+  "pos": "çok sözcüklü fiil",
+  "example": "I want to give up smoking.",
+  "exampleTr": "Sigarayı bırakmak istiyorum.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/ɡɪv ˈʌp/",
+  "note": "give up + isim veya fiil-ing",
+  "units": [
+   "B1 · Ünite 11"
+  ],
+  "forms": "give up – gave up – given up",
+  "pattern": "ing",
+  "patternEx": "He gave up smoking last year."
+ },
+ {
+  "word": "begin",
+  "meaning": "başlamak",
+  "pos": "fiil",
+  "example": "It began to rain. / It began raining.",
+  "exampleTr": "Yağmur yağmaya başladı.",
+  "tags": [
+   "fiil kalıbı",
+   "+ing / to (aynı)",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "begin – began – begun",
+  "pattern": "both",
+  "patternEx": "It began to rain. / It began raining."
+ },
+ {
+  "word": "dislike",
+  "meaning": "sevmemek",
+  "pos": "fiil",
+  "example": "I dislike getting up early.",
+  "exampleTr": "Erken kalkmayı sevmem.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "dislike – disliked – disliked",
+  "pattern": "ing",
+  "patternEx": "I dislike getting up early."
+ },
+ {
+  "word": "feel like",
+  "meaning": "canı istemek",
+  "pos": "fiil",
+  "example": "I don't feel like cooking tonight.",
+  "exampleTr": "Bu akşam yemek yapmak içimden gelmiyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "feel like – felt like – felt like",
+  "pattern": "ing",
+  "patternEx": "I don't feel like cooking tonight."
+ },
+ {
+  "word": "keep",
+  "meaning": "sürdürmek, devam etmek",
+  "pos": "fiil",
+  "example": "Keep trying, you will find the bug.",
+  "exampleTr": "Denemeye devam et, hatayı bulacaksın.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "keep – kept – kept",
+  "pattern": "ing",
+  "patternEx": "Keep trying, you will find the bug."
+ },
+ {
+  "word": "mind",
+  "meaning": "sakınca görmek, rahatsız olmak",
+  "pos": "fiil",
+  "example": "Do you mind waiting a minute?",
+  "exampleTr": "Bir dakika beklemenin sakıncası var mı?",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "mind – minded – minded",
+  "pattern": "ing",
+  "patternEx": "Do you mind waiting a minute?"
+ },
+ {
+  "word": "suggest",
+  "meaning": "önermek",
+  "pos": "fiil",
+  "example": "I suggest taking a short break.",
+  "exampleTr": "Kısa bir ara vermeyi öneririm.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "suggest – suggested – suggested",
+  "pattern": "ing",
+  "patternEx": "I suggest taking a short break."
+ },
+ {
+  "word": "agree",
+  "meaning": "kabul etmek, razı olmak",
+  "pos": "fiil",
+  "example": "He agreed to help me with the tests.",
+  "exampleTr": "Testlerde bana yardım etmeyi kabul etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "agree – agreed – agreed",
+  "pattern": "to",
+  "patternEx": "He agreed to help me with the tests."
+ },
+ {
+  "word": "can't wait",
+  "meaning": "sabırsızlanmak",
+  "pos": "fiil",
+  "example": "I can't wait to see you!",
+  "exampleTr": "Seni görmek için sabırsızlanıyorum!",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "can't wait – can'ted wait – can'ted wait",
+  "pattern": "to",
+  "patternEx": "I can't wait to see you!"
+ },
+ {
+  "word": "expect",
+  "meaning": "beklemek, ummak",
+  "pos": "fiil",
+  "example": "I expect to finish this task today.",
+  "exampleTr": "Bu görevi bugün bitirmeyi bekliyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "expect – expected – expected",
+  "pattern": "to",
+  "patternEx": "I expect to finish this task today."
+ },
+ {
+  "word": "hope",
+  "meaning": "ummak",
+  "pos": "fiil",
+  "example": "I hope to see you soon.",
+  "exampleTr": "Seni yakında görmeyi umuyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "hope – hoped – hoped",
+  "pattern": "to",
+  "patternEx": "I hope to see you soon."
+ },
+ {
+  "word": "plan",
+  "meaning": "planlamak",
+  "pos": "fiil",
+  "example": "We plan to automate the smoke tests.",
+  "exampleTr": "Smoke testleri otomatikleştirmeyi planlıyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "plan – planned – planned",
+  "pattern": "to",
+  "patternEx": "We plan to automate the smoke tests."
+ },
+ {
+  "word": "promise",
+  "meaning": "söz vermek",
+  "pos": "fiil",
+  "example": "I promise to send it today.",
+  "exampleTr": "Bugün göndereceğime söz veriyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "promise – promised – promised",
+  "pattern": "to",
+  "patternEx": "I promise to send it today."
+ },
+ {
+  "word": "seem",
+  "meaning": "…gibi görünmek",
+  "pos": "fiil",
+  "example": "The fix seems to work.",
+  "exampleTr": "Düzeltme işe yarıyor gibi görünüyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "seem – seemed – seemed",
+  "pattern": "to",
+  "patternEx": "The fix seems to work."
+ },
+ {
+  "word": "continue",
+  "meaning": "devam etmek",
+  "pos": "fiil",
+  "example": "We continued testing. / We continued to test.",
+  "exampleTr": "Test etmeye devam ettik.",
+  "tags": [
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "continue – continued – continued",
+  "pattern": "both",
+  "patternEx": "We continued testing. / We continued to test."
+ },
+ {
+  "word": "admit",
+  "meaning": "itiraf etmek, kabul etmek",
+  "pos": "fiil",
+  "example": "She admitted breaking the build.",
+  "exampleTr": "Build'i bozduğunu itiraf etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "admit – admitted – admitted",
+  "pattern": "ing",
+  "patternEx": "She admitted breaking the build."
+ },
+ {
+  "word": "advise",
+  "meaning": "tavsiye etmek",
+  "pos": "fiil",
+  "example": "I'd advise checking the logs first.",
+  "exampleTr": "Önce logları kontrol etmeni tavsiye ederim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "advise – advised – advised",
+  "pattern": "ing",
+  "patternEx": "I'd advise checking the logs first."
+ },
+ {
+  "word": "allow",
+  "meaning": "izin vermek",
+  "pos": "fiil",
+  "example": "The office doesn't allow eating at the desks.",
+  "exampleTr": "Ofis masalarda yemek yemeye izin vermiyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "allow – allowed – allowed",
+  "pattern": "ing",
+  "patternEx": "The office doesn't allow eating at the desks."
+ },
+ {
+  "word": "appreciate",
+  "meaning": "minnettar olmak, takdir etmek",
+  "pos": "fiil",
+  "example": "I appreciate you helping me with the tests.",
+  "exampleTr": "Testlerde bana yardım etmene minnettarım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "appreciate – appreciated – appreciated",
+  "pattern": "ing",
+  "patternEx": "I appreciate you helping me with the tests."
+ },
+ {
+  "word": "be worth",
+  "meaning": "değmek",
+  "pos": "fiil",
+  "example": "This bug is worth fixing before the release.",
+  "exampleTr": "Bu hata sürümden önce düzeltilmeye değer.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "be worth – was/were worth – been worth",
+  "pattern": "ing",
+  "patternEx": "This bug is worth fixing before the release."
+ },
+ {
+  "word": "can't help",
+  "meaning": "kendini alamamak, engel olamamak",
+  "pos": "fiil",
+  "example": "I can't help laughing at his jokes.",
+  "exampleTr": "Onun şakalarına gülmekten kendimi alamıyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "can't help – can'ted help – can'ted help",
+  "pattern": "ing",
+  "patternEx": "I can't help laughing at his jokes."
+ },
+ {
+  "word": "consider",
+  "meaning": "düşünmek, göz önüne almak",
+  "pos": "fiil",
+  "example": "We are considering moving the tests to CI.",
+  "exampleTr": "Testleri CI'a taşımayı düşünüyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "consider – considered – considered",
+  "pattern": "ing",
+  "patternEx": "We are considering moving the tests to CI."
+ },
+ {
+  "word": "delay",
+  "meaning": "ertelemek, geciktirmek",
+  "pos": "fiil",
+  "example": "They delayed releasing the new version.",
+  "exampleTr": "Yeni sürümü yayınlamayı ertelediler.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "delay – delayed – delayed",
+  "pattern": "ing",
+  "patternEx": "They delayed releasing the new version."
+ },
+ {
+  "word": "discuss",
+  "meaning": "tartışmak, konuşmak",
+  "pos": "fiil",
+  "example": "We discussed adding more API tests.",
+  "exampleTr": "Daha fazla API testi eklemeyi konuştuk.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "discuss – discussed – discussed",
+  "pattern": "ing",
+  "patternEx": "We discussed adding more API tests."
+ },
+ {
+  "word": "fancy",
+  "meaning": "canı istemek (İngiltere)",
+  "pos": "fiil",
+  "example": "Do you fancy going for a coffee?",
+  "exampleTr": "Bir kahveye gitmek ister misin?",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "fancy – fancied – fancied",
+  "pattern": "ing",
+  "patternEx": "Do you fancy going for a coffee?"
+ },
+ {
+  "word": "forgive",
+  "meaning": "affetmek",
+  "pos": "fiil",
+  "example": "Please forgive me for being late.",
+  "exampleTr": "Geç kaldığım için lütfen beni affet.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "forgive – forgave – forgiven",
+  "pattern": "ing",
+  "patternEx": "Please forgive me for being late."
+ },
+ {
+  "word": "keep on",
+  "meaning": "durmadan …mek, devam etmek",
+  "pos": "fiil",
+  "example": "The test keeps on failing.",
+  "exampleTr": "Test durmadan başarısız oluyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "keep on – kept on – kept on",
+  "pattern": "ing",
+  "patternEx": "The test keeps on failing."
+ },
+ {
+  "word": "mention",
+  "meaning": "bahsetmek",
+  "pos": "fiil",
+  "example": "She mentioned seeing you at the office.",
+  "exampleTr": "Seni ofiste gördüğünden bahsetti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "mention – mentioned – mentioned",
+  "pattern": "ing",
+  "patternEx": "She mentioned seeing you at the office."
+ },
+ {
+  "word": "postpone",
+  "meaning": "ertelemek",
+  "pos": "fiil",
+  "example": "We postponed having the retro until Monday.",
+  "exampleTr": "Retroyu pazartesiye erteledik.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "postpone – postponed – postponed",
+  "pattern": "ing",
+  "patternEx": "We postponed having the retro until Monday."
+ },
+ {
+  "word": "prevent",
+  "meaning": "önlemek, engellemek",
+  "pos": "fiil",
+  "example": "Code reviews prevent bugs reaching production.",
+  "exampleTr": "Kod incelemeleri hataların canlıya ulaşmasını önler.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "prevent – prevented – prevented",
+  "pattern": "ing",
+  "patternEx": "Code reviews prevent bugs reaching production."
+ },
+ {
+  "word": "put off",
+  "meaning": "ertelemek",
+  "pos": "fiil",
+  "example": "Don't put off writing the bug report.",
+  "exampleTr": "Hata raporunu yazmayı erteleme.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "put off – put off – put off",
+  "pattern": "ing",
+  "patternEx": "Don't put off writing the bug report."
+ },
+ {
+  "word": "report",
+  "meaning": "bildirmek",
+  "pos": "fiil",
+  "example": "Users reported seeing a blank page.",
+  "exampleTr": "Kullanıcılar boş sayfa gördüklerini bildirdi.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "report – reported – reported",
+  "pattern": "ing",
+  "patternEx": "Users reported seeing a blank page."
+ },
+ {
+  "word": "risk",
+  "meaning": "riske atmak, göze almak",
+  "pos": "fiil",
+  "example": "We can't risk losing the customer data.",
+  "exampleTr": "Müşteri verilerini kaybetmeyi göze alamayız.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "risk – risked – risked",
+  "pattern": "ing",
+  "patternEx": "We can't risk losing the customer data."
+ },
+ {
+  "word": "support",
+  "meaning": "desteklemek",
+  "pos": "fiil",
+  "example": "The team supports moving to automated tests.",
+  "exampleTr": "Ekip otomatik testlere geçmeyi destekliyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "support – supported – supported",
+  "pattern": "ing",
+  "patternEx": "The team supports moving to automated tests."
+ },
+ {
+  "word": "understand",
+  "meaning": "anlamak, anlayışla karşılamak",
+  "pos": "fiil",
+  "example": "I understand you being upset.",
+  "exampleTr": "Üzgün olmanı anlıyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "understand – understood – understood",
+  "pattern": "ing",
+  "patternEx": "I understand you being upset."
+ },
+ {
+  "word": "appear",
+  "meaning": "…gibi görünmek",
+  "pos": "fiil",
+  "example": "The server appears to be down.",
+  "exampleTr": "Sunucu çökmüş gibi görünüyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "appear – appeared – appeared",
+  "pattern": "to",
+  "patternEx": "The server appears to be down."
+ },
+ {
+  "word": "arrange",
+  "meaning": "ayarlamak, organize etmek",
+  "pos": "fiil",
+  "example": "We arranged to meet at ten.",
+  "exampleTr": "Saat onda buluşmayı ayarladık.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "arrange – arranged – arranged",
+  "pattern": "to",
+  "patternEx": "We arranged to meet at ten."
+ },
+ {
+  "word": "deserve",
+  "meaning": "hak etmek",
+  "pos": "fiil",
+  "example": "You deserve to take a holiday.",
+  "exampleTr": "Tatil yapmayı hak ediyorsun.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "deserve – deserved – deserved",
+  "pattern": "to",
+  "patternEx": "You deserve to take a holiday."
+ },
+ {
+  "word": "get",
+  "meaning": "…me fırsatı bulmak",
+  "pos": "fiil",
+  "example": "I got to work with a great team.",
+  "exampleTr": "Harika bir ekiple çalışma fırsatı buldum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "get – got – got",
+  "pattern": "to",
+  "patternEx": "I got to work with a great team."
+ },
+ {
+  "word": "hesitate",
+  "meaning": "tereddüt etmek",
+  "pos": "fiil",
+  "example": "Don't hesitate to ask me.",
+  "exampleTr": "Bana sormaktan çekinme.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "hesitate – hesitated – hesitated",
+  "pattern": "to",
+  "patternEx": "Don't hesitate to ask me."
+ },
+ {
+  "word": "hurry",
+  "meaning": "acele etmek",
+  "pos": "fiil",
+  "example": "She hurried to catch the bus.",
+  "exampleTr": "Otobüse yetişmek için acele etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "hurry – hurried – hurried",
+  "pattern": "to",
+  "patternEx": "She hurried to catch the bus."
+ },
+ {
+  "word": "manage",
+  "meaning": "başarmak, becermek",
+  "pos": "fiil",
+  "example": "I managed to finish the report on time.",
+  "exampleTr": "Raporu zamanında bitirmeyi başardım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "manage – managed – managed",
+  "pattern": "to",
+  "patternEx": "I managed to finish the report on time."
+ },
+ {
+  "word": "mean",
+  "meaning": "niyet etmek, kastetmek",
+  "pos": "fiil",
+  "example": "I didn't mean to hurt you.",
+  "exampleTr": "Seni kırmak istemedim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "mean – meant – meant",
+  "pattern": "to",
+  "patternEx": "I didn't mean to hurt you."
+ },
+ {
+  "word": "offer",
+  "meaning": "teklif etmek",
+  "pos": "fiil",
+  "example": "She offered to review my code.",
+  "exampleTr": "Kodumu incelemeyi teklif etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "offer – offered – offered",
+  "pattern": "to",
+  "patternEx": "She offered to review my code."
+ },
+ {
+  "word": "pay",
+  "meaning": "…mek için para ödemek",
+  "pos": "fiil",
+  "example": "I paid to upgrade my account.",
+  "exampleTr": "Hesabımı yükseltmek için ödeme yaptım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "pay – paid – paid",
+  "pattern": "to",
+  "patternEx": "I paid to upgrade my account."
+ },
+ {
+  "word": "pretend",
+  "meaning": "…mış gibi yapmak",
+  "pos": "fiil",
+  "example": "He pretended to be busy.",
+  "exampleTr": "Meşgulmüş gibi yaptı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "pretend – pretended – pretended",
+  "pattern": "to",
+  "patternEx": "He pretended to be busy."
+ },
+ {
+  "word": "refuse",
+  "meaning": "reddetmek",
+  "pos": "fiil",
+  "example": "The app refused to start.",
+  "exampleTr": "Uygulama açılmayı reddetti (açılmadı).",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "refuse – refused – refused",
+  "pattern": "to",
+  "patternEx": "The app refused to start."
+ },
+ {
+  "word": "say",
+  "meaning": "…mesini söylemek",
+  "pos": "fiil",
+  "example": "The manager said to start without him.",
+  "exampleTr": "Yönetici onsuz başlamamızı söyledi.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "say – said – said",
+  "pattern": "to",
+  "patternEx": "The manager said to start without him."
+ },
+ {
+  "word": "struggle",
+  "meaning": "zorlanmak, uğraşmak",
+  "pos": "fiil",
+  "example": "I struggled to understand his accent.",
+  "exampleTr": "Aksanını anlamakta zorlandım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "struggle – struggled – struggled",
+  "pattern": "to",
+  "patternEx": "I struggled to understand his accent."
+ },
+ {
+  "word": "tend",
+  "meaning": "…me eğiliminde olmak",
+  "pos": "fiil",
+  "example": "I tend to work better in the morning.",
+  "exampleTr": "Sabahları daha iyi çalışma eğilimindeyim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "tend – tended – tended",
+  "pattern": "to",
+  "patternEx": "I tend to work better in the morning."
+ },
+ {
+  "word": "turn out",
+  "meaning": "…olduğu ortaya çıkmak",
+  "pos": "fiil",
+  "example": "The bug turned out to be a config issue.",
+  "exampleTr": "Hatanın bir ayar sorunu olduğu ortaya çıktı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "turn out – turned out – turned out",
+  "pattern": "to",
+  "patternEx": "The bug turned out to be a config issue."
+ },
+ {
+  "word": "volunteer",
+  "meaning": "gönüllü olmak",
+  "pos": "fiil",
+  "example": "I volunteered to write the release notes.",
+  "exampleTr": "Sürüm notlarını yazmaya gönüllü oldum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "volunteer – volunteered – volunteered",
+  "pattern": "to",
+  "patternEx": "I volunteered to write the release notes."
+ },
+ {
+  "word": "wish",
+  "meaning": "dilemek, istemek (resmî)",
+  "pos": "fiil",
+  "example": "I wish to speak to the manager.",
+  "exampleTr": "Yöneticiyle görüşmek istiyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "wish – wished – wished",
+  "pattern": "to",
+  "patternEx": "I wish to speak to the manager."
+ },
+ {
+  "word": "can't stand",
+  "meaning": "dayanamamak",
+  "pos": "fiil",
+  "example": "I can't stand working with noise.",
+  "exampleTr": "Gürültüyle çalışmaya dayanamıyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "can't stand – can'ted stand – can'ted stand",
+  "pattern": "both",
+  "patternEx": "I can't stand working with noise."
+ },
+ {
+  "word": "acknowledge",
+  "meaning": "kabul etmek, itiraf etmek",
+  "pos": "fiil",
+  "example": "He acknowledged making a mistake in the report.",
+  "exampleTr": "Raporda hata yaptığını kabul etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "acknowledge – acknowledged – acknowledged",
+  "pattern": "ing",
+  "patternEx": "He acknowledged making a mistake in the report."
+ },
+ {
+  "word": "anticipate",
+  "meaning": "öngörmek, beklemek",
+  "pos": "fiil",
+  "example": "We anticipate finishing the sprint on time.",
+  "exampleTr": "Sprinti zamanında bitirmeyi öngörüyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "anticipate – anticipated – anticipated",
+  "pattern": "ing",
+  "patternEx": "We anticipate finishing the sprint on time."
+ },
+ {
+  "word": "confess",
+  "meaning": "itiraf etmek",
+  "pos": "fiil",
+  "example": "He confessed eating the last piece of cake.",
+  "exampleTr": "Son pasta dilimini yediğini itiraf etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "confess – confessed – confessed",
+  "pattern": "ing",
+  "patternEx": "He confessed eating the last piece of cake."
+ },
+ {
+  "word": "defend",
+  "meaning": "savunmak",
+  "pos": "fiil",
+  "example": "She defended choosing the new framework.",
+  "exampleTr": "Yeni framework'ü seçmesini savundu.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "defend – defended – defended",
+  "pattern": "ing",
+  "patternEx": "She defended choosing the new framework."
+ },
+ {
+  "word": "dread",
+  "meaning": "çok korkmak, ödü kopmak",
+  "pos": "fiil",
+  "example": "I dread speaking in front of many people.",
+  "exampleTr": "Kalabalık önünde konuşmaktan çok korkarım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "dread – dreaded – dreaded",
+  "pattern": "ing",
+  "patternEx": "I dread speaking in front of many people."
+ },
+ {
+  "word": "escape",
+  "meaning": "kurtulmak, yakayı sıyırmak",
+  "pos": "fiil",
+  "example": "He escaped being punished.",
+  "exampleTr": "Cezalandırılmaktan kurtuldu.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "escape – escaped – escaped",
+  "pattern": "ing",
+  "patternEx": "He escaped being punished."
+ },
+ {
+  "word": "fear",
+  "meaning": "korkmak",
+  "pos": "fiil",
+  "example": "She feared losing her job.",
+  "exampleTr": "İşini kaybetmekten korkuyordu.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "fear – feared – feared",
+  "pattern": "ing",
+  "patternEx": "She feared losing her job."
+ },
+ {
+  "word": "permit",
+  "meaning": "izin vermek (resmî)",
+  "pos": "fiil",
+  "example": "The rules don't permit parking here.",
+  "exampleTr": "Kurallar buraya park etmeye izin vermiyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "permit – permitted – permitted",
+  "pattern": "ing",
+  "patternEx": "The rules don't permit parking here."
+ },
+ {
+  "word": "picture",
+  "meaning": "gözünde canlandırmak",
+  "pos": "fiil",
+  "example": "I can't picture living in another country.",
+  "exampleTr": "Başka bir ülkede yaşamayı gözümde canlandıramıyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "picture – pictured – pictured",
+  "pattern": "ing",
+  "patternEx": "I can't picture living in another country."
+ },
+ {
+  "word": "recall",
+  "meaning": "hatırlamak",
+  "pos": "fiil",
+  "example": "I don't recall seeing that error before.",
+  "exampleTr": "O hatayı daha önce gördüğümü hatırlamıyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "recall – recalled – recalled",
+  "pattern": "ing",
+  "patternEx": "I don't recall seeing that error before."
+ },
+ {
+  "word": "resist",
+  "meaning": "direnmek, karşı koymak",
+  "pos": "fiil",
+  "example": "I couldn't resist eating another cookie.",
+  "exampleTr": "Bir kurabiye daha yemeye karşı koyamadım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "resist – resisted – resisted",
+  "pattern": "ing",
+  "patternEx": "I couldn't resist eating another cookie."
+ },
+ {
+  "word": "resume",
+  "meaning": "yeniden başlamak, devam etmek",
+  "pos": "fiil",
+  "example": "We resumed talking after the break.",
+  "exampleTr": "Aradan sonra konuşmaya devam ettik.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "resume – resumed – resumed",
+  "pattern": "ing",
+  "patternEx": "We resumed talking after the break."
+ },
+ {
+  "word": "tolerate",
+  "meaning": "tahammül etmek",
+  "pos": "fiil",
+  "example": "I can't tolerate working in a noisy room.",
+  "exampleTr": "Gürültülü bir odada çalışmaya tahammül edemem.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "tolerate – tolerated – tolerated",
+  "pattern": "ing",
+  "patternEx": "I can't tolerate working in a noisy room."
+ },
+ {
+  "word": "attempt",
+  "meaning": "denemek, girişmek",
+  "pos": "fiil",
+  "example": "He attempted to fix the bug alone.",
+  "exampleTr": "Hatayı tek başına düzeltmeye girişti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "attempt – attempted – attempted",
+  "pattern": "to",
+  "patternEx": "He attempted to fix the bug alone."
+ },
+ {
+  "word": "beg",
+  "meaning": "yalvarmak",
+  "pos": "fiil",
+  "example": "The kids begged to stay up late.",
+  "exampleTr": "Çocuklar geç yatmak için yalvardılar.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "beg – begged – begged",
+  "pattern": "to",
+  "patternEx": "The kids begged to stay up late."
+ },
+ {
+  "word": "care",
+  "meaning": "istemek, gönlü olmak",
+  "pos": "fiil",
+  "example": "Would you care to join us?",
+  "exampleTr": "Bize katılmak ister misin?",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "care – cared – cared",
+  "pattern": "to",
+  "patternEx": "Would you care to join us?"
+ },
+ {
+  "word": "claim",
+  "meaning": "iddia etmek",
+  "pos": "fiil",
+  "example": "He claims to know the root cause.",
+  "exampleTr": "Kök nedeni bildiğini iddia ediyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "claim – claimed – claimed",
+  "pattern": "to",
+  "patternEx": "He claims to know the root cause."
+ },
+ {
+  "word": "come",
+  "meaning": "…hâle gelmek, zamanla …mek",
+  "pos": "fiil",
+  "example": "I came to like my new job.",
+  "exampleTr": "Zamanla yeni işimi sevmeye başladım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "come – came – come",
+  "pattern": "to",
+  "patternEx": "I came to like my new job."
+ },
+ {
+  "word": "dare",
+  "meaning": "cesaret etmek",
+  "pos": "fiil",
+  "example": "Nobody dared to ask the manager.",
+  "exampleTr": "Kimse yöneticiye sormaya cesaret edemedi.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "dare – dared – dared",
+  "pattern": "to",
+  "patternEx": "Nobody dared to ask the manager."
+ },
+ {
+  "word": "demand",
+  "meaning": "talep etmek",
+  "pos": "fiil",
+  "example": "The customer demanded to speak to a manager.",
+  "exampleTr": "Müşteri bir yöneticiyle konuşmayı talep etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "demand – demanded – demanded",
+  "pattern": "to",
+  "patternEx": "The customer demanded to speak to a manager."
+ },
+ {
+  "word": "grow up",
+  "meaning": "büyüyünce …olmak",
+  "pos": "fiil",
+  "example": "She grew up to be a successful engineer.",
+  "exampleTr": "Büyüyünce başarılı bir mühendis oldu.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "grow up – grew up – grown up",
+  "pattern": "to",
+  "patternEx": "She grew up to be a successful engineer."
+ },
+ {
+  "word": "guarantee",
+  "meaning": "garanti etmek",
+  "pos": "fiil",
+  "example": "We guarantee to deliver on time.",
+  "exampleTr": "Zamanında teslim etmeyi garanti ediyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "guarantee – guaranteed – guaranteed",
+  "pattern": "to",
+  "patternEx": "We guarantee to deliver on time."
+ },
+ {
+  "word": "prove",
+  "meaning": "…olduğu ortaya çıkmak",
+  "pos": "fiil",
+  "example": "The task proved to be harder than we thought.",
+  "exampleTr": "Görev düşündüğümüzden zor çıktı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "prove – proved – proved/proven",
+  "pattern": "to",
+  "patternEx": "The task proved to be harder than we thought."
+ },
+ {
+  "word": "request",
+  "meaning": "talep etmek",
+  "pos": "fiil",
+  "example": "He requested to join the call.",
+  "exampleTr": "Görüşmeye katılmayı talep etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "request – requested – requested",
+  "pattern": "to",
+  "patternEx": "He requested to join the call."
+ },
+ {
+  "word": "swear",
+  "meaning": "yemin etmek",
+  "pos": "fiil",
+  "example": "I swear to tell the truth.",
+  "exampleTr": "Doğruyu söyleyeceğime yemin ederim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "swear – swore – sworn",
+  "pattern": "to",
+  "patternEx": "I swear to tell the truth."
+ },
+ {
+  "word": "threaten",
+  "meaning": "tehdit etmek",
+  "pos": "fiil",
+  "example": "She threatened to quit if she didn't get a raise.",
+  "exampleTr": "Zam alamazsa istifa etmekle tehdit etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "threaten – threatened – threatened",
+  "pattern": "to",
+  "patternEx": "She threatened to quit if she didn't get a raise."
+ },
+ {
+  "word": "can't bear",
+  "meaning": "katlanamamak",
+  "pos": "fiil",
+  "example": "I can't bear waiting. / I can't bear to wait.",
+  "exampleTr": "Beklemeye katlanamıyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "can't bear – can'ted bear – can'ted bear",
+  "pattern": "both",
+  "patternEx": "I can't bear waiting. / I can't bear to wait."
+ },
+ {
+  "word": "propose",
+  "meaning": "önermek",
+  "pos": "fiil",
+  "example": "I propose meeting on Monday. / I propose to meet on Monday.",
+  "exampleTr": "Pazartesi buluşmayı öneriyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "+ing / to (aynı)"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "propose – proposed – proposed",
+  "pattern": "both",
+  "patternEx": "I propose meeting on Monday. / I propose to meet on Monday."
+ },
+ {
+  "word": "regret",
+  "meaning": "pişman olmak; üzülerek bildirmek",
+  "pos": "fiil",
+  "example": "I regret saying that. / We regret to inform you that…",
+  "exampleTr": "Bunu söylediğime pişmanım. / Üzülerek bildiririz ki…",
+  "tags": [
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "regret – regretted – regretted",
+  "pattern": "diff",
+  "patternEx": "I regret saying that. / We regret to inform you that…",
+  "patternNote": "regret doing: yaptığına pişman olmak · regret to say/inform: üzülerek bildirmek"
+ },
+ {
+  "word": "abhor",
+  "meaning": "nefret etmek, tiksinmek",
+  "pos": "fiil",
+  "example": "I abhor waiting in long queues.",
+  "exampleTr": "Uzun kuyruklarda beklemekten nefret ederim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "abhor – abhorred – abhorred",
+  "pattern": "ing",
+  "patternEx": "I abhor waiting in long queues."
+ },
+ {
+  "word": "detest",
+  "meaning": "hiç sevmemek, nefret etmek",
+  "pos": "fiil",
+  "example": "I detest writing long reports.",
+  "exampleTr": "Uzun rapor yazmaktan nefret ederim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "detest – detested – detested",
+  "pattern": "ing",
+  "patternEx": "I detest writing long reports."
+ },
+ {
+  "word": "discontinue",
+  "meaning": "sona erdirmek, kesmek",
+  "pos": "fiil",
+  "example": "The company discontinued making that model.",
+  "exampleTr": "Şirket o modeli üretmeyi bıraktı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "discontinue – discontinued – discontinued",
+  "pattern": "ing",
+  "patternEx": "The company discontinued making that model."
+ },
+ {
+  "word": "dispute",
+  "meaning": "itiraz etmek",
+  "pos": "fiil",
+  "example": "He disputed being late to the meeting.",
+  "exampleTr": "Toplantıya geç kaldığına itiraz etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "dispute – disputed – disputed",
+  "pattern": "ing",
+  "patternEx": "He disputed being late to the meeting."
+ },
+ {
+  "word": "endure",
+  "meaning": "katlanmak",
+  "pos": "fiil",
+  "example": "She endured working long hours for months.",
+  "exampleTr": "Aylarca uzun saatler çalışmaya katlandı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "endure – endured – endured",
+  "pattern": "ing",
+  "patternEx": "She endured working long hours for months."
+ },
+ {
+  "word": "evade",
+  "meaning": "kaçmak, sıvışmak",
+  "pos": "fiil",
+  "example": "He evaded answering the question.",
+  "exampleTr": "Soruyu cevaplamaktan kaçtı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "evade – evaded – evaded",
+  "pattern": "ing",
+  "patternEx": "He evaded answering the question."
+ },
+ {
+  "word": "omit",
+  "meaning": "atlamak, yapmamak",
+  "pos": "fiil",
+  "example": "He omitted mentioning the known issue.",
+  "exampleTr": "Bilinen sorundan bahsetmeyi atladı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "omit – omitted – omitted",
+  "pattern": "ing",
+  "patternEx": "He omitted mentioning the known issue."
+ },
+ {
+  "word": "recollect",
+  "meaning": "hatırlamak",
+  "pos": "fiil",
+  "example": "She recollected meeting him at a conference.",
+  "exampleTr": "Onunla bir konferansta tanıştığını hatırladı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "recollect – recollected – recollected",
+  "pattern": "ing",
+  "patternEx": "She recollected meeting him at a conference."
+ },
+ {
+  "word": "resent",
+  "meaning": "içerlemek, gücenmek",
+  "pos": "fiil",
+  "example": "He resented being left out of the meeting.",
+  "exampleTr": "Toplantıya alınmamasına içerledi.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "resent – resented – resented",
+  "pattern": "ing",
+  "patternEx": "He resented being left out of the meeting."
+ },
+ {
+  "word": "urge",
+  "meaning": "ısrarla önermek",
+  "pos": "fiil",
+  "example": "The doctor urged eating less sugar.",
+  "exampleTr": "Doktor daha az şeker yemeyi ısrarla önerdi.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "urge – urged – urged",
+  "pattern": "ing",
+  "patternEx": "The doctor urged eating less sugar."
+ },
+ {
+  "word": "chance",
+  "meaning": "tesadüfen …mek",
+  "pos": "fiil",
+  "example": "I chanced to meet her at the station.",
+  "exampleTr": "Onunla istasyonda tesadüfen karşılaştım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "chance – chanced – chanced",
+  "pattern": "to",
+  "patternEx": "I chanced to meet her at the station."
+ },
+ {
+  "word": "consent",
+  "meaning": "razı olmak, onay vermek",
+  "pos": "fiil",
+  "example": "She consented to share her data.",
+  "exampleTr": "Verilerini paylaşmaya onay verdi.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "consent – consented – consented",
+  "pattern": "to",
+  "patternEx": "She consented to share her data."
+ },
+ {
+  "word": "determine",
+  "meaning": "kararlı olmak, azmetmek",
+  "pos": "fiil",
+  "example": "She determined to learn English this year.",
+  "exampleTr": "Bu yıl İngilizce öğrenmeye azmetti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "determine – determined – determined",
+  "pattern": "to",
+  "patternEx": "She determined to learn English this year."
+ },
+ {
+  "word": "elect",
+  "meaning": "tercih etmek (resmî)",
+  "pos": "fiil",
+  "example": "He elected to stay in the company.",
+  "exampleTr": "Şirkette kalmayı tercih etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "elect – elected – elected",
+  "pattern": "to",
+  "patternEx": "He elected to stay in the company."
+ },
+ {
+  "word": "neglect",
+  "meaning": "ihmal etmek, …meyi unutmak",
+  "pos": "fiil",
+  "example": "He neglected to update the documentation.",
+  "exampleTr": "Dokümantasyonu güncellemeyi ihmal etti.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "neglect – neglected – neglected",
+  "pattern": "to",
+  "patternEx": "He neglected to update the documentation."
+ },
+ {
+  "word": "remain",
+  "meaning": "…mesi gerekmek, kalmak",
+  "pos": "fiil",
+  "example": "Two tests remain to be fixed.",
+  "exampleTr": "Düzeltilmesi gereken iki test kaldı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "remain – remained – remained",
+  "pattern": "to",
+  "patternEx": "Two tests remain to be fixed."
+ },
+ {
+  "word": "resolve",
+  "meaning": "kesin karar vermek",
+  "pos": "fiil",
+  "example": "I resolved to exercise every morning.",
+  "exampleTr": "Her sabah spor yapmaya kesin karar verdim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "resolve – resolved – resolved",
+  "pattern": "to",
+  "patternEx": "I resolved to exercise every morning."
+ },
+ {
+  "word": "seek",
+  "meaning": "çalışmak, gayret etmek (resmî)",
+  "pos": "fiil",
+  "example": "We seek to improve test coverage.",
+  "exampleTr": "Test kapsamını artırmaya çalışıyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "seek – sought – sought",
+  "pattern": "to",
+  "patternEx": "We seek to improve test coverage."
+ },
+ {
+  "word": "strive",
+  "meaning": "çabalamak",
+  "pos": "fiil",
+  "example": "We strive to deliver high quality.",
+  "exampleTr": "Yüksek kalite sunmak için çabalıyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "strive – strove/strived – striven/strived",
+  "pattern": "to",
+  "patternEx": "We strive to deliver high quality."
+ },
+ {
+  "word": "feign",
+  "meaning": "…mış gibi yapmak",
+  "pos": "fiil",
+  "example": "He feigned being sick to skip the meeting.",
+  "exampleTr": "Toplantıya gitmemek için hasta numarası yaptı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "feign – feigned – feigned",
+  "pattern": "ing",
+  "patternEx": "He feigned being sick to skip the meeting."
+ },
+ {
+  "word": "necessitate",
+  "meaning": "gerektirmek",
+  "pos": "fiil",
+  "example": "The change necessitates updating all tests.",
+  "exampleTr": "Bu değişiklik tüm testleri güncellemeyi gerektiriyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "necessitate – necessitated – necessitated",
+  "pattern": "ing",
+  "patternEx": "The change necessitates updating all tests."
+ },
+ {
+  "word": "shirk",
+  "meaning": "kaytarmak",
+  "pos": "fiil",
+  "example": "He never shirks doing his share of the work.",
+  "exampleTr": "İşin kendine düşen kısmını yapmaktan asla kaytarmaz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "shirk – shirked – shirked",
+  "pattern": "ing",
+  "patternEx": "He never shirks doing his share of the work."
+ },
+ {
+  "word": "shun",
+  "meaning": "uzak durmak",
+  "pos": "fiil",
+  "example": "She shuns talking to journalists.",
+  "exampleTr": "Gazetecilerle konuşmaktan uzak durur.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "shun – shunned – shunned",
+  "pattern": "ing",
+  "patternEx": "She shuns talking to journalists."
+ },
+ {
+  "word": "warrant",
+  "meaning": "haklı çıkarmak, gerektirmek",
+  "pos": "fiil",
+  "example": "This small bug doesn't warrant delaying the release.",
+  "exampleTr": "Bu küçük hata sürümü ertelemeyi gerektirmez.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "warrant – warranted – warranted",
+  "pattern": "ing",
+  "patternEx": "This small bug doesn't warrant delaying the release."
+ },
+ {
+  "word": "endeavour",
+  "meaning": "çabalamak (resmî)",
+  "pos": "fiil",
+  "example": "We endeavour to answer all emails within a day.",
+  "exampleTr": "Tüm e-postaları bir gün içinde yanıtlamaya çabalıyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "endeavour – endeavoured – endeavoured",
+  "pattern": "to",
+  "patternEx": "We endeavour to answer all emails within a day."
+ },
+ {
+  "word": "incline",
+  "meaning": "eğiliminde olmak",
+  "pos": "fiil",
+  "example": "I'm inclined to agree with you.",
+  "exampleTr": "Sana katılma eğilimindeyim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "incline – inclined – inclined",
+  "pattern": "to",
+  "patternEx": "I'm inclined to agree with you."
+ },
+ {
+  "word": "profess",
+  "meaning": "iddia etmek, …olduğunu söylemek",
+  "pos": "fiil",
+  "example": "He professes to be an expert.",
+  "exampleTr": "Uzman olduğunu iddia ediyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "profess – professed – professed",
+  "pattern": "to",
+  "patternEx": "He professes to be an expert."
+ },
+ {
+  "word": "shudder",
+  "meaning": "düşünmekten ürpermek",
+  "pos": "fiil",
+  "example": "I shudder to think what could happen.",
+  "exampleTr": "Neler olabileceğini düşünmek bile beni ürpertiyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "shudder – shuddered – shuddered",
+  "pattern": "to",
+  "patternEx": "I shudder to think what could happen."
+ },
+ {
+  "word": "venture",
+  "meaning": "cesaret edip …mek",
+  "pos": "fiil",
+  "example": "May I venture to suggest another idea?",
+  "exampleTr": "Başka bir fikir önermeye cüret edebilir miyim?",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "venture – ventured – ventured",
+  "pattern": "to",
+  "patternEx": "May I venture to suggest another idea?"
+ },
+ {
+  "word": "yearn",
+  "meaning": "özlemle istemek",
+  "pos": "fiil",
+  "example": "She yearned to see her family again.",
+  "exampleTr": "Ailesini yeniden görmeyi özlemle istiyordu.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "units": [
+   "Claude · C2"
+  ],
+  "addedIn": 2,
+  "forms": "yearn – yearned – yearned",
+  "pattern": "to",
+  "patternEx": "She yearned to see her family again."
+ }
+]

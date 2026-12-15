@@ -129,7 +129,7 @@ input[type=file] { font: inherit; max-width: 100%; }
 /* Kart */
 .study-top { display: flex; justify-content: space-between; align-items: center; }
 .bar { height: 6px; background: var(--border); border-radius: 99px; overflow: hidden; margin: 4px 0 16px; }
-#study-bar { height: 100%; width: 0; background: var(--primary); transition: width .2s; }
+#study-bar, #drill-bar { height: 100%; width: 0; background: var(--primary); transition: width .2s; }
 .card {
   position: relative; background: var(--surface); border: 1px solid var(--border);
   border-radius: 20px; padding: 28px 20px; min-height: 260px; text-align: center;
@@ -208,3 +208,29 @@ dialog h2 { margin-top: 0; }
 .word-item .units { justify-content: flex-start; margin-top: 4px; }
 .unit { font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--border); color: var(--muted); white-space: nowrap; }
 .unit.claude { color: var(--primary); border-color: currentColor; }
+
+/* V1-V2-V3 ve fiil kalıbı */
+.forms { margin: 8px 0 0; font-weight: 600; }
+.forms .lbl, .word-item .f { font-size: .78rem; color: var(--muted); font-weight: 600; }
+.word-item .f { display: block; margin-top: 2px; }
+.pattern { text-align: left; border-left: 4px solid var(--primary); background: var(--bg); border-radius: 10px; padding: 10px 12px; margin-top: 12px; }
+.pattern b, .pattern span { display: block; }
+.pattern span { margin-top: 4px; color: var(--muted); font-size: .95rem; }
+.pattern .en { color: var(--text); font-weight: 600; }
+
+/* Zaman & fiil alıştırması */
+.drill-btn { width: 100%; margin-top: 12px; }
+.drill-card { text-align: center; }
+.drill-q { font-size: 1.35rem; font-weight: 700; line-height: 1.4; margin: 8px 0 4px; }
+.drill-q .blank { color: var(--primary); letter-spacing: 2px; }
+.drill-options { display: grid; gap: 8px; margin-top: 14px; }
+.drill-opt { justify-content: flex-start; text-align: left; width: 100%; }
+.drill-opt.right { border-color: var(--good); color: var(--good); border-width: 2px; }
+.drill-opt.wrong { border-color: var(--again); color: var(--again); border-width: 2px; }
+.drill-opt:disabled { opacity: 1; }
+.drill-why { text-align: left; margin-top: 14px; padding: 10px 12px; border-radius: 10px; background: var(--bg); }
+.drill-why b, .drill-why span { display: block; }
+.drill-why span { margin-top: 4px; color: var(--muted); }
+.drill-why.ok b { color: var(--good); }
+.drill-why.no b { color: var(--again); }
+#view-drill .btn-huge { margin-top: 14px; width: 100%; }

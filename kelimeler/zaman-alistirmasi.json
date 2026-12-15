@@ -1,0 +1,702 @@
+[
+ {
+  "id": "t01",
+  "q": "Yesterday I ___ the regression tests.",
+  "verb": "finish",
+  "options": [
+   "finish",
+   "finished",
+   "have finished",
+   "am finishing"
+  ],
+  "answer": 1,
+  "tense": "Past simple",
+  "why": "“Yesterday” geçmişte bitmiş bir zaman: past simple (V2)."
+ },
+ {
+  "id": "t02",
+  "q": "I ___ on the login tests right now.",
+  "verb": "work",
+  "options": [
+   "work",
+   "worked",
+   "am working",
+   "have worked"
+  ],
+  "answer": 2,
+  "tense": "Present continuous",
+  "why": "“right now” şu an süren iş: am/is/are + V-ing."
+ },
+ {
+  "id": "t03",
+  "q": "I usually ___ my emails before the standup.",
+  "verb": "check",
+  "options": [
+   "check",
+   "am checking",
+   "checked",
+   "will check"
+  ],
+  "answer": 0,
+  "tense": "Present simple",
+  "why": "“usually” alışkanlık: present simple."
+ },
+ {
+  "id": "t04",
+  "q": "She ___ in this company since 2021.",
+  "verb": "work",
+  "options": [
+   "works",
+   "worked",
+   "has worked",
+   "is working"
+  ],
+  "answer": 2,
+  "tense": "Present perfect",
+  "why": "“since 2021” geçmişten bugüne süren durum: has/have + V3."
+ },
+ {
+  "id": "t05",
+  "q": "I ___ that bug yet.",
+  "verb": "not fix",
+  "options": [
+   "didn't fix",
+   "haven't fixed",
+   "don't fix",
+   "won't fix"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "“yet” olumsuz cümlede present perfect ile kullanılır."
+ },
+ {
+  "id": "t06",
+  "q": "Look at the clouds! It ___ rain.",
+  "verb": "rain",
+  "options": [
+   "will",
+   "is going to",
+   "rains",
+   "rained"
+  ],
+  "answer": 1,
+  "tense": "Going to",
+  "why": "Şu anki bir işarete dayanan tahmin: be going to."
+ },
+ {
+  "id": "t07",
+  "q": "The phone is ringing. — OK, I ___ it.",
+  "verb": "answer",
+  "options": [
+   "answer",
+   "am going to answer",
+   "will answer",
+   "answered"
+  ],
+  "answer": 2,
+  "tense": "Will",
+  "why": "Konuşma anında verilen karar: will."
+ },
+ {
+  "id": "t08",
+  "q": "We ___ the new version next Friday. It's already planned.",
+  "verb": "release",
+  "options": [
+   "release",
+   "are going to release",
+   "released",
+   "have released"
+  ],
+  "answer": 1,
+  "tense": "Going to",
+  "why": "Önceden planlanmış niyet: be going to."
+ },
+ {
+  "id": "t09",
+  "q": "When I arrived, the meeting ___ already ___.",
+  "verb": "start",
+  "options": [
+   "has / started",
+   "had / started",
+   "was / starting",
+   "is / started"
+  ],
+  "answer": 1,
+  "tense": "Past perfect",
+  "why": "Geçmişteki bir andan önce olmuş iş: had + V3."
+ },
+ {
+  "id": "t10",
+  "q": "I ___ TV when you called me.",
+  "verb": "watch",
+  "options": [
+   "watched",
+   "was watching",
+   "am watching",
+   "have watched"
+  ],
+  "answer": 1,
+  "tense": "Past continuous",
+  "why": "Geçmişte süren bir eylem başka bir eylemle bölündü: was/were + V-ing."
+ },
+ {
+  "id": "t11",
+  "q": "Water ___ at 100 degrees.",
+  "verb": "boil",
+  "options": [
+   "boils",
+   "is boiling",
+   "boiled",
+   "will boil"
+  ],
+  "answer": 0,
+  "tense": "Present simple",
+  "why": "Genel doğru / bilimsel gerçek: present simple."
+ },
+ {
+  "id": "t12",
+  "q": "I ___ to London three times.",
+  "verb": "be",
+  "options": [
+   "was",
+   "have been",
+   "am",
+   "went"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "Zaman belirtmeden hayat deneyimi: have been."
+ },
+ {
+  "id": "t13",
+  "q": "I ___ to London last year.",
+  "verb": "go",
+  "options": [
+   "have gone",
+   "went",
+   "go",
+   "was going"
+  ],
+  "answer": 1,
+  "tense": "Past simple",
+  "why": "“last year” belirli geçmiş zaman: past simple."
+ },
+ {
+  "id": "t14",
+  "q": "The tests ___ now. Please wait.",
+  "verb": "run",
+  "options": [
+   "run",
+   "ran",
+   "are running",
+   "have run"
+  ],
+  "answer": 2,
+  "tense": "Present continuous",
+  "why": "“now” şu an süren eylem: present continuous."
+ },
+ {
+  "id": "t15",
+  "q": "Don't worry, I ___ you with the report tomorrow.",
+  "verb": "help",
+  "options": [
+   "help",
+   "helped",
+   "will help",
+   "am helping"
+  ],
+  "answer": 2,
+  "tense": "Will",
+  "why": "Söz / yardım teklifi: will."
+ },
+ {
+  "id": "t16",
+  "q": "How long ___ you ___ English?",
+  "verb": "learn",
+  "options": [
+   "do / learn",
+   "have / been learning",
+   "did / learn",
+   "are / learning"
+  ],
+  "answer": 1,
+  "tense": "Present perfect continuous",
+  "why": "“How long” + hâlâ süren eylem: have been + V-ing."
+ },
+ {
+  "id": "t17",
+  "q": "I ___ this ticket two hours ago.",
+  "verb": "create",
+  "options": [
+   "have created",
+   "created",
+   "create",
+   "am creating"
+  ],
+  "answer": 1,
+  "tense": "Past simple",
+  "why": "“ago” her zaman past simple ile kullanılır."
+ },
+ {
+  "id": "t18",
+  "q": "She ___ the code review. You can merge now.",
+  "verb": "just finish",
+  "options": [
+   "just finished",
+   "has just finished",
+   "just finishes",
+   "is just finishing"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "“just” + sonucu şimdi önemli: has just + V3."
+ },
+ {
+  "id": "t19",
+  "q": "Every sprint ___ two weeks.",
+  "verb": "last",
+  "options": [
+   "lasts",
+   "is lasting",
+   "lasted",
+   "has lasted"
+  ],
+  "answer": 0,
+  "tense": "Present simple",
+  "why": "Düzenli, sabit durum: present simple."
+ },
+ {
+  "id": "t20",
+  "q": "Listen! Someone ___ at the door.",
+  "verb": "knock",
+  "options": [
+   "knocks",
+   "is knocking",
+   "knocked",
+   "has knocked"
+  ],
+  "answer": 1,
+  "tense": "Present continuous",
+  "why": "“Listen!” şu an olan bir şeye dikkat çeker: present continuous."
+ },
+ {
+  "id": "t21",
+  "q": "If it rains tomorrow, we ___ at home.",
+  "verb": "stay",
+  "options": [
+   "stay",
+   "will stay",
+   "stayed",
+   "would stay"
+  ],
+  "answer": 1,
+  "tense": "First conditional",
+  "why": "If + present simple, will + V1 (gerçek olasılık)."
+ },
+ {
+  "id": "t22",
+  "q": "I ___ my keys. I can't find them anywhere.",
+  "verb": "lose",
+  "options": [
+   "lost",
+   "have lost",
+   "lose",
+   "was losing"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "Geçmişteki olayın sonucu şimdi etkili (anahtarlar hâlâ kayıp)."
+ },
+ {
+  "id": "t23",
+  "q": "We ___ the client at 3 pm tomorrow. It's in the calendar.",
+  "verb": "meet",
+  "options": [
+   "meet",
+   "are meeting",
+   "met",
+   "have met"
+  ],
+  "answer": 1,
+  "tense": "Present continuous (gelecek)",
+  "why": "Takvimdeki kesin gelecek planı: present continuous."
+ },
+ {
+  "id": "t24",
+  "q": "The train ___ at 7:15 tomorrow morning.",
+  "verb": "leave",
+  "options": [
+   "leaves",
+   "is leaving",
+   "left",
+   "has left"
+  ],
+  "answer": 0,
+  "tense": "Present simple (tarife)",
+  "why": "Tarife / program: present simple gelecek için de kullanılır."
+ },
+ {
+  "id": "t25",
+  "q": "While I ___ the test, the server crashed.",
+  "verb": "run",
+  "options": [
+   "ran",
+   "was running",
+   "am running",
+   "have run"
+  ],
+  "answer": 1,
+  "tense": "Past continuous",
+  "why": "“While” + geçmişte süren eylem: was/were + V-ing."
+ },
+ {
+  "id": "t26",
+  "q": "I ___ coffee. I prefer tea.",
+  "verb": "not like",
+  "options": [
+   "am not liking",
+   "don't like",
+   "didn't like",
+   "haven't liked"
+  ],
+  "answer": 1,
+  "tense": "Present simple",
+  "why": "“like” durum fiilidir; continuous yapılmaz: don't like."
+ },
+ {
+  "id": "t27",
+  "q": "I ___ what you mean.",
+  "verb": "understand",
+  "options": [
+   "am understanding",
+   "understand",
+   "understood",
+   "have understood"
+  ],
+  "answer": 1,
+  "tense": "Present simple",
+  "why": "“understand” durum fiili: present simple."
+ },
+ {
+  "id": "t28",
+  "q": "Yesterday the build ___ because of a missing file.",
+  "verb": "fail",
+  "options": [
+   "fails",
+   "has failed",
+   "failed",
+   "is failing"
+  ],
+  "answer": 2,
+  "tense": "Past simple",
+  "why": "“Yesterday” belirli geçmiş: past simple."
+ },
+ {
+  "id": "t29",
+  "q": "___ you ever ___ a production bug?",
+  "verb": "find",
+  "options": [
+   "Did / find",
+   "Have / found",
+   "Do / find",
+   "Are / finding"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "“ever” ile deneyim sorusu: Have you ever + V3?"
+ },
+ {
+  "id": "t30",
+  "q": "Last week we ___ two releases.",
+  "verb": "have",
+  "options": [
+   "have had",
+   "had",
+   "have",
+   "are having"
+  ],
+  "answer": 1,
+  "tense": "Past simple",
+  "why": "“Last week” bitmiş zaman: past simple."
+ },
+ {
+  "id": "t31",
+  "q": "I think the customer ___ the new design.",
+  "verb": "like",
+  "options": [
+   "likes",
+   "will like",
+   "is liking",
+   "liked"
+  ],
+  "answer": 1,
+  "tense": "Will",
+  "why": "“I think” ile tahmin: will."
+ },
+ {
+  "id": "t32",
+  "q": "She ___ to work by bus every day.",
+  "verb": "go",
+  "options": [
+   "go",
+   "goes",
+   "is going",
+   "went"
+  ],
+  "answer": 1,
+  "tense": "Present simple",
+  "why": "he/she/it + present simple: fiile -s / -es eklenir."
+ },
+ {
+  "id": "t33",
+  "q": "They ___ dinner when the lights went out.",
+  "verb": "have",
+  "options": [
+   "had",
+   "were having",
+   "have",
+   "are having"
+  ],
+  "answer": 1,
+  "tense": "Past continuous",
+  "why": "Geçmişte süren eylem, ışıklar gidince bölündü."
+ },
+ {
+  "id": "t34",
+  "q": "I ___ here for two hours. Where are you?",
+  "verb": "wait",
+  "options": [
+   "wait",
+   "am waiting",
+   "have been waiting",
+   "waited"
+  ],
+  "answer": 2,
+  "tense": "Present perfect continuous",
+  "why": "“for two hours” + hâlâ süren eylem: have been + V-ing."
+ },
+ {
+  "id": "t35",
+  "q": "Can you call me later? I ___ a meeting right now.",
+  "verb": "have",
+  "options": [
+   "have",
+   "am having",
+   "had",
+   "will have"
+  ],
+  "answer": 1,
+  "tense": "Present continuous",
+  "why": "“have a meeting” bir eylem; “right now” ile continuous olur."
+ },
+ {
+  "id": "t36",
+  "q": "By the end of the day, I ___ all the test cases.",
+  "verb": "write",
+  "options": [
+   "write",
+   "will have written",
+   "wrote",
+   "am writing"
+  ],
+  "answer": 1,
+  "tense": "Future perfect",
+  "why": "“By the end of …” gelecekteki bir andan önce tamamlanmış: will have + V3."
+ },
+ {
+  "id": "t37",
+  "q": "He ___ the job, so he's looking for a new one.",
+  "verb": "quit",
+  "options": [
+   "quits",
+   "has quit",
+   "is quitting",
+   "will quit"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "Geçmiş olayın şimdiki sonucu: has + V3."
+ },
+ {
+  "id": "t38",
+  "q": "I didn't ___ the email yesterday.",
+  "verb": "send",
+  "options": [
+   "sent",
+   "send",
+   "sending",
+   "sends"
+  ],
+  "answer": 1,
+  "tense": "Past simple (olumsuz)",
+  "why": "didn't'ten sonra fiil V1 olur."
+ },
+ {
+  "id": "t39",
+  "q": "Did you ___ the new Jira ticket?",
+  "verb": "see",
+  "options": [
+   "saw",
+   "see",
+   "seen",
+   "seeing"
+  ],
+  "answer": 1,
+  "tense": "Past simple (soru)",
+  "why": "Did ile soruda fiil V1 olur."
+ },
+ {
+  "id": "t40",
+  "q": "She has ___ the documentation.",
+  "verb": "update",
+  "options": [
+   "update",
+   "updated",
+   "updating",
+   "updates"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "has/have'den sonra V3 gelir (update – updated – updated)."
+ },
+ {
+  "id": "t41",
+  "q": "I have ___ this film before.",
+  "verb": "see",
+  "options": [
+   "saw",
+   "seen",
+   "see",
+   "seeing"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "have + V3: see – saw – seen."
+ },
+ {
+  "id": "t42",
+  "q": "We ___ lunch at 12:30 every day.",
+  "verb": "have",
+  "options": [
+   "have",
+   "are having",
+   "had",
+   "will have"
+  ],
+  "answer": 0,
+  "tense": "Present simple",
+  "why": "“every day” düzenli alışkanlık: present simple."
+ },
+ {
+  "id": "t43",
+  "q": "Sorry, I ___ your message. Can you send it again?",
+  "verb": "not see",
+  "options": [
+   "didn't see",
+   "haven't seen",
+   "don't see",
+   "wasn't seeing"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "Sonuç şimdi önemli (mesajı hâlâ görmedim): haven't + V3."
+ },
+ {
+  "id": "t44",
+  "q": "Next year I ___ a new language. I've already bought a book.",
+  "verb": "learn",
+  "options": [
+   "learn",
+   "am going to learn",
+   "learnt",
+   "have learnt"
+  ],
+  "answer": 1,
+  "tense": "Going to",
+  "why": "Önceden verilmiş karar ve hazırlık var: be going to."
+ },
+ {
+  "id": "t45",
+  "q": "The software ___ by our team in 2022.",
+  "verb": "develop",
+  "options": [
+   "developed",
+   "was developed",
+   "has developed",
+   "is developing"
+  ],
+  "answer": 1,
+  "tense": "Past simple passive",
+  "why": "Edilgen yapı + geçmiş: was/were + V3."
+ },
+ {
+  "id": "t46",
+  "q": "All bugs ___ before every release.",
+  "verb": "check",
+  "options": [
+   "check",
+   "are checked",
+   "checked",
+   "have checking"
+  ],
+  "answer": 1,
+  "tense": "Present simple passive",
+  "why": "Edilgen yapı + genel durum: am/is/are + V3."
+ },
+ {
+  "id": "t47",
+  "q": "I ___ go to bed late, but now I sleep early.",
+  "verb": "use to",
+  "options": [
+   "use to",
+   "used to",
+   "am used to",
+   "was using to"
+  ],
+  "answer": 1,
+  "tense": "Used to",
+  "why": "Geçmişteki ama artık olmayan alışkanlık: used to + V1."
+ },
+ {
+  "id": "t48",
+  "q": "At 9 am tomorrow, I ___ in the planning meeting.",
+  "verb": "sit",
+  "options": [
+   "sit",
+   "will be sitting",
+   "sat",
+   "have sat"
+  ],
+  "answer": 1,
+  "tense": "Future continuous",
+  "why": "Gelecekte belirli bir anda sürecek eylem: will be + V-ing."
+ },
+ {
+  "id": "t49",
+  "q": "When I was a child, I ___ in Izmir.",
+  "verb": "live",
+  "options": [
+   "live",
+   "lived",
+   "have lived",
+   "am living"
+  ],
+  "answer": 1,
+  "tense": "Past simple",
+  "why": "Geçmişte bitmiş dönem (“when I was a child”): past simple."
+ },
+ {
+  "id": "t50",
+  "q": "He ___ his laptop at home, so he can't join the demo.",
+  "verb": "leave",
+  "options": [
+   "left",
+   "has left",
+   "leaves",
+   "is leaving"
+  ],
+  "answer": 1,
+  "tense": "Present perfect",
+  "why": "Geçmiş olay, şimdiki sonuç (bilgisayar şu an yanında değil): has + V3."
+ }
+]

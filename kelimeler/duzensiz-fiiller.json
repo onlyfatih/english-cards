@@ -1,0 +1,2833 @@
+[
+ {
+  "word": "cost",
+  "meaning": "tutmak / mal olmak",
+  "pos": "fiil",
+  "example": "How much does it cost?",
+  "exampleTr": "Bu ne kadar tutuyor?",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli",
+   "düzensiz fiil"
+  ],
+  "ipa": "/kɒst/",
+  "units": [
+   "A1 · Ünite 7"
+  ],
+  "forms": "cost – cost – cost"
+ },
+ {
+  "word": "throw away",
+  "meaning": "çöpe atmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "The waiter threw away the bill.",
+  "exampleTr": "Garson hesabı çöpe attı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˌθrəʊ əˈweɪ/",
+  "units": [
+   "A1 · Ünite 9"
+  ],
+  "forms": "throw away – threw away – thrown away"
+ },
+ {
+  "word": "find",
+  "meaning": "bulmak",
+  "pos": "fiil",
+  "example": "Find the mistake.",
+  "exampleTr": "Hatayı bul.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/faɪnd/",
+  "units": [
+   "A1 · Sınıf Dili"
+  ],
+  "forms": "find – found – found"
+ },
+ {
+  "word": "put",
+  "meaning": "koymak",
+  "pos": "fiil",
+  "example": "Put the words in the correct order.",
+  "exampleTr": "Kelimeleri doğru sıraya koy.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/pʊt/",
+  "units": [
+   "A1 · Sınıf Dili"
+  ],
+  "forms": "put – put – put"
+ },
+ {
+  "word": "read",
+  "meaning": "okumak",
+  "pos": "fiil",
+  "example": "Read the sentence again.",
+  "exampleTr": "Cümleyi tekrar oku.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/riːd/",
+  "units": [
+   "A1 · Sınıf Dili",
+   "A1 · Ünite 4",
+   "A2 · Ünite 2"
+  ],
+  "forms": "read – read – read"
+ },
+ {
+  "word": "say",
+  "meaning": "söylemek",
+  "pos": "fiil",
+  "example": "Say your name.",
+  "exampleTr": "Adını söyle.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/seɪ/",
+  "units": [
+   "A1 · Sınıf Dili"
+  ],
+  "forms": "say – said – said"
+ },
+ {
+  "word": "understand",
+  "meaning": "anlamak",
+  "pos": "fiil",
+  "example": "I don't understand the question.",
+  "exampleTr": "Soruyu anlamıyorum.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˌʌndəˈstænd/",
+  "units": [
+   "A1 · Sınıf Dili",
+   "B1 · Ünite 8"
+  ],
+  "forms": "understand – understood – understood"
+ },
+ {
+  "word": "write",
+  "meaning": "yazmak",
+  "pos": "fiil",
+  "example": "Write your name at the top.",
+  "exampleTr": "Adını en üste yaz.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/raɪt/",
+  "units": [
+   "A1 · Sınıf Dili",
+   "A1 · Ünite 7"
+  ],
+  "forms": "write – wrote – written"
+ },
+ {
+  "word": "be",
+  "meaning": "olmak",
+  "pos": "fiil",
+  "example": "I want to be a doctor.",
+  "exampleTr": "Doktor olmak istiyorum.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/biː/",
+  "units": [
+   "A1 · Ünite 1"
+  ],
+  "forms": "be – was/were – been"
+ },
+ {
+  "word": "spell",
+  "meaning": "harf harf söylemek",
+  "pos": "fiil",
+  "example": "How do you spell your name?",
+  "exampleTr": "Adını nasıl heceliyorsun?",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/spel/",
+  "units": [
+   "A1 · Ünite 1"
+  ],
+  "forms": "spell – spelt/spelled – spelt/spelled"
+ },
+ {
+  "word": "drive",
+  "meaning": "araç sürmek",
+  "pos": "fiil",
+  "example": "We drive to work.",
+  "exampleTr": "İşe arabayla gideriz.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/draɪv/",
+  "units": [
+   "A1 · Ünite 4"
+  ],
+  "forms": "drive – drove – driven"
+ },
+ {
+  "word": "get up",
+  "meaning": "kalkmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "What time do you get up?",
+  "exampleTr": "Saat kaçta kalkarsın?",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡet ˈʌp/",
+  "units": [
+   "A1 · Ünite 4"
+  ],
+  "forms": "get up – got up – got up"
+ },
+ {
+  "word": "go",
+  "meaning": "gitmek",
+  "pos": "fiil",
+  "example": "I go to work by train.",
+  "exampleTr": "İşe trenle giderim.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡəʊ/",
+  "units": [
+   "A1 · Ünite 4",
+   "A2 · Ünite 2"
+  ],
+  "forms": "go – went – gone"
+ },
+ {
+  "word": "go out",
+  "meaning": "dışarı çıkmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "On Saturdays we go out with friends.",
+  "exampleTr": "Cumartesileri arkadaşlarla dışarı çıkarız.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡəʊ ˈaʊt/",
+  "units": [
+   "A1 · Ünite 4"
+  ],
+  "forms": "go out – went out – gone out"
+ },
+ {
+  "word": "have",
+  "meaning": "sahip olmak / yapmak",
+  "pos": "fiil",
+  "example": "I don't have a car.",
+  "exampleTr": "Arabam yok.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/hæv/",
+  "units": [
+   "A1 · Ünite 4"
+  ],
+  "forms": "have – had – had"
+ },
+ {
+  "word": "teach",
+  "meaning": "öğretmek",
+  "pos": "fiil",
+  "example": "They teach young people from poor families.",
+  "exampleTr": "Yoksul ailelerden gelen gençlere ders veriyorlar.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/tiːtʃ/",
+  "units": [
+   "A1 · Ünite 4",
+   "A2 · Ünite 11"
+  ],
+  "forms": "teach – taught – taught"
+ },
+ {
+  "word": "buy",
+  "meaning": "satın almak",
+  "pos": "fiil",
+  "example": "Where do I buy a ticket?",
+  "exampleTr": "Bileti nereden alabilirim?",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/baɪ/",
+  "units": [
+   "A1 · Ünite 5",
+   "B1 · Ünite 4"
+  ],
+  "forms": "buy – bought – bought"
+ },
+ {
+  "word": "eat",
+  "meaning": "yemek",
+  "pos": "fiil",
+  "example": "When does your family eat dinner?",
+  "exampleTr": "Ailen akşam yemeğini ne zaman yer?",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/iːt/",
+  "units": [
+   "A1 · Ünite 5",
+   "A2 · Ünite 7"
+  ],
+  "forms": "eat – ate – eaten"
+ },
+ {
+  "word": "leave",
+  "meaning": "ayrılmak / çıkmak",
+  "pos": "fiil",
+  "example": "The bus leaves at 9.35.",
+  "exampleTr": "Otobüs 9.35'te kalkıyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/liːv/",
+  "units": [
+   "A1 · Ünite 5"
+  ],
+  "forms": "leave – left – left"
+ },
+ {
+  "word": "speak",
+  "meaning": "konuşmak",
+  "pos": "fiil",
+  "example": "Do you speak English?",
+  "exampleTr": "İngilizce konuşuyor musun?",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/spiːk/",
+  "units": [
+   "A1 · Ünite 5"
+  ],
+  "forms": "speak – spoke – spoken"
+ },
+ {
+  "word": "think",
+  "meaning": "düşünmek",
+  "pos": "fiil",
+  "example": "They think shoes are bad for their feet.",
+  "exampleTr": "Ayakkabıların ayaklarına zararlı olduğunu düşünüyorlar.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/θɪŋk/",
+  "units": [
+   "A1 · Ünite 5"
+  ],
+  "forms": "think – thought – thought"
+ },
+ {
+  "word": "wear",
+  "meaning": "giymek",
+  "pos": "fiil",
+  "example": "I often wear smart clothes at work.",
+  "exampleTr": "İşte sık sık şık kıyafetler giyerim.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/weə(r)/",
+  "units": [
+   "A1 · Ünite 5"
+  ],
+  "forms": "wear – wore – worn"
+ },
+ {
+  "word": "give",
+  "meaning": "vermek",
+  "pos": "fiil",
+  "example": "Please give me the code.",
+  "exampleTr": "Lütfen bana kodu ver.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡɪv/",
+  "units": [
+   "A1 · Ünite 6"
+  ],
+  "forms": "give – gave – given"
+ },
+ {
+  "word": "send",
+  "meaning": "göndermek",
+  "pos": "fiil",
+  "example": "I'll send someone to help.",
+  "exampleTr": "Yardım etmesi için birini göndereceğim.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/send/",
+  "units": [
+   "A1 · Ünite 6"
+  ],
+  "forms": "send – sent – sent"
+ },
+ {
+  "word": "fly",
+  "meaning": "uçmak",
+  "pos": "fiil",
+  "example": "Birds can fly.",
+  "exampleTr": "Kuşlar uçabilir.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/flaɪ/",
+  "units": [
+   "A1 · Ünite 7"
+  ],
+  "forms": "fly – flew – flown"
+ },
+ {
+  "word": "know",
+  "meaning": "bilmek",
+  "pos": "fiil",
+  "example": "Do you know any clever animals?",
+  "exampleTr": "Zeki hayvanlar biliyor musun?",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/nəʊ/",
+  "units": [
+   "A1 · Ünite 7"
+  ],
+  "forms": "know – knew – known"
+ },
+ {
+  "word": "ride",
+  "meaning": "binmek / sürmek",
+  "pos": "fiil",
+  "example": "She can ride a motorbike.",
+  "exampleTr": "Motosiklet sürebiliyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/raɪd/",
+  "units": [
+   "A1 · Ünite 7",
+   "A2 · Ünite 7"
+  ],
+  "forms": "ride – rode – ridden"
+ },
+ {
+  "word": "run",
+  "meaning": "koşmak",
+  "pos": "fiil",
+  "example": "I can't run fast.",
+  "exampleTr": "Hızlı koşamam.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/rʌn/",
+  "units": [
+   "A1 · Ünite 7",
+   "A2 · Ünite 7"
+  ],
+  "forms": "run – ran – run"
+ },
+ {
+  "word": "sing",
+  "meaning": "şarkı söylemek",
+  "pos": "fiil",
+  "example": "Murphy can sing and speak.",
+  "exampleTr": "Murphy şarkı söyleyebiliyor ve konuşabiliyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/sɪŋ/",
+  "units": [
+   "A1 · Ünite 7",
+   "A1 · Ünite 10"
+  ],
+  "forms": "sing – sang – sung"
+ },
+ {
+  "word": "swim",
+  "meaning": "yüzmek",
+  "pos": "fiil",
+  "example": "You can swim well.",
+  "exampleTr": "İyi yüzebiliyorsun.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/swɪm/",
+  "units": [
+   "A1 · Ünite 7",
+   "A2 · Ünite 7"
+  ],
+  "forms": "swim – swam – swum"
+ },
+ {
+  "word": "grow up",
+  "meaning": "büyümek",
+  "pos": "çok sözcüklü fiil",
+  "example": "We watch him as he grows up.",
+  "exampleTr": "Onun büyüyüşünü izliyoruz.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡrəʊ ˈʌp/",
+  "units": [
+   "A1 · Ünite 8",
+   "B1 · Ünite 11"
+  ],
+  "forms": "grow up – grew up – grown up"
+ },
+ {
+  "word": "come",
+  "meaning": "gelmek",
+  "pos": "fiil",
+  "example": "Deborah often came to England to visit Clive.",
+  "exampleTr": "Deborah, Clive'ı ziyaret etmek için sık sık İngiltere'ye gelirdi.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/kʌm/",
+  "units": [
+   "A1 · Ünite 9",
+   "A2 · Ünite 7"
+  ],
+  "forms": "come – came – come"
+ },
+ {
+  "word": "fall",
+  "meaning": "düşmek",
+  "pos": "fiil",
+  "example": "I was in the kitchen and the fridge fell on me.",
+  "exampleTr": "Mutfaktaydım ve buzdolabı üstüme düştü.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/fɔːl/",
+  "units": [
+   "A1 · Ünite 9",
+   "B1 · Ünite 3"
+  ],
+  "forms": "fall – fell – fallen"
+ },
+ {
+  "word": "forget",
+  "meaning": "unutmak",
+  "pos": "fiil",
+  "example": "I forgot the time of my meeting with the team.",
+  "exampleTr": "Ekiple toplantımın saatini unuttum.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "+ing / to (anlam değişir)"
+  ],
+  "ipa": "/fəˈɡet/",
+  "units": [
+   "A1 · Ünite 9",
+   "A2 · Ünite 3"
+  ],
+  "forms": "forget – forgot – forgotten",
+  "pattern": "diff",
+  "patternEx": "Don't forget to call me. / I'll never forget meeting you.",
+  "patternNote": "forget to do: yapmayı unutmak · forget doing: yaptığını unutmak"
+ },
+ {
+  "word": "get",
+  "meaning": "almak / edinmek",
+  "pos": "fiil",
+  "example": "Why did you get the bus today?",
+  "exampleTr": "Bugün neden otobüse bindin?",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡet/",
+  "units": [
+   "A1 · Ünite 9"
+  ],
+  "forms": "get – got – got"
+ },
+ {
+  "word": "keep (warm)",
+  "meaning": "sıcak tutmak / sıcak kalmak",
+  "pos": "fiil",
+  "example": "Diaz gave him his wallet and his jacket to keep him warm.",
+  "exampleTr": "Diaz, onu sıcak tutmak için cüzdanını ve ceketini verdi.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/kiːp/",
+  "units": [
+   "A1 · Ünite 9"
+  ],
+  "forms": "keep – kept – kept"
+ },
+ {
+  "word": "lose",
+  "meaning": "kaybetmek",
+  "pos": "fiil",
+  "example": "He got very ill and lost his memory.",
+  "exampleTr": "Çok hastalandı ve hafızasını kaybetti.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/luːz/",
+  "units": [
+   "A1 · Ünite 9",
+   "A2 · Ünite 7"
+  ],
+  "forms": "lose – lost – lost"
+ },
+ {
+  "word": "meet",
+  "meaning": "buluşmak / tanışmak",
+  "pos": "fiil",
+  "example": "I met my husband, John, when I was five years old!",
+  "exampleTr": "Kocam John ile beş yaşındayken tanıştım!",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/miːt/",
+  "units": [
+   "A1 · Ünite 9"
+  ],
+  "forms": "meet – met – met"
+ },
+ {
+  "word": "see",
+  "meaning": "görmek",
+  "pos": "fiil",
+  "example": "We saw a lot of different things at the festival.",
+  "exampleTr": "Festivalde birçok farklı şey gördük.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/siː/",
+  "units": [
+   "A1 · Ünite 9"
+  ],
+  "forms": "see – saw – seen"
+ },
+ {
+  "word": "sell",
+  "meaning": "satmak",
+  "pos": "fiil",
+  "example": "Deborah sold their flat in London and moved back to the USA.",
+  "exampleTr": "Deborah Londra'daki dairelerini sattı ve ABD'ye geri taşındı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/sel/",
+  "units": [
+   "A1 · Ünite 9"
+  ],
+  "forms": "sell – sold – sold"
+ },
+ {
+  "word": "sleep",
+  "meaning": "uyumak",
+  "pos": "fiil",
+  "example": "I slept badly, so I got up very late.",
+  "exampleTr": "Kötü uyudum, bu yüzden çok geç kalktım.",
+  "tags": [
+   "A1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/sliːp/",
+  "units": [
+   "A1 · Ünite 9",
+   "A2 · Ünite 7"
+  ],
+  "forms": "sleep – slept – slept"
+ },
+ {
+  "word": "bring",
+  "meaning": "getirmek",
+  "pos": "fiil",
+  "example": "Can you bring me my glasses?",
+  "exampleTr": "Bana gözlüğümü getirebilir misin?",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/brɪŋ/",
+  "units": [
+   "A2 · Ünite 7"
+  ],
+  "forms": "bring – brought – brought"
+ },
+ {
+  "word": "lend",
+  "meaning": "ödünç vermek",
+  "pos": "fiil",
+  "example": "Can you lend me £10?",
+  "exampleTr": "Bana 10 sterlin ödünç verebilir misin?",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/lend/",
+  "note": "lend something to someone",
+  "units": [
+   "A2 · Ünite 7"
+  ],
+  "forms": "lend – lent – lent"
+ },
+ {
+  "word": "get around",
+  "meaning": "bir yerde dolaşmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "How do you usually get around town?",
+  "exampleTr": "Şehirde genellikle nasıl dolaşıyorsun?",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡet əˈraʊnd/",
+  "note": "Bir şehir veya bölgede ulaşım sağlamak.",
+  "units": [
+   "A2 · Ünite 8"
+  ],
+  "forms": "get around – got around – got around"
+ },
+ {
+  "word": "lie",
+  "meaning": "uzanmak",
+  "pos": "fiil",
+  "example": "Do you like lying on the beach?",
+  "exampleTr": "Plajda uzanmayı sever misin?",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/laɪ/",
+  "units": [
+   "A2 · Ünite 8"
+  ],
+  "forms": "lie – lay – lain"
+ },
+ {
+  "word": "blow",
+  "meaning": "esmek / üflemek",
+  "pos": "fiil",
+  "example": "The wind is blowing really hard.",
+  "exampleTr": "Rüzgâr gerçekten çok sert esiyor.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/bləʊ/",
+  "units": [
+   "A2 · Ünite 10"
+  ],
+  "forms": "blow – blew – blown"
+ },
+ {
+  "word": "began (past simple of begin)",
+  "meaning": "başladı (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "He began learning the piano two years later.",
+  "exampleTr": "İki yıl sonra piyano öğrenmeye başladı.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/bɪˈɡæn/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "begin – began – begun"
+ },
+ {
+  "word": "get up",
+  "meaning": "yataktan kalkmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "I get up at about seven o'clock.",
+  "exampleTr": "Saat yedi civarında kalkarım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡet ˈʌp/",
+  "units": [
+   "A2 · Ünite 2"
+  ],
+  "forms": "get up – got up – got up"
+ },
+ {
+  "word": "pay",
+  "meaning": "ödemek",
+  "pos": "fiil",
+  "example": "Do you pay for tea and coffee at work?",
+  "exampleTr": "İşte çay ve kahve için para ödüyor musun?",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/peɪ/",
+  "units": [
+   "A2 · Ünite 2"
+  ],
+  "forms": "pay – paid – paid"
+ },
+ {
+  "word": "rise",
+  "meaning": "doğmak / yükselmek",
+  "pos": "fiil",
+  "example": "The sun rises at about half past five in the morning.",
+  "exampleTr": "Güneş sabah beş buçuk civarında doğar.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/raɪz/",
+  "units": [
+   "A2 · Ünite 2"
+  ],
+  "forms": "rise – rose – risen"
+ },
+ {
+  "word": "think (about)",
+  "meaning": "hakkında düşünmek",
+  "pos": "fiil",
+  "example": "When he's alone, he thinks about his friends and family.",
+  "exampleTr": "Yalnızken arkadaşlarını ve ailesini düşünür.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈθɪŋk/",
+  "note": "think about + konu",
+  "units": [
+   "A2 · Ünite 2"
+  ],
+  "forms": "think – thought – thought"
+ },
+ {
+  "word": "wake up",
+  "meaning": "uyanmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "I try to wake up early, but it's difficult.",
+  "exampleTr": "Erken uyanmaya çalışıyorum ama zor.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/weɪk ˈʌp/",
+  "units": [
+   "A2 · Ünite 2"
+  ],
+  "forms": "wake up – woke up – woken up"
+ },
+ {
+  "word": "spend",
+  "meaning": "harcamak / zaman geçirmek",
+  "pos": "fiil",
+  "example": "I spend a lot of money at the weekends.",
+  "exampleTr": "Hafta sonları çok para harcarım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/spend/",
+  "note": "spend money on + şey / spend time + fiil-ing",
+  "units": [
+   "A2 · Ünite 5"
+  ],
+  "forms": "spend – spent – spent"
+ },
+ {
+  "word": "do",
+  "meaning": "yapmak",
+  "pos": "fiil",
+  "example": "Do an hour of exercise each day.",
+  "exampleTr": "Her gün bir saat egzersiz yap.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/duː/",
+  "units": [
+   "A2 · Ünite 7"
+  ],
+  "forms": "do – did – done"
+ },
+ {
+  "word": "drink",
+  "meaning": "içmek",
+  "pos": "fiil",
+  "example": "Drink eight glasses of water a day.",
+  "exampleTr": "Günde sekiz bardak su iç.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/drɪŋk/",
+  "units": [
+   "A2 · Ünite 7"
+  ],
+  "forms": "drink – drank – drunk"
+ },
+ {
+  "word": "learn",
+  "meaning": "öğrenmek",
+  "pos": "fiil",
+  "example": "I do sport to learn something new.",
+  "exampleTr": "Yeni bir şey öğrenmek için spor yapıyorum.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/lɜːn/",
+  "units": [
+   "A2 · Ünite 7"
+  ],
+  "forms": "learn – learnt/learned – learnt/learned",
+  "pattern": "to",
+  "patternEx": "I want to learn to drive."
+ },
+ {
+  "word": "take",
+  "meaning": "almak / götürmek",
+  "pos": "fiil",
+  "example": "Take the stairs, not the lift.",
+  "exampleTr": "Asansöre değil, merdivenlere bin.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/teɪk/",
+  "units": [
+   "A2 · Ünite 7"
+  ],
+  "forms": "take – took – taken"
+ },
+ {
+  "word": "win",
+  "meaning": "kazanmak",
+  "pos": "fiil",
+  "example": "She always wins when she plays tennis.",
+  "exampleTr": "Tenis oynadığında her zaman kazanır.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/wɪn/",
+  "units": [
+   "A2 · Ünite 7"
+  ],
+  "forms": "win – won – won"
+ },
+ {
+  "word": "get",
+  "meaning": "binmek / ulaşmak",
+  "pos": "fiil",
+  "example": "How often do you get a taxi to go somewhere?",
+  "exampleTr": "Bir yere gitmek için ne sıklıkla taksiye binersin?",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡet/",
+  "units": [
+   "A2 · Ünite 8"
+  ],
+  "forms": "get – got – got"
+ },
+ {
+  "word": "hold",
+  "meaning": "tutmak",
+  "pos": "fiil",
+  "example": "You should hold the driver so you don't fall off!",
+  "exampleTr": "Düşmemek için sürücüye tutunmalısın!",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/həʊld/",
+  "units": [
+   "A2 · Ünite 8"
+  ],
+  "forms": "hold – held – held"
+ },
+ {
+  "word": "freeze",
+  "meaning": "donmak",
+  "pos": "fiil",
+  "example": "It's so cold. We're going to freeze if we go outside.",
+  "exampleTr": "Çok soğuk. Dışarı çıkarsak donacağız.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/friːz/",
+  "units": [
+   "A2 · Ünite 10"
+  ],
+  "forms": "freeze – froze – frozen"
+ },
+ {
+  "word": "shine",
+  "meaning": "parlamak",
+  "pos": "fiil",
+  "example": "The sun is going to shine all afternoon.",
+  "exampleTr": "Güneş bütün öğleden sonra parlayacak.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ʃaɪn/",
+  "units": [
+   "A2 · Ünite 10"
+  ],
+  "forms": "shine – shone – shone"
+ },
+ {
+  "word": "ate (past simple of eat)",
+  "meaning": "yedi (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "I ate everything that was on my plate.",
+  "exampleTr": "Tabağımdaki her şeyi yedim.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/et, eɪt/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "eat – ate – eaten"
+ },
+ {
+  "word": "begun (past participle of begin)",
+  "meaning": "başlamış (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "I think they've already begun.",
+  "exampleTr": "Sanırım çoktan başladılar.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/bɪˈɡʌn/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "begin – began – begun"
+ },
+ {
+  "word": "bought (past simple of buy)",
+  "meaning": "satın aldı (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "I bought Nicki a present from the new shop in town.",
+  "exampleTr": "Şehirdeki yeni dükkândan Nicki'ye bir hediye aldım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/bɔːt/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "buy – bought – bought"
+ },
+ {
+  "word": "broke (past simple of break)",
+  "meaning": "kırdı (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "It wasn't me! He broke it.",
+  "exampleTr": "Ben değildim! O kırdı.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/brəʊk/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "break – broke – broken"
+ },
+ {
+  "word": "broken (past participle of break)",
+  "meaning": "kırmış / kırılmış (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "She has broken her arm.",
+  "exampleTr": "Kolunu kırmış.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈbrəʊkən/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "break – broke – broken"
+ },
+ {
+  "word": "drank (past simple of drink)",
+  "meaning": "içti (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "I drank the water slowly.",
+  "exampleTr": "Suyu yavaşça içtim.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/dræŋk/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "drink – drank – drunk"
+ },
+ {
+  "word": "driven (past participle of drive)",
+  "meaning": "sürmüş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "We've driven over 250 kilometres today.",
+  "exampleTr": "Bugün 250 kilometreden fazla yol yaptık.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈdrɪvn/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "drive – drove – driven"
+ },
+ {
+  "word": "drove (past simple of drive)",
+  "meaning": "sürdü (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "Paul drove them home after the concert.",
+  "exampleTr": "Paul konserden sonra onları arabayla eve bıraktı.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/drəʊv/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "drive – drove – driven"
+ },
+ {
+  "word": "drunk (past participle of drink)",
+  "meaning": "içmiş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "They've drunk all the orange juice.",
+  "exampleTr": "Bütün portakal suyunu içmişler.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/drʌŋk/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "drink – drank – drunk"
+ },
+ {
+  "word": "eaten (past participle of eat)",
+  "meaning": "yemiş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "I've eaten too much!",
+  "exampleTr": "Çok fazla yedim!",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈiːtn/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "eat – ate – eaten"
+ },
+ {
+  "word": "gave (past simple of give)",
+  "meaning": "verdi (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "I gave it to you yesterday.",
+  "exampleTr": "Onu dün sana verdim.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡeɪv/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "give – gave – given"
+ },
+ {
+  "word": "given (past participle of give)",
+  "meaning": "vermiş / verilmiş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "Have you given him the front door key?",
+  "exampleTr": "Ona ön kapının anahtarını verdin mi?",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈɡɪvn/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "give – gave – given"
+ },
+ {
+  "word": "gone (past participle of go)",
+  "meaning": "gitmiş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "She's already gone, I'm afraid.",
+  "exampleTr": "Korkarım çoktan gitti.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡɒn/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "go – went – gone"
+ },
+ {
+  "word": "grew (past simple of grow)",
+  "meaning": "büyüdü (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "The tree grew too big, so we had to cut it down.",
+  "exampleTr": "Ağaç çok büyüdü, bu yüzden onu kesmek zorunda kaldık.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡruː/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "grow – grew – grown"
+ },
+ {
+  "word": "grown (past participle of grow)",
+  "meaning": "büyümüş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "The children have grown so much!",
+  "exampleTr": "Çocuklar ne kadar da büyümüş!",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ɡrəʊn/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "grow – grew – grown"
+ },
+ {
+  "word": "hang on",
+  "meaning": "bir dakika beklemek",
+  "pos": "çok sözcüklü fiil",
+  "example": "Hang on a minute, I'll just get her.",
+  "exampleTr": "Bir dakika bekle, onu çağırayım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈhæŋ ɒn/",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "hang on – hung on – hung on"
+ },
+ {
+  "word": "heard (past participle of hear)",
+  "meaning": "duymuş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "I've never heard of her.",
+  "exampleTr": "Onu hiç duymadım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/hɜːd/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "hear – heard – heard"
+ },
+ {
+  "word": "met (past participle of meet)",
+  "meaning": "tanışmış / buluşmuş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "I've never met a famous person.",
+  "exampleTr": "Hiç ünlü biriyle tanışmadım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/met/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "meet – met – met"
+ },
+ {
+  "word": "ran (past simple of run)",
+  "meaning": "koştu (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "She ran a marathon.",
+  "exampleTr": "Bir maraton koştu.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ræn/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "run – ran – run"
+ },
+ {
+  "word": "saw (past simple of see)",
+  "meaning": "gördü (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "I saw him outside the cinema yesterday afternoon.",
+  "exampleTr": "Onu dün öğleden sonra sinemanın önünde gördüm.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/sɔː/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "see – saw – seen"
+ },
+ {
+  "word": "seen (past participle of see)",
+  "meaning": "görmüş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "I've already seen that film.",
+  "exampleTr": "O filmi zaten gördüm.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/siːn/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "see – saw – seen"
+ },
+ {
+  "word": "set (past participle of set)",
+  "meaning": "(film/kitap) …de geçmek (be set in)",
+  "pos": "fiil",
+  "example": "It's set in the future.",
+  "exampleTr": "Gelecekte geçiyor.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/set/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "set – set – set"
+ },
+ {
+  "word": "spoke (past simple of speak)",
+  "meaning": "konuştu (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "She spoke in a really quiet voice.",
+  "exampleTr": "Çok alçak bir sesle konuştu.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/spəʊk/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "speak – spoke – spoken"
+ },
+ {
+  "word": "spoken (past participle of speak)",
+  "meaning": "konuşmuş / konuşulmuş (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "I've spoken to them about the noise.",
+  "exampleTr": "Gürültü hakkında onlarla konuştum.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈspəʊkən/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "speak – spoke – spoken"
+ },
+ {
+  "word": "went (past simple of go)",
+  "meaning": "gitti (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "He went there last week.",
+  "exampleTr": "Geçen hafta oraya gitti.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/went/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "go – went – gone"
+ },
+ {
+  "word": "woke up (past simple of wake up)",
+  "meaning": "uyandı (geçmiş zaman)",
+  "pos": "çok sözcüklü fiil",
+  "example": "My 18th birthday was on a Saturday and I was really excited when I woke up.",
+  "exampleTr": "18. doğum günüm bir cumartesiye denk geldi ve uyandığımda çok heyecanlıydım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/wəʊk ˈʌp/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "wake up – woke up – woken up"
+ },
+ {
+  "word": "woken (past participle of wake)",
+  "meaning": "uyanmış (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "Have you ever woken up feeling hungry in the middle of the night?",
+  "exampleTr": "Hiç gecenin ortasında aç uyandığın oldu mu?",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈwəʊkən/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "wake – woke – woken"
+ },
+ {
+  "word": "written (past participle of write)",
+  "meaning": "yazmış / yazılmış (üçüncü hâl)",
+  "pos": "fiil",
+  "example": "I've never written a comment on a website.",
+  "exampleTr": "Bir internet sitesine hiç yorum yazmadım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈrɪtn/",
+  "note": "Fiilin üçüncü hâli. have/has ile perfect zamanlarda kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "write – wrote – written"
+ },
+ {
+  "word": "wrote (past simple of write)",
+  "meaning": "yazdı (geçmiş zaman)",
+  "pos": "fiil",
+  "example": "I wrote a lot of emails yesterday.",
+  "exampleTr": "Dün çok e-posta yazdım.",
+  "tags": [
+   "A2",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/rəʊt/",
+  "note": "Fiilin ikinci hâli. Olumlu geçmiş zaman cümlelerinde kullanılır.",
+  "units": [
+   "A2 · Ünite 12"
+  ],
+  "forms": "write – wrote – written"
+ },
+ {
+  "word": "spend time",
+  "meaning": "zaman geçirmek",
+  "pos": "fiil",
+  "example": "You should try and spend more time with relatives.",
+  "exampleTr": "Akrabalarınla daha fazla vakit geçirmeye çalışmalısın.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/spend ˈtaɪm/",
+  "units": [
+   "B1 · Ünite 1"
+  ],
+  "forms": "spend time – spent time – spent time"
+ },
+ {
+  "word": "house-sit",
+  "meaning": "ev sahibi yokken eve bakmak",
+  "pos": "fiil",
+  "example": "Felix is house-sitting for a friend.",
+  "exampleTr": "Felix bir arkadaşı yokken evine bakıyor.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈhaʊs sɪt/",
+  "units": [
+   "B1 · Ünite 2"
+  ],
+  "forms": "house-sit – house-sat – house-sat"
+ },
+ {
+  "word": "dive",
+  "meaning": "dalmak",
+  "pos": "fiil",
+  "example": "Watch him dive into the swimming pool.",
+  "exampleTr": "Havuza atlayışını izle.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/daɪv/",
+  "units": [
+   "B1 · Ünite 3"
+  ],
+  "forms": "dive – dived – dived"
+ },
+ {
+  "word": "take off",
+  "meaning": "havalanmak",
+  "pos": "fiil",
+  "example": "Come and watch the plane take off.",
+  "exampleTr": "Gel, uçağın havalanışını izle.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/teɪk ˈɒf/",
+  "units": [
+   "B1 · Ünite 3"
+  ],
+  "forms": "take off – took off – taken off"
+ },
+ {
+  "word": "become",
+  "meaning": "olmak / hâline gelmek",
+  "pos": "fiil",
+  "example": "He became anxious the more he thought about it.",
+  "exampleTr": "Bunu düşündükçe daha da endişelendi.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/bɪˈkʌm/",
+  "units": [
+   "B1 · Ünite 4"
+  ],
+  "forms": "become – became – become"
+ },
+ {
+  "word": "choose",
+  "meaning": "seçmek",
+  "pos": "fiil",
+  "example": "I need to choose a career, but I don't know what to do.",
+  "exampleTr": "Bir meslek seçmem gerekiyor ama ne yapacağımı bilmiyorum.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "fiil + to"
+  ],
+  "ipa": "/tʃuːz/",
+  "units": [
+   "B1 · Ünite 4"
+  ],
+  "forms": "choose – chose – chosen",
+  "pattern": "to",
+  "patternEx": "She chose to work from home today."
+ },
+ {
+  "word": "deal with",
+  "meaning": "ilgilenmek / başa çıkmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "I need to deal with these emails.",
+  "exampleTr": "Bu e-postalarla ilgilenmem gerekiyor.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈdiːl wɪð/",
+  "note": "deal with + sorun/kişi",
+  "units": [
+   "B1 · Ünite 4"
+  ],
+  "forms": "deal with – dealt with – dealt with"
+ },
+ {
+  "word": "go to",
+  "meaning": "gitmek",
+  "pos": "çok sözcüklü fiil",
+  "example": "She wants to go to university.",
+  "exampleTr": "Üniversiteye gitmek istiyor.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˈɡəʊ tuː, tə/",
+  "units": [
+   "B1 · Ünite 4"
+  ],
+  "forms": "go to – went to – gone to"
+ },
+ {
+  "word": "learn to swim",
+  "meaning": "yüzmeyi öğrenmek",
+  "pos": "fiil",
+  "example": "I want to learn to swim.",
+  "exampleTr": "Yüzmeyi öğrenmek istiyorum.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˌlɜːn tə ˈswɪm/",
+  "units": [
+   "B1 · Ünite 4"
+  ],
+  "forms": "learn to swim – learnt/learned to swim – learnt/learned to swim"
+ },
+ {
+  "word": "take up",
+  "meaning": "bir uğraşa başlamak",
+  "pos": "çok sözcüklü fiil",
+  "example": "I want to take up a new hobby.",
+  "exampleTr": "Yeni bir hobiye başlamak istiyorum.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/ˌteɪk ʌp/",
+  "note": "take up + hobi/etkinlik",
+  "units": [
+   "B1 · Ünite 4"
+  ],
+  "forms": "take up – took up – taken up"
+ },
+ {
+  "word": "pay back",
+  "meaning": "geri ödemek",
+  "pos": "fiil",
+  "example": "I'll pay you back the money tomorrow.",
+  "exampleTr": "Parayı sana yarın geri öderim.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/peɪ ˈbæk/",
+  "units": [
+   "B1 · Ünite 5"
+  ],
+  "forms": "pay back – paid back – paid back"
+ },
+ {
+  "word": "dream of",
+  "meaning": "hayalini kurmak",
+  "pos": "fiil",
+  "example": "Do you ever dream of visiting New York?",
+  "exampleTr": "Hiç New York'u ziyaret etmenin hayalini kurar mısın?",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/driːm əv/",
+  "units": [
+   "B1 · Ünite 9"
+  ],
+  "forms": "dream of – dreamt/dreamed of – dreamt/dreamed of"
+ },
+ {
+  "word": "stick",
+  "meaning": "(dilini) çıkarmak; yapıştırmak",
+  "pos": "fiil",
+  "example": "They stick their tongues out at each other.",
+  "exampleTr": "Birbirlerine dil çıkarıyorlar.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/stɪk/",
+  "units": [
+   "B1 · Ünite 9"
+  ],
+  "forms": "stick – stuck – stuck"
+ },
+ {
+  "word": "leave",
+  "meaning": "bırakmak / ayrılmak",
+  "pos": "fiil",
+  "example": "I've left some cake for you.",
+  "exampleTr": "Sana biraz kek bıraktım.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/liːv/",
+  "units": [
+   "B1 · Ünite 10"
+  ],
+  "forms": "leave – left – left"
+ },
+ {
+  "word": "find out",
+  "meaning": "öğrenmek / ortaya çıkarmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "You need to find out the answer yourself.",
+  "exampleTr": "Cevabı kendin bulman gerekiyor.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/faɪnd ˈaʊt/",
+  "units": [
+   "B1 · Ünite 11"
+  ],
+  "forms": "find out – found out – found out"
+ },
+ {
+  "word": "give up",
+  "meaning": "bırakmak / vazgeçmek",
+  "pos": "çok sözcüklü fiil",
+  "example": "I want to give up smoking.",
+  "exampleTr": "Sigarayı bırakmak istiyorum.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil",
+   "fiil kalıbı",
+   "fiil + ing"
+  ],
+  "ipa": "/ɡɪv ˈʌp/",
+  "note": "give up + isim veya fiil-ing",
+  "units": [
+   "B1 · Ünite 11"
+  ],
+  "forms": "give up – gave up – given up",
+  "pattern": "ing",
+  "patternEx": "He gave up smoking last year."
+ },
+ {
+  "word": "put down",
+  "meaning": "yere bırakmak; not etmek",
+  "pos": "çok sözcüklü fiil",
+  "example": "He carefully put down the statues.",
+  "exampleTr": "Heykelleri dikkatlice yere bıraktı.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/pʊt ˈdaʊn/",
+  "units": [
+   "B1 · Ünite 11"
+  ],
+  "forms": "put down – put down – put down"
+ },
+ {
+  "word": "put on",
+  "meaning": "giymek; (kilo) almak",
+  "pos": "çok sözcüklü fiil",
+  "example": "I think she's put on weight.",
+  "exampleTr": "Sanırım kilo almış.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/pʊt ˈɒn/",
+  "units": [
+   "B1 · Ünite 11"
+  ],
+  "forms": "put on – put on – put on"
+ },
+ {
+  "word": "set up",
+  "meaning": "kurmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "They want to set up a business this year.",
+  "exampleTr": "Bu yıl bir iş kurmak istiyorlar.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/set ˈʌp/",
+  "units": [
+   "B1 · Ünite 11"
+  ],
+  "forms": "set up – set up – set up"
+ },
+ {
+  "word": "spread",
+  "meaning": "yayılmak / yaymak",
+  "pos": "fiil",
+  "example": "The news spread around the world in seconds.",
+  "exampleTr": "Haber saniyeler içinde dünyaya yayıldı.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/spred/",
+  "units": [
+   "B1 · Ünite 11"
+  ],
+  "forms": "spread – spread – spread"
+ },
+ {
+  "word": "steal",
+  "meaning": "çalmak",
+  "pos": "fiil",
+  "example": "Don't leave your work files or laptop in your car because someone might steal them.",
+  "exampleTr": "İş dosyalarını ya da dizüstü bilgisayarını arabada bırakma, biri çalabilir.",
+  "tags": [
+   "B1",
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "ipa": "/stiːl/",
+  "units": [
+   "B1 · Ünite 11"
+  ],
+  "forms": "steal – stole – stolen"
+ },
+ {
+  "word": "cut",
+  "meaning": "kesmek",
+  "pos": "fiil",
+  "example": "She cut the bread into slices.",
+  "exampleTr": "Ekmeği dilimlere kesti.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "cut – cut – cut"
+ },
+ {
+  "word": "draw",
+  "meaning": "çizmek",
+  "pos": "fiil",
+  "example": "He drew a diagram of the system.",
+  "exampleTr": "Sistemin bir diyagramını çizdi.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "draw – drew – drawn"
+ },
+ {
+  "word": "feel",
+  "meaning": "hissetmek",
+  "pos": "fiil",
+  "example": "I felt tired after the long meeting.",
+  "exampleTr": "Uzun toplantıdan sonra yorgun hissettim.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "feel – felt – felt"
+ },
+ {
+  "word": "hear",
+  "meaning": "duymak",
+  "pos": "fiil",
+  "example": "I heard a strange noise last night.",
+  "exampleTr": "Dün gece garip bir ses duydum.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "hear – heard – heard"
+ },
+ {
+  "word": "make",
+  "meaning": "yapmak, üretmek",
+  "pos": "fiil",
+  "example": "I made a mistake in the test data.",
+  "exampleTr": "Test verisinde bir hata yaptım.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "make – made – made"
+ },
+ {
+  "word": "show",
+  "meaning": "göstermek",
+  "pos": "fiil",
+  "example": "Can you show me the error message?",
+  "exampleTr": "Bana hata mesajını gösterebilir misin?",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "show – showed – shown"
+ },
+ {
+  "word": "sit",
+  "meaning": "oturmak",
+  "pos": "fiil",
+  "example": "We sat next to each other in the meeting.",
+  "exampleTr": "Toplantıda yan yana oturduk.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "sit – sat – sat"
+ },
+ {
+  "word": "stand",
+  "meaning": "ayakta durmak",
+  "pos": "fiil",
+  "example": "We stand up for the daily meeting.",
+  "exampleTr": "Günlük toplantıda ayakta dururuz.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "stand – stood – stood"
+ },
+ {
+  "word": "tell",
+  "meaning": "söylemek, anlatmak",
+  "pos": "fiil",
+  "example": "She told me about the new project.",
+  "exampleTr": "Bana yeni projeden bahsetti.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "tell – told – told"
+ },
+ {
+  "word": "bite",
+  "meaning": "ısırmak",
+  "pos": "fiil",
+  "example": "The dog bit my hand.",
+  "exampleTr": "Köpek elimi ısırdı.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "bite – bit – bitten"
+ },
+ {
+  "word": "build",
+  "meaning": "inşa etmek, kurmak",
+  "pos": "fiil",
+  "example": "We built a new test framework last year.",
+  "exampleTr": "Geçen yıl yeni bir test framework'ü kurduk.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "build – built – built"
+ },
+ {
+  "word": "burn",
+  "meaning": "yakmak, yanmak",
+  "pos": "fiil",
+  "example": "I burnt my hand on the oven.",
+  "exampleTr": "Elimi fırında yaktım.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "burn – burnt/burned – burnt/burned"
+ },
+ {
+  "word": "catch",
+  "meaning": "yakalamak; (otobüs vb.) yetişmek",
+  "pos": "fiil",
+  "example": "I caught the last bus home.",
+  "exampleTr": "Eve giden son otobüse yetiştim.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "catch – caught – caught"
+ },
+ {
+  "word": "feed",
+  "meaning": "beslemek, yemek vermek",
+  "pos": "fiil",
+  "example": "Did you feed the cat this morning?",
+  "exampleTr": "Bu sabah kediye mama verdin mi?",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "feed – fed – fed"
+ },
+ {
+  "word": "fight",
+  "meaning": "kavga etmek, savaşmak",
+  "pos": "fiil",
+  "example": "They fought about money.",
+  "exampleTr": "Para yüzünden kavga ettiler.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "fight – fought – fought"
+ },
+ {
+  "word": "hide",
+  "meaning": "saklamak, saklanmak",
+  "pos": "fiil",
+  "example": "She hid the present in the cupboard.",
+  "exampleTr": "Hediyeyi dolaba sakladı.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "hide – hid – hidden"
+ },
+ {
+  "word": "hit",
+  "meaning": "vurmak, çarpmak",
+  "pos": "fiil",
+  "example": "The ball hit the window.",
+  "exampleTr": "Top cama çarptı.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "hit – hit – hit"
+ },
+ {
+  "word": "hurt",
+  "meaning": "acıtmak, incitmek",
+  "pos": "fiil",
+  "example": "I hurt my back at the gym.",
+  "exampleTr": "Spor salonunda sırtımı incittim.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "hurt – hurt – hurt"
+ },
+ {
+  "word": "let",
+  "meaning": "izin vermek, bırakmak",
+  "pos": "fiil",
+  "example": "Let me check and get back to you.",
+  "exampleTr": "Kontrol edip sana döneyim.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "let – let – let"
+ },
+ {
+  "word": "ring",
+  "meaning": "(telefon, zil) çalmak; aramak",
+  "pos": "fiil",
+  "example": "The phone rang during the meeting.",
+  "exampleTr": "Toplantı sırasında telefon çaldı.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "ring – rang – rung"
+ },
+ {
+  "word": "shut",
+  "meaning": "kapatmak",
+  "pos": "fiil",
+  "example": "Please shut the door.",
+  "exampleTr": "Lütfen kapıyı kapat.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "shut – shut – shut"
+ },
+ {
+  "word": "smell",
+  "meaning": "koklamak; kokmak",
+  "pos": "fiil",
+  "example": "The kitchen smelt of fresh bread.",
+  "exampleTr": "Mutfak taze ekmek kokuyordu.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "smell – smelt/smelled – smelt/smelled"
+ },
+ {
+  "word": "beat",
+  "meaning": "yenmek; dövmek",
+  "pos": "fiil",
+  "example": "Our team beat them 3–1.",
+  "exampleTr": "Takımımız onları 3–1 yendi.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "beat – beat – beaten"
+ },
+ {
+  "word": "bend",
+  "meaning": "eğmek, bükmek",
+  "pos": "fiil",
+  "example": "Bend your knees when you lift the box.",
+  "exampleTr": "Kutuyu kaldırırken dizlerini bük.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "bend – bent – bent"
+ },
+ {
+  "word": "dig",
+  "meaning": "kazmak",
+  "pos": "fiil",
+  "example": "We dug into the logs to find the problem.",
+  "exampleTr": "Sorunu bulmak için loglara daldık.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "dig – dug – dug"
+ },
+ {
+  "word": "lead",
+  "meaning": "yönetmek, liderlik etmek",
+  "pos": "fiil",
+  "example": "She led the sprint planning meeting.",
+  "exampleTr": "Sprint planlama toplantısını o yönetti.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "lead – led – led"
+ },
+ {
+  "word": "light",
+  "meaning": "yakmak (ateş, mum)",
+  "pos": "fiil",
+  "example": "He lit a candle.",
+  "exampleTr": "Bir mum yaktı.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "light – lit – lit"
+ },
+ {
+  "word": "quit",
+  "meaning": "bırakmak, istifa etmek",
+  "pos": "fiil",
+  "example": "He quit his job last month.",
+  "exampleTr": "Geçen ay işinden istifa etti.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "quit – quit – quit"
+ },
+ {
+  "word": "shake",
+  "meaning": "sallamak, titremek",
+  "pos": "fiil",
+  "example": "We shook hands after the interview.",
+  "exampleTr": "Mülakattan sonra tokalaştık.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "shake – shook – shaken"
+ },
+ {
+  "word": "shoot",
+  "meaning": "ateş etmek; (film) çekmek",
+  "pos": "fiil",
+  "example": "They shot the film in Istanbul.",
+  "exampleTr": "Filmi İstanbul'da çektiler.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "shoot – shot – shot"
+ },
+ {
+  "word": "sink",
+  "meaning": "batmak",
+  "pos": "fiil",
+  "example": "The ship sank in the storm.",
+  "exampleTr": "Gemi fırtınada battı.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "sink – sank – sunk"
+ },
+ {
+  "word": "tear",
+  "meaning": "yırtmak",
+  "pos": "fiil",
+  "example": "I tore my jacket on a nail.",
+  "exampleTr": "Ceketimi bir çiviye takıp yırttım.",
+  "tags": [
+   "günlük",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "tear – tore – torn"
+ },
+ {
+  "word": "begin",
+  "meaning": "başlamak",
+  "pos": "fiil",
+  "example": "It began to rain. / It began raining.",
+  "exampleTr": "Yağmur yağmaya başladı.",
+  "tags": [
+   "fiil kalıbı",
+   "+ing / to (aynı)",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A1"
+  ],
+  "addedIn": 2,
+  "forms": "begin – began – begun",
+  "pattern": "both",
+  "patternEx": "It began to rain. / It began raining."
+ },
+ {
+  "word": "feel like",
+  "meaning": "canı istemek",
+  "pos": "fiil",
+  "example": "I don't feel like cooking tonight.",
+  "exampleTr": "Bu akşam yemek yapmak içimden gelmiyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "feel like – felt like – felt like",
+  "pattern": "ing",
+  "patternEx": "I don't feel like cooking tonight."
+ },
+ {
+  "word": "keep",
+  "meaning": "sürdürmek, devam etmek",
+  "pos": "fiil",
+  "example": "Keep trying, you will find the bug.",
+  "exampleTr": "Denemeye devam et, hatayı bulacaksın.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · A2"
+  ],
+  "addedIn": 2,
+  "forms": "keep – kept – kept",
+  "pattern": "ing",
+  "patternEx": "Keep trying, you will find the bug."
+ },
+ {
+  "word": "be worth",
+  "meaning": "değmek",
+  "pos": "fiil",
+  "example": "This bug is worth fixing before the release.",
+  "exampleTr": "Bu hata sürümden önce düzeltilmeye değer.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "be worth – was/were worth – been worth",
+  "pattern": "ing",
+  "patternEx": "This bug is worth fixing before the release."
+ },
+ {
+  "word": "forgive",
+  "meaning": "affetmek",
+  "pos": "fiil",
+  "example": "Please forgive me for being late.",
+  "exampleTr": "Geç kaldığım için lütfen beni affet.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "forgive – forgave – forgiven",
+  "pattern": "ing",
+  "patternEx": "Please forgive me for being late."
+ },
+ {
+  "word": "keep on",
+  "meaning": "durmadan …mek, devam etmek",
+  "pos": "fiil",
+  "example": "The test keeps on failing.",
+  "exampleTr": "Test durmadan başarısız oluyor.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "keep on – kept on – kept on",
+  "pattern": "ing",
+  "patternEx": "The test keeps on failing."
+ },
+ {
+  "word": "put off",
+  "meaning": "ertelemek",
+  "pos": "fiil",
+  "example": "Don't put off writing the bug report.",
+  "exampleTr": "Hata raporunu yazmayı erteleme.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "put off – put off – put off",
+  "pattern": "ing",
+  "patternEx": "Don't put off writing the bug report."
+ },
+ {
+  "word": "understand",
+  "meaning": "anlamak, anlayışla karşılamak",
+  "pos": "fiil",
+  "example": "I understand you being upset.",
+  "exampleTr": "Üzgün olmanı anlıyorum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + ing",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "understand – understood – understood",
+  "pattern": "ing",
+  "patternEx": "I understand you being upset."
+ },
+ {
+  "word": "get",
+  "meaning": "…me fırsatı bulmak",
+  "pos": "fiil",
+  "example": "I got to work with a great team.",
+  "exampleTr": "Harika bir ekiple çalışma fırsatı buldum.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "get – got – got",
+  "pattern": "to",
+  "patternEx": "I got to work with a great team."
+ },
+ {
+  "word": "mean",
+  "meaning": "niyet etmek, kastetmek",
+  "pos": "fiil",
+  "example": "I didn't mean to hurt you.",
+  "exampleTr": "Seni kırmak istemedim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "mean – meant – meant",
+  "pattern": "to",
+  "patternEx": "I didn't mean to hurt you."
+ },
+ {
+  "word": "pay",
+  "meaning": "…mek için para ödemek",
+  "pos": "fiil",
+  "example": "I paid to upgrade my account.",
+  "exampleTr": "Hesabımı yükseltmek için ödeme yaptım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "pay – paid – paid",
+  "pattern": "to",
+  "patternEx": "I paid to upgrade my account."
+ },
+ {
+  "word": "say",
+  "meaning": "…mesini söylemek",
+  "pos": "fiil",
+  "example": "The manager said to start without him.",
+  "exampleTr": "Yönetici onsuz başlamamızı söyledi.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B1"
+  ],
+  "addedIn": 2,
+  "forms": "say – said – said",
+  "pattern": "to",
+  "patternEx": "The manager said to start without him."
+ },
+ {
+  "word": "come",
+  "meaning": "…hâle gelmek, zamanla …mek",
+  "pos": "fiil",
+  "example": "I came to like my new job.",
+  "exampleTr": "Zamanla yeni işimi sevmeye başladım.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "come – came – come",
+  "pattern": "to",
+  "patternEx": "I came to like my new job."
+ },
+ {
+  "word": "grow up",
+  "meaning": "büyüyünce …olmak",
+  "pos": "fiil",
+  "example": "She grew up to be a successful engineer.",
+  "exampleTr": "Büyüyünce başarılı bir mühendis oldu.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "grow up – grew up – grown up",
+  "pattern": "to",
+  "patternEx": "She grew up to be a successful engineer."
+ },
+ {
+  "word": "prove",
+  "meaning": "…olduğu ortaya çıkmak",
+  "pos": "fiil",
+  "example": "The task proved to be harder than we thought.",
+  "exampleTr": "Görev düşündüğümüzden zor çıktı.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "prove – proved – proved/proven",
+  "pattern": "to",
+  "patternEx": "The task proved to be harder than we thought."
+ },
+ {
+  "word": "swear",
+  "meaning": "yemin etmek",
+  "pos": "fiil",
+  "example": "I swear to tell the truth.",
+  "exampleTr": "Doğruyu söyleyeceğime yemin ederim.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · B2"
+  ],
+  "addedIn": 2,
+  "forms": "swear – swore – sworn",
+  "pattern": "to",
+  "patternEx": "I swear to tell the truth."
+ },
+ {
+  "word": "seek",
+  "meaning": "çalışmak, gayret etmek (resmî)",
+  "pos": "fiil",
+  "example": "We seek to improve test coverage.",
+  "exampleTr": "Test kapsamını artırmaya çalışıyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "seek – sought – sought",
+  "pattern": "to",
+  "patternEx": "We seek to improve test coverage."
+ },
+ {
+  "word": "strive",
+  "meaning": "çabalamak",
+  "pos": "fiil",
+  "example": "We strive to deliver high quality.",
+  "exampleTr": "Yüksek kalite sunmak için çabalıyoruz.",
+  "tags": [
+   "fiil kalıbı",
+   "fiil + to",
+   "düzensiz fiil"
+  ],
+  "units": [
+   "Claude · C1"
+  ],
+  "addedIn": 2,
+  "forms": "strive – strove/strived – striven/strived",
+  "pattern": "to",
+  "patternEx": "We strive to deliver high quality."
+ }
+]

@@ -26,6 +26,13 @@ Uygulama sunucudan (GitHub Pages veya yerel sunucu) açıldığında ilk seferde
 
 Yayın adresi: https://onlyfatih.github.io/english-cards/
 
+## Fiil halleri ve alıştırma
+
+- Fiil kartlarının arkasında **V1 – V2 – V3** halleri görünür (düzensiz fiiller `düzensiz fiil` etiketli).
+- Ardından **+ing** mi **to + V1** mi geldiği (`fiil kalıbı` etiketi) kısa not ve örnekle gösterilir.
+- **Çalış → Zaman & fiil alıştırması**: 10 soruluk kısa test (zaman seçme, V2/V3, +ing / to). Yanlış yapılanlar daha sık çıkar; sonuçlar yedeğe girer.
+- Excel'de olmayan, Claude'un eklediği kelimeler `Claude · seviye` etiketiyle görünür.
+
 ## Kelime içe aktarma
 
 **Kelimelerim → + Ekle → Dosyadan (CSV/JSON)**.
@@ -36,6 +43,9 @@ Yayın adresi: https://onlyfatih.github.io/english-cards/
 |---|---|
 | `is-ingilizcesi.json` | Mesleki listen (62) + 30 öneri ifade (standup, Jira, bug triage, API testi) |
 | `a1.json`, `a2.json`, `b1.json` | Seviye listelerin (kopyalar ayıklandı) |
+| `fiil-kaliplari.json` | +ing / to + V1 alan fiiller |
+| `duzensiz-fiiller.json` | Düzensiz fiiller (V1-V2-V3) |
+| `zaman-alistirmasi.json` | Zaman seçme soruları (alıştırma ekranı kullanır) |
 | `kelimelerim-tumu.json` | Hepsi tek dosyada, iş İngilizcesi önce gelecek şekilde sıralı |
 
 Yeni kelimeler dosyadaki sırayla gelir. Önce `is-ingilizcesi.json`, sonra diğerlerini yüklemeni öneririm. Aynı dosyayı tekrar yüklemek kopya oluşturmaz.

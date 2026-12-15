@@ -11,7 +11,8 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
-  ]
+  ],
+  "forms": "work on – worked on – worked on"
  },
  {
   "word": "finish / complete",
@@ -25,7 +26,8 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
-  ]
+  ],
+  "forms": "finish – finished – finished | complete – completed – completed"
  },
  {
   "word": "continue working on",
@@ -165,7 +167,8 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
-  ]
+  ],
+  "forms": "unblock – unblocked – unblocked"
  },
  {
   "word": "handoff",
@@ -389,7 +392,8 @@
   ],
   "units": [
    "Mesleki İngilizce · Sprint"
-  ]
+  ],
+  "forms": "carry over – carried over – carried over"
  },
  {
   "word": "action item",
@@ -809,7 +813,8 @@
   ],
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
-  ]
+  ],
+  "forms": "roll back – rolled back – rolled back"
  },
  {
   "word": "load test",
@@ -1195,7 +1200,8 @@
   ],
   "units": [
    "Claude · A2"
-  ]
+  ],
+  "forms": "pass – passed – passed | fail – failed – failed"
  },
  {
   "word": "manual testing",

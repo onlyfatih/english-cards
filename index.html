@@ -28,6 +28,7 @@
       <button id="btn-start" class="btn btn-primary btn-huge">Çalışmaya başla</button>
       <p id="home-msg" class="muted center"></p>
       <button id="btn-extra" class="btn btn-secondary" hidden>5 yeni kelime daha çalış</button>
+      <button id="btn-drill" class="btn btn-secondary drill-btn" title="Zaman seçme, V1-V2-V3 ve +ing / to soruları">Zaman &amp; fiil alıştırması <span class="muted small">· 10 soru</span></button>
 
       <details class="options" id="study-options">
         <summary>Çalışma seçenekleri</summary>
@@ -71,6 +72,8 @@
           <hr>
           <p id="card-a" class="card-a"></p>
           <p id="card-a-sub" class="muted"></p>
+          <p id="card-forms" class="forms" hidden></p>
+          <div id="card-pattern" class="pattern" hidden></div>
           <div id="card-example" class="example"></div>
           <p id="card-note" class="note"></p>
           <p id="card-missing" class="missing" hidden>İçerik eksik. <button class="link" id="btn-fix">Düzenle</button></p>
@@ -89,6 +92,23 @@
         </div>
       </div>
       <button id="btn-skip" class="btn btn-ghost skip">Geç (sona bırak) <kbd>G</kbd></button>
+    </section>
+
+    <!-- ZAMAN & FİİL ALIŞTIRMASI -->
+    <section id="view-drill" class="view" hidden>
+      <div class="study-top">
+        <button id="btn-drill-quit" class="btn btn-ghost">✕ Bitir</button>
+        <span id="drill-progress" class="muted"></span>
+      </div>
+      <div class="bar"><div id="drill-bar"></div></div>
+      <article class="card drill-card" aria-live="polite">
+        <p id="drill-kind" class="muted small"></p>
+        <p id="drill-q" class="drill-q" lang="en"></p>
+        <p id="drill-hint" class="muted"></p>
+        <div id="drill-options" class="drill-options"></div>
+        <div id="drill-why" class="drill-why" hidden></div>
+      </article>
+      <button id="btn-drill-next" class="btn btn-primary btn-huge" hidden>Devam <kbd>Enter</kbd></button>
     </section>
 
     <!-- SEANS SONU -->
@@ -168,9 +188,17 @@ deploy; yayına almak; We deploy on Fridays.; Cuma günleri yayına alırız.</p
     "example": "We run regression tests before every release.",
     "exampleTr": "Her sürümden önce regresyon testleri çalıştırırız.",
     "tags": ["iş", "test automation"]
+  },
+  {
+    "word": "enjoy",
+    "meaning": "keyif almak",
+    "pos": "fiil",
+    "forms": "enjoy – enjoyed – enjoyed",
+    "pattern": "ing",
+    "patternEx": "I enjoy reading in the evening."
   }
 ]</pre>
-          <p class="muted small">Sadece <code>word</code> zorunlu. <code>{"cards": [...]}</code> biçimi de kabul edilir.</p>
+          <p class="muted small">Sadece <code>word</code> zorunlu. <code>pattern</code>: <code>ing</code>, <code>to</code>, <code>both</code> veya <code>diff</code>. <code>{"cards": [...]}</code> biçimi de kabul edilir.</p>
         </details>
         <details class="options">
           <summary>CSV formatı örneği</summary>
@@ -228,6 +256,17 @@ deadline,son teslim tarihi,isim,The deadline is Friday.,Son teslim tarihi cuma.,
       <label class="field"><span class="label">Örnek cümle</span><textarea name="example" rows="2"></textarea></label>
       <label class="field"><span class="label">Örneğin Türkçesi</span><textarea name="exampleTr" rows="2"></textarea></label>
       <label class="field"><span class="label">Not</span><input name="note" autocomplete="off"></label>
+      <label class="field"><span class="label">Fiil halleri (V1 – V2 – V3)</span><input name="forms" autocomplete="off" placeholder="go – went – gone" lang="en"></label>
+      <label class="field"><span class="label">Ardından gelen fiil kalıbı</span>
+        <select name="pattern">
+          <option value="">—</option>
+          <option value="ing">+ing (enjoy reading)</option>
+          <option value="to">to + V1 (want to go)</option>
+          <option value="both">ikisi de, anlam aynı (start to rain / raining)</option>
+          <option value="diff">ikisi de, anlam değişir (stop doing / to do)</option>
+        </select></label>
+      <label class="field"><span class="label">Kalıp örneği</span><input name="patternEx" autocomplete="off" lang="en"></label>
+      <label class="field"><span class="label">Kalıp notu</span><input name="patternNote" autocomplete="off"></label>
       <label class="field"><span class="label">Etiketler (virgülle)</span><input name="tags" list="tag-list" autocomplete="off"></label>
       <p id="edit-srs" class="muted small"></p>
       <p id="edit-error" class="error" role="alert"></p>
