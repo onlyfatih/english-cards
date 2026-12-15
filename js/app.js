@@ -976,7 +976,19 @@
     });
   }
 
+  /* Sürüm kontrolü: sunucuda daha yeni sürüm varsa yenileme önerir (tarayıcı önbelleği eski kodu tutabilir). */
+  var APP_VERSION = '1.4';
+  function checkVersion() {
+    if (!window.fetch || location.protocol === 'file:') return;
+    fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (v) {
+        if (v && v.version && v.version !== APP_VERSION)
+          toast('Uygulamanın yeni sürümü var (v' + v.version + ').', 'Yenile', function () { location.reload(); }, 30000);
+      }).catch(function () {});
+  }
+
   function init() {
+    checkVersion();
     bind();
     if (!window.indexedDB) {
       $('#home-msg').textContent = 'Bu tarayıcı IndexedDB desteklemiyor; veriler kaydedilemez.';
