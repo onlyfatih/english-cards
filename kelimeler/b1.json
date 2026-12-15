@@ -1896,6 +1896,18 @@
   "ipa": "/ˈiːzəli/",
   "units": [
    "B1 · Ünite 3"
+  ],
+  "examples": [
+   {
+    "en": "You can easily change the settings.",
+    "tr": "Ayarları kolayca değiştirebilirsin.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We easily found the root cause.",
+    "tr": "Temel nedeni kolayca bulduk.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -1986,6 +1998,24 @@
   "ipa": "/ˈfluːəntli/",
   "units": [
    "B1 · Ünite 3"
+  ],
+  "colloc": [
+   {
+    "en": "be fluent in",
+    "tr": "…de akıcı olmak (sıfat)"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I want to speak English fluently.",
+    "tr": "İngilizceyi akıcı konuşmak istiyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "She spoke fluently in the meeting.",
+    "tr": "Toplantıda akıcı konuştu.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -2091,6 +2121,28 @@
   "ipa": "/ˈɪntuː,ˈɪntə/",
   "units": [
    "B1 · Ünite 3"
+  ],
+  "colloc": [
+   {
+    "en": "log into",
+    "tr": "…e giriş yapmak"
+   },
+   {
+    "en": "look into",
+    "tr": "incelemek, araştırmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can you log into the test account?",
+    "tr": "Test hesabına giriş yapabilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I copied the data into a new table.",
+    "tr": "Veriyi yeni bir tabloya kopyaladım.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -2290,6 +2342,19 @@
   "ipa": "/ˈkwɪkli/",
   "units": [
    "B1 · Ünite 3"
+  ],
+  "usage": "Genelde fiil+nesneden sonra gelir; kısa isteklerde fiilden önce de olur: quickly check.",
+  "examples": [
+   {
+    "en": "Can you quickly check this ticket?",
+    "tr": "Bu kayda hızlıca bakabilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The team fixed the problem quickly.",
+    "tr": "Ekip sorunu hızla çözdü.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -2472,6 +2537,24 @@
   "ipa": "/θruː/",
   "units": [
    "B1 · Ünite 3"
+  ],
+  "colloc": [
+   {
+    "en": "go through",
+    "tr": "…in üzerinden geçmek, gözden geçirmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Let me go through the test cases with you.",
+    "tr": "Test senaryolarının üzerinden seninle geçeyim.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The request goes through three services.",
+    "tr": "İstek üç servisten geçiyor.",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -2709,7 +2792,19 @@
   "units": [
    "B1 · Ünite 4"
   ],
-  "forms": "deal with – dealt with – dealt with"
+  "forms": "deal with – dealt with – dealt with",
+  "examples": [
+   {
+    "en": "I'll deal with this bug after lunch.",
+    "tr": "Bu hatayla öğleden sonra ilgileneceğim.",
+    "tense": "Will"
+   },
+   {
+    "en": "She deals with customer issues every day.",
+    "tr": "Her gün müşteri sorunlarıyla ilgileniyor.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "download",
@@ -3034,7 +3129,29 @@
   "units": [
    "B1 · Ünite 4"
   ],
-  "forms": "share – shared – shared"
+  "forms": "share – shared – shared",
+  "colloc": [
+   {
+    "en": "share something with someone",
+    "tr": "bir şeyi biriyle paylaşmak"
+   },
+   {
+    "en": "share your screen",
+    "tr": "ekranını paylaşmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can you share your screen?",
+    "tr": "Ekranını paylaşabilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I shared the report with the team.",
+    "tr": "Raporu ekiple paylaştım.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "take up",
@@ -3114,7 +3231,29 @@
   "units": [
    "B1 · Ünite 4"
   ],
-  "forms": "update – updated – updated"
+  "forms": "update – updated – updated",
+  "colloc": [
+   {
+    "en": "give an update",
+    "tr": "bilgi vermek"
+   },
+   {
+    "en": "keep someone updated",
+    "tr": "birini bilgilendirmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Please update the ticket status.",
+    "tr": "Lütfen kayıt durumunu güncelle.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I've updated the test data.",
+    "tr": "Test verisini güncelledim.",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "vase",
@@ -5716,7 +5855,20 @@
   ],
   "forms": "explain – explained – explained",
   "pattern": "ing",
-  "patternEx": "He explained being late because of traffic."
+  "patternEx": "He explained being late because of traffic.",
+  "usage": "explain something to someone: “explain me” denmez, “explain to me” denir.",
+  "examples": [
+   {
+    "en": "Can you explain the steps to me?",
+    "tr": "Adımları bana açıklayabilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "He explained why the test failed.",
+    "tr": "Testin neden başarısız olduğunu açıkladı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "fully-qualified",
@@ -6229,6 +6381,24 @@
   "ipa": "/ɔːlˈredi/",
   "units": [
    "B1 · Ünite 9"
+  ],
+  "usage": "Genelde have/has ile V3 arasına girer: I have already sent it. Olumlu cümlede kullanılır; olumsuz ve soruda çoğunlukla “yet” gelir.",
+  "examples": [
+   {
+    "en": "I've already fixed that bug.",
+    "tr": "O hatayı zaten düzelttim.",
+    "tense": "Present perfect"
+   },
+   {
+    "en": "When I arrived, the meeting had already started.",
+    "tr": "Geldiğimde toplantı çoktan başlamıştı.",
+    "tense": "Past perfect"
+   },
+   {
+    "en": "Are you already at the office?",
+    "tr": "Şimdiden ofiste misin?",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -6447,7 +6617,30 @@
   "units": [
    "B1 · Ünite 9"
   ],
-  "forms": "depend – depended – depended"
+  "forms": "depend – depended – depended",
+  "colloc": [
+   {
+    "en": "depend on something",
+    "tr": "…e bağlı olmak"
+   },
+   {
+    "en": "it depends",
+    "tr": "duruma bağlı"
+   }
+  ],
+  "usage": "“depend of” denmez; her zaman depend on.",
+  "examples": [
+   {
+    "en": "It depends on the test results.",
+    "tr": "Test sonuçlarına bağlı.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Our service depends on the payment API.",
+    "tr": "Servisimiz ödeme API'sine bağlı.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "depressed",
@@ -8244,7 +8437,19 @@
   "units": [
    "B1 · Ünite 11"
   ],
-  "forms": "find out – found out – found out"
+  "forms": "find out – found out – found out",
+  "examples": [
+   {
+    "en": "I'll find out who changed the config.",
+    "tr": "Ayarı kimin değiştirdiğini öğreneceğim.",
+    "tense": "Will"
+   },
+   {
+    "en": "We found out the problem was the cache.",
+    "tr": "Sorunun önbellek olduğunu öğrendik.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "flock",
@@ -8558,7 +8763,29 @@
    "B1 · Ünite 11",
    "B1 · Ünite 12"
   ],
-  "forms": "report – reported – reported"
+  "forms": "report – reported – reported",
+  "colloc": [
+   {
+    "en": "report a bug",
+    "tr": "hata bildirmek"
+   },
+   {
+    "en": "report to someone",
+    "tr": "birine bağlı çalışmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Users reported a problem with the payment page.",
+    "tr": "Kullanıcılar ödeme sayfasında bir sorun bildirdi.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Please report any bugs in Jira.",
+    "tr": "Lütfen hataları Jira'da bildir.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "robbery",
@@ -8620,7 +8847,26 @@
   "units": [
    "B1 · Ünite 11"
   ],
-  "forms": "set up – set up – set up"
+  "forms": "set up – set up – set up",
+  "colloc": [
+   {
+    "en": "set up a meeting",
+    "tr": "toplantı ayarlamak"
+   }
+  ],
+  "usage": "Fiil iki kelime (set up), isim tek kelime (the setup).",
+  "examples": [
+   {
+    "en": "I set up the test environment yesterday.",
+    "tr": "Dün test ortamını kurdum.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Can you set up a meeting for Monday?",
+    "tr": "Pazartesi için bir toplantı ayarlayabilir misin?",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "spread",

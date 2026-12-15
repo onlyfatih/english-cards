@@ -12,7 +12,34 @@
   "units": [
    "Mesleki İngilizce · Daily"
   ],
-  "forms": "work on – worked on – worked on"
+  "forms": "work on – worked on – worked on",
+  "colloc": [
+   {
+    "en": "work on a task",
+    "tr": "bir görev üzerinde çalışmak"
+   },
+   {
+    "en": "work on a feature",
+    "tr": "bir özellik üzerinde çalışmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm working on the payment tests today.",
+    "tr": "Bugün ödeme testleri üzerinde çalışıyorum.",
+    "tense": "Present continuous"
+   },
+   {
+    "en": "Last week I worked on the search API.",
+    "tr": "Geçen hafta arama API'si üzerinde çalıştım.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "I'll work on the bug fix after lunch.",
+    "tr": "Öğleden sonra hata düzeltmesi üzerinde çalışacağım.",
+    "tense": "Will"
+   }
+  ]
  },
  {
   "word": "finish / complete",
@@ -27,7 +54,34 @@
   "units": [
    "Mesleki İngilizce · Daily"
   ],
-  "forms": "finish – finished – finished | complete – completed – completed"
+  "forms": "finish – finished – finished | complete – completed – completed",
+  "colloc": [
+   {
+    "en": "finish + V-ing",
+    "tr": "…meyi bitirmek (finish writing)"
+   },
+   {
+    "en": "complete a task",
+    "tr": "bir görevi tamamlamak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I usually finish my test cases before Friday.",
+    "tr": "Test senaryolarımı genelde cumadan önce bitiririm.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Have you completed the regression run?",
+    "tr": "Regresyon koşusunu tamamladın mı?",
+    "tense": "Present perfect"
+   },
+   {
+    "en": "We're going to finish the sprint goal tomorrow.",
+    "tr": "Sprint hedefini yarın bitireceğiz.",
+    "tense": "Going to"
+   }
+  ]
  },
  {
   "word": "continue working on",
@@ -41,6 +95,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "examples": [
+   {
+    "en": "Today I'll continue working on the login tests.",
+    "tr": "Bugün login testleri üzerinde çalışmaya devam edeceğim.",
+    "tense": "Will"
+   },
+   {
+    "en": "She continued working on the report after the meeting.",
+    "tr": "Toplantıdan sonra rapor üzerinde çalışmaya devam etti.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -55,6 +121,23 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "examples": [
+   {
+    "en": "I usually pick up a new ticket after the standup.",
+    "tr": "Genelde standuptan sonra yeni bir iş alırım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Who picked up the API ticket?",
+    "tr": "API işini kim aldı?",
+    "tense": "Past simple"
+   },
+   {
+    "en": "I'm going to pick up the next bug in the column.",
+    "tr": "Sütundaki sıradaki hatayı ben alacağım.",
+    "tense": "Going to"
+   }
   ]
  },
  {
@@ -69,6 +152,29 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "colloc": [
+   {
+    "en": "make good progress",
+    "tr": "iyi ilerleme kaydetmek"
+   },
+   {
+    "en": "make little progress",
+    "tr": "az ilerleme kaydetmek"
+   }
+  ],
+  "usage": "progress sayılamaz: “a progress” denmez, “some / good progress” denir.",
+  "examples": [
+   {
+    "en": "We made good progress on the migration yesterday.",
+    "tr": "Dün geçişte iyi ilerleme kaydettik.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Have you made any progress on the flaky test?",
+    "tr": "Kararsız testte bir ilerleme kaydettin mi?",
+    "tense": "Present perfect"
+   }
   ]
  },
  {
@@ -83,6 +189,28 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "colloc": [
+   {
+    "en": "be on track for / to",
+    "tr": "…için yolunda olmak"
+   },
+   {
+    "en": "be off track",
+    "tr": "plandan sapmış olmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We are on track for the release on Friday.",
+    "tr": "Cuma günkü sürüm için plana uygun ilerliyoruz.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The project was on track until the server problem.",
+    "tr": "Sunucu sorununa kadar proje yolundaydı.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -97,6 +225,28 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "colloc": [
+   {
+    "en": "follow up on something",
+    "tr": "bir konuyu takip etmek"
+   },
+   {
+    "en": "a follow-up meeting",
+    "tr": "takip toplantısı"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'll follow up with the backend team about the error.",
+    "tr": "Hata konusunda backend ekibiyle tekrar görüşüp takip edeceğim.",
+    "tense": "Will"
+   },
+   {
+    "en": "I followed up with the client yesterday.",
+    "tr": "Dün müşteriyle konuyu tekrar görüştüm.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -111,6 +261,28 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "colloc": [
+   {
+    "en": "have a blocker",
+    "tr": "bir engeli olmak"
+   },
+   {
+    "en": "remove a blocker",
+    "tr": "engeli kaldırmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I don't have any blockers today.",
+    "tr": "Bugün beni engelleyen bir şey yok.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The missing test data was a big blocker last sprint.",
+    "tr": "Eksik test verisi geçen sprint büyük bir engeldi.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -125,6 +297,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "examples": [
+   {
+    "en": "I'm blocked by the staging environment.",
+    "tr": "Staging ortamı yüzünden ilerleyemiyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We were blocked by a missing API key all morning.",
+    "tr": "Bütün sabah eksik bir API anahtarı yüzünden ilerleyemedik.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -139,6 +323,25 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "colloc": [
+   {
+    "en": "wait for someone / something",
+    "tr": "birini / bir şeyi beklemek"
+   }
+  ],
+  "usage": "wait'ten sonra nesne gelirse “for” şart: wait for the build.",
+  "examples": [
+   {
+    "en": "I'm waiting for the new build.",
+    "tr": "Yeni build'i bekliyorum.",
+    "tense": "Present continuous"
+   },
+   {
+    "en": "We were waiting for the review when the server went down.",
+    "tr": "Sunucu çöktüğünde incelemeyi bekliyorduk.",
+    "tense": "Past continuous"
+   }
   ]
  },
  {
@@ -153,6 +356,28 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "colloc": [
+   {
+    "en": "a dependency on",
+    "tr": "…e bağımlılık"
+   },
+   {
+    "en": "update dependencies",
+    "tr": "bağımlılıkları güncellemek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "This ticket has a dependency on the payment team.",
+    "tr": "Bu işin ödeme ekibine bir bağımlılığı var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We removed an old dependency from the project.",
+    "tr": "Projeden eski bir bağımlılığı kaldırdık.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -168,7 +393,19 @@
   "units": [
    "Mesleki İngilizce · Daily"
   ],
-  "forms": "unblock – unblocked – unblocked"
+  "forms": "unblock – unblocked – unblocked",
+  "examples": [
+   {
+    "en": "Can you unblock me? I need access to the database.",
+    "tr": "Engelimi kaldırabilir misin? Veritabanına erişimim lazım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The DevOps team unblocked us in ten minutes.",
+    "tr": "DevOps ekibi engelimizi on dakikada kaldırdı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "handoff",
@@ -182,6 +419,24 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "colloc": [
+   {
+    "en": "hand off a task to someone",
+    "tr": "bir işi birine devretmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We have a handoff meeting before my holiday.",
+    "tr": "Tatilimden önce bir devir toplantımız var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The handoff to the new team went well.",
+    "tr": "Yeni ekibe devir iyi geçti.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -196,6 +451,28 @@
   ],
   "units": [
    "Mesleki İngilizce · Daily"
+  ],
+  "colloc": [
+   {
+    "en": "have a quick sync",
+    "tr": "kısa bir görüşme yapmak"
+   },
+   {
+    "en": "sync on a topic",
+    "tr": "bir konuda netleşmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Let's sync with the developers after lunch.",
+    "tr": "Öğleden sonra geliştiricilerle görüşüp netleştirelim.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I synced with Ali about the test plan.",
+    "tr": "Test planı hakkında Ali ile görüştüm.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -210,6 +487,32 @@
   ],
   "units": [
    "Mesleki İngilizce · Jira"
+  ],
+  "colloc": [
+   {
+    "en": "create / open a ticket",
+    "tr": "kayıt açmak"
+   },
+   {
+    "en": "close a ticket",
+    "tr": "kaydı kapatmak"
+   },
+   {
+    "en": "ticket number",
+    "tr": "kayıt numarası"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I created a ticket for the login bug.",
+    "tr": "Login hatası için bir kayıt açtım.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "This ticket is still in progress.",
+    "tr": "Bu kayıt hâlâ devam ediyor.",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -238,6 +541,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Jira"
+  ],
+  "examples": [
+   {
+    "en": "I moved the ticket to Done.",
+    "tr": "Kaydı Done sütununa taşıdım.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Can you move it to Ready for QA?",
+    "tr": "Onu Ready for QA'e taşıyabilir misin?",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -252,6 +567,28 @@
   ],
   "units": [
    "Mesleki İngilizce · Jira"
+  ],
+  "colloc": [
+   {
+    "en": "status update",
+    "tr": "durum bilgisi"
+   },
+   {
+    "en": "change the status",
+    "tr": "durumu değiştirmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "What's the status of the payment bug?",
+    "tr": "Ödeme hatasının durumu ne?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I've updated the status in Jira.",
+    "tr": "Jira'da durumu güncelledim.",
+    "tense": "Present perfect"
+   }
   ]
  },
  {
@@ -266,6 +603,24 @@
   ],
   "units": [
    "Mesleki İngilizce · Jira"
+  ],
+  "colloc": [
+   {
+    "en": "be assigned to someone",
+    "tr": "birine atanmış olmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The lead assigned the ticket to me.",
+    "tr": "Lider kaydı bana atadı.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "I'll assign this bug to the frontend team.",
+    "tr": "Bu hatayı frontend ekibine atayacağım.",
+    "tense": "Will"
+   }
   ]
  },
  {
@@ -308,6 +663,25 @@
   ],
   "units": [
    "Mesleki İngilizce · Jira"
+  ],
+  "colloc": [
+   {
+    "en": "meet the acceptance criteria",
+    "tr": "kabul kriterlerini karşılamak"
+   }
+  ],
+  "usage": "criteria çoğuldur; tekili criterion.",
+  "examples": [
+   {
+    "en": "The acceptance criteria aren't clear yet.",
+    "tr": "Kabul kriterleri henüz net değil.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I tested every acceptance criterion.",
+    "tr": "Her kabul kriterini test ettim.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -322,6 +696,24 @@
   ],
   "units": [
    "Mesleki İngilizce · Jira"
+  ],
+  "colloc": [
+   {
+    "en": "in scope",
+    "tr": "kapsam içinde"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Mobile testing is out of scope for this sprint.",
+    "tr": "Mobil test bu sprintin kapsamı dışında.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We decided that the new report was out of scope.",
+    "tr": "Yeni raporun kapsam dışı olduğuna karar verdik.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -336,6 +728,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Jira"
+  ],
+  "examples": [
+   {
+    "en": "The ticket is ready for QA now.",
+    "tr": "Kayıt şimdi teste hazır.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Two stories will be ready for QA tomorrow.",
+    "tr": "Yarın iki story teste hazır olacak.",
+    "tense": "Will"
+   }
   ]
  },
  {
@@ -350,6 +754,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Jira"
+  ],
+  "examples": [
+   {
+    "en": "I reopened the ticket because the bug came back.",
+    "tr": "Hata geri geldiği için kaydı yeniden açtım.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "If the fix doesn't work, I'll reopen it.",
+    "tr": "Düzeltme çalışmazsa onu yeniden açacağım.",
+    "tense": "Will"
+   }
   ]
  },
  {
@@ -378,6 +794,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Sprint"
+  ],
+  "examples": [
+   {
+    "en": "We estimate the effort in story points.",
+    "tr": "Eforu story point ile tahmin ederiz.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Can you estimate the effort for this test plan?",
+    "tr": "Bu test planı için gereken eforu tahmin edebilir misin?",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -393,7 +821,19 @@
   "units": [
    "Mesleki İngilizce · Sprint"
   ],
-  "forms": "carry over – carried over – carried over"
+  "forms": "carry over – carried over – carried over",
+  "examples": [
+   {
+    "en": "We carried over two tickets to the next sprint.",
+    "tr": "İki kaydı sonraki sprinte devrettik.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "This task will probably carry over.",
+    "tr": "Bu görev muhtemelen sonraki sprinte kalacak.",
+    "tense": "Will"
+   }
+  ]
  },
  {
   "word": "action item",
@@ -407,6 +847,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Sprint"
+  ],
+  "examples": [
+   {
+    "en": "I have two action items from the retro.",
+    "tr": "Retrodan iki yapılacak işim var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Did everyone finish their action items?",
+    "tr": "Herkes yapılacak işlerini bitirdi mi?",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -421,6 +873,23 @@
   ],
   "units": [
    "Mesleki İngilizce · Bug triage"
+  ],
+  "examples": [
+   {
+    "en": "I can't reproduce the bug on my machine.",
+    "tr": "Hatayı kendi bilgisayarımda tekrar oluşturamıyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I reproduced it twice on staging.",
+    "tr": "Staging'de iki kez tekrar oluşturdum.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Have you reproduced the crash yet?",
+    "tr": "Çökmeyi henüz tekrar oluşturabildin mi?",
+    "tense": "Present perfect"
+   }
   ]
  },
  {
@@ -435,6 +904,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Bug triage"
+  ],
+  "examples": [
+   {
+    "en": "Please add the steps to reproduce to the ticket.",
+    "tr": "Lütfen hatayı oluşturma adımlarını kayda ekle.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The steps to reproduce were missing, so I asked the user.",
+    "tr": "Adımlar eksikti, bu yüzden kullanıcıya sordum.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -449,6 +930,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Bug triage"
+  ],
+  "examples": [
+   {
+    "en": "The expected behavior is a success message.",
+    "tr": "Beklenen davranış bir başarı mesajı.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I wrote the expected behavior in the bug report.",
+    "tr": "Beklenen davranışı hata raporuna yazdım.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -463,6 +956,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Bug triage"
+  ],
+  "examples": [
+   {
+    "en": "The actual behavior is a blank page.",
+    "tr": "Gözlenen davranış boş bir sayfa.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The actual behavior didn't match the requirements.",
+    "tr": "Gözlenen davranış gereksinimlerle uyuşmadı.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -477,6 +982,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Bug triage"
+  ],
+  "examples": [
+   {
+    "en": "We have an intermittent issue with the login API.",
+    "tr": "Login API'sinde ara sıra çıkan bir sorunumuz var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The intermittent issue happened again last night.",
+    "tr": "Ara sıra çıkan sorun dün gece yine oldu.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -491,6 +1008,28 @@
   ],
   "units": [
    "Mesleki İngilizce · Bug triage"
+  ],
+  "colloc": [
+   {
+    "en": "find the root cause",
+    "tr": "temel nedeni bulmak"
+   },
+   {
+    "en": "root cause analysis",
+    "tr": "kök neden analizi"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We haven't found the root cause yet.",
+    "tr": "Temel nedeni henüz bulmadık.",
+    "tense": "Present perfect"
+   },
+   {
+    "en": "The root cause was a wrong config value.",
+    "tr": "Temel neden yanlış bir ayar değeriydi.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -505,6 +1044,18 @@
   ],
   "units": [
    "Mesleki İngilizce · Bug triage"
+  ],
+  "examples": [
+   {
+    "en": "I'll verify the fix on staging this afternoon.",
+    "tr": "Düzeltmeyi bu öğleden sonra staging'de doğrulayacağım.",
+    "tense": "Will"
+   },
+   {
+    "en": "I verified the fix and closed the ticket.",
+    "tr": "Düzeltmeyi doğruladım ve kaydı kapattım.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -519,6 +1070,28 @@
   ],
   "units": [
    "Mesleki İngilizce · Bug triage"
+  ],
+  "colloc": [
+   {
+    "en": "high / low priority",
+    "tr": "yüksek / düşük öncelik"
+   },
+   {
+    "en": "critical severity",
+    "tr": "kritik etki düzeyi"
+   }
+  ],
+  "examples": [
+   {
+    "en": "This bug has high severity but low priority.",
+    "tr": "Bu hatanın etkisi yüksek ama önceliği düşük.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We changed the priority after the meeting.",
+    "tr": "Toplantıdan sonra önceliği değiştirdik.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -533,6 +1106,28 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "colloc": [
+   {
+    "en": "call an endpoint",
+    "tr": "bir uç noktayı çağırmak"
+   },
+   {
+    "en": "hit an endpoint",
+    "tr": "bir uç noktaya istek atmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "This endpoint returns a list of products.",
+    "tr": "Bu uç nokta bir ürün listesi döndürür.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I tested the new endpoint with Postman.",
+    "tr": "Yeni uç noktayı Postman ile test ettim.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -547,6 +1142,18 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "examples": [
+   {
+    "en": "The request payload is missing the user ID.",
+    "tr": "İstek gövdesinde kullanıcı ID'si eksik.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I changed the payload and sent the request again.",
+    "tr": "Gövdeyi değiştirip isteği tekrar gönderdim.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -561,6 +1168,18 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "examples": [
+   {
+    "en": "We validate the response schema in every test.",
+    "tr": "Her testte yanıt şemasını doğruluyoruz.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The response schema has changed since last week.",
+    "tr": "Yanıt şeması geçen haftadan beri değişti.",
+    "tense": "Present perfect"
+   }
   ]
  },
  {
@@ -575,6 +1194,28 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "colloc": [
+   {
+    "en": "an assertion fails",
+    "tr": "bir doğrulama başarısız olur"
+   },
+   {
+    "en": "add an assertion",
+    "tr": "doğrulama eklemek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "This test has only one assertion.",
+    "tr": "Bu testte yalnızca bir doğrulama var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I added an assertion for the status code.",
+    "tr": "Durum kodu için bir doğrulama ekledim.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -589,6 +1230,18 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "examples": [
+   {
+    "en": "We should test this edge case too.",
+    "tr": "Bu sınır senaryosunu da test etmeliyiz.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I found a bug in an edge case with empty input.",
+    "tr": "Boş girdiyle ilgili bir sınır senaryosunda hata buldum.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -603,6 +1256,28 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "colloc": [
+   {
+    "en": "increase / improve test coverage",
+    "tr": "test kapsamını artırmak"
+   },
+   {
+    "en": "low coverage",
+    "tr": "düşük kapsam"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Our test coverage is about 70 percent.",
+    "tr": "Test kapsamımız yaklaşık yüzde 70.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We're going to increase the test coverage this quarter.",
+    "tr": "Bu çeyrekte test kapsamını artıracağız.",
+    "tense": "Going to"
+   }
   ]
  },
  {
@@ -617,6 +1292,28 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "colloc": [
+   {
+    "en": "run a regression test",
+    "tr": "regresyon testi çalıştırmak"
+   },
+   {
+    "en": "regression suite",
+    "tr": "regresyon test paketi"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We run regression tests before every release.",
+    "tr": "Her sürümden önce regresyon testleri çalıştırırız.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The regression tests found two new bugs.",
+    "tr": "Regresyon testleri iki yeni hata buldu.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -631,6 +1328,18 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "examples": [
+   {
+    "en": "We do a smoke test after each deployment.",
+    "tr": "Her dağıtımdan sonra bir smoke test yaparız.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The smoke test failed, so we stopped the release.",
+    "tr": "Smoke test başarısız oldu, bu yüzden sürümü durdurduk.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -645,6 +1354,18 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "examples": [
+   {
+    "en": "This flaky test fails about once a week.",
+    "tr": "Bu kararsız test haftada bir kez kadar başarısız oluyor.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I've fixed two flaky tests today.",
+    "tr": "Bugün iki kararsız testi düzelttim.",
+    "tense": "Present perfect"
+   }
   ]
  },
  {
@@ -659,6 +1380,18 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "examples": [
+   {
+    "en": "We mock the payment service in our tests.",
+    "tr": "Testlerimizde ödeme servisini taklit ediyoruz.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I mocked the email service because it was slow.",
+    "tr": "E-posta servisi yavaş olduğu için onu taklit ettim.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -687,6 +1420,29 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "colloc": [
+   {
+    "en": "prepare test data",
+    "tr": "test verisi hazırlamak"
+   },
+   {
+    "en": "clean up test data",
+    "tr": "test verisini temizlemek"
+   }
+  ],
+  "usage": "data genelde sayılamaz gibi kullanılır: “the data is”.",
+  "examples": [
+   {
+    "en": "We need new test data for this scenario.",
+    "tr": "Bu senaryo için yeni test verisine ihtiyacımız var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Someone deleted the test data yesterday.",
+    "tr": "Dün biri test verisini sildi.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -743,6 +1499,18 @@
   ],
   "units": [
    "Mesleki İngilizce · API ve otomasyon"
+  ],
+  "examples": [
+   {
+    "en": "I'm automating the checkout scenario this week.",
+    "tr": "Bu hafta ödeme senaryosunu otomatikleştiriyorum.",
+    "tense": "Present continuous"
+   },
+   {
+    "en": "We automated ten scenarios last sprint.",
+    "tr": "Geçen sprint on senaryoyu otomatikleştirdik.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -757,6 +1525,28 @@
   ],
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
+  ],
+  "colloc": [
+   {
+    "en": "the pipeline is green / red",
+    "tr": "pipeline başarılı / başarısız"
+   },
+   {
+    "en": "trigger the pipeline",
+    "tr": "pipeline'ı tetiklemek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The pipeline runs all the tests on every merge.",
+    "tr": "Pipeline her birleştirmede tüm testleri çalıştırır.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The pipeline failed because of a timeout.",
+    "tr": "Pipeline bir zaman aşımı yüzünden başarısız oldu.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -771,6 +1561,19 @@
   ],
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
+  ],
+  "usage": "rerun – reran – rerun (düzensiz).",
+  "examples": [
+   {
+    "en": "Can you rerun the job? It failed because of the network.",
+    "tr": "İşi yeniden çalıştırabilir misin? Ağ yüzünden başarısız oldu.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I reran the job and it passed.",
+    "tr": "İşi yeniden çalıştırdım ve geçti.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -785,6 +1588,24 @@
   ],
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
+  ],
+  "colloc": [
+   {
+    "en": "open / approve a merge request",
+    "tr": "birleştirme isteği açmak / onaylamak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I opened a merge request for the new tests.",
+    "tr": "Yeni testler için bir birleştirme isteği açtım.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Can you review my merge request?",
+    "tr": "Birleştirme isteğimi inceleyebilir misin?",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -799,6 +1620,18 @@
   ],
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
+  ],
+  "examples": [
+   {
+    "en": "We deploy to staging every morning.",
+    "tr": "Her sabah staging ortamına dağıtıyoruz.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "They deployed the new version to staging an hour ago.",
+    "tr": "Yeni sürümü bir saat önce staging'e dağıttılar.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -814,7 +1647,25 @@
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
   ],
-  "forms": "roll back – rolled back – rolled back"
+  "forms": "roll back – rolled back – rolled back",
+  "colloc": [
+   {
+    "en": "a rollback",
+    "tr": "geri alma (isim)"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We rolled back the release because of a critical bug.",
+    "tr": "Kritik bir hata yüzünden sürümü geri aldık.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "If the error rate goes up, we'll roll back.",
+    "tr": "Hata oranı artarsa önceki sürüme döneriz.",
+    "tense": "Will"
+   }
+  ]
  },
  {
   "word": "load test",
@@ -828,6 +1679,18 @@
   ],
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
+  ],
+  "examples": [
+   {
+    "en": "We run a load test before big campaigns.",
+    "tr": "Büyük kampanyalardan önce yük testi yaparız.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The load test showed high latency.",
+    "tr": "Yük testi yüksek gecikme gösterdi.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -842,6 +1705,24 @@
   ],
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
+  ],
+  "colloc": [
+   {
+    "en": "high / low latency",
+    "tr": "yüksek / düşük gecikme"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The latency is higher than usual today.",
+    "tr": "Gecikme bugün her zamankinden yüksek.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Latency went up after the last deployment.",
+    "tr": "Son dağıtımdan sonra gecikme arttı.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -870,6 +1751,18 @@
   ],
   "units": [
    "Mesleki İngilizce · CI/CD ve performans"
+  ],
+  "examples": [
+   {
+    "en": "The error rate is under one percent.",
+    "tr": "Hata oranı yüzde birin altında.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The error rate has increased since Monday.",
+    "tr": "Hata oranı pazartesiden beri arttı.",
+    "tense": "Present perfect"
+   }
   ]
  },
  {

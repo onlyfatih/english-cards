@@ -27,6 +27,26 @@
   var PATTERNS = ['ing', 'to', 'both', 'diff'];
   function cleanPattern(p) { p = clean(p).toLowerCase(); return PATTERNS.indexOf(p) >= 0 ? p : ''; }
 
+  /* Kalıplar: [{en, tr}] · Ek örnekler: [{en, tr, tense}] */
+  function cleanPairs(list, withTense) {
+    if (typeof list === 'string') {
+      list = list.split(/\r?\n/).map(function (line) {
+        var p = line.split(withTense ? '|' : /\s*[=|]\s*/);
+        return withTense ? { en: p[0], tr: p[1], tense: p[2] } : { en: p[0], tr: p[1] };
+      });
+    }
+    if (!Array.isArray(list)) return [];
+    var out = [];
+    list.slice(0, 20).forEach(function (x) {
+      if (!x || typeof x !== 'object') return;
+      var o = { en: clean(x.en), tr: clean(x.tr) };
+      if (withTense) o.tense = clean(x.tense);
+      if (o.en) out.push(o);
+    });
+    return out;
+  }
+  function isEmpty(v) { return v === undefined || v === null || v === '' || (Array.isArray(v) && !v.length); }
+
   // Aynı kelime + aynı anlam => aynı kart
   function dedupeKey(word, meaning) { return norm(word) + '|' + norm(meaning); }
 
@@ -63,6 +83,9 @@
         pattern: cleanPattern(o.pattern),
         patternEx: clean(o.patternEx),
         patternNote: clean(o.patternNote),
+        usage: clean(o.usage),
+        colloc: cleanPairs(o.colloc, false),
+        examples: cleanPairs(o.examples, true),
         tags: cleanTags(o.tags),
         units: cleanTags(o.units),
         createdAt: now,
@@ -199,7 +222,8 @@
   /* ---------- İçerik içe aktarma (kelime listesi) ----------
    * Mevcut kartlarla karşılaştırır, tek bir işlemde yazar. Kopya eklenmez.
    * Mevcut kartta örnek/tür eksikse ve gelen kayıtta varsa eksikler tamamlanır. */
-  var FILL_FIELDS = ['pos', 'ipa', 'example', 'exampleTr', 'note', 'forms', 'pattern', 'patternEx', 'patternNote'];
+  var FILL_FIELDS = ['pos', 'ipa', 'example', 'exampleTr', 'note', 'forms', 'pattern', 'patternEx', 'patternNote',
+    'usage', 'colloc', 'examples'];
   function planImport(existing, records, extraTags) {
     var byKey = {};
     existing.forEach(function (c) { byKey[dedupeKey(c.word, c.meaning)] = c; });
@@ -218,7 +242,7 @@
         var target = isNewOne ? ex : (updMap[ex.id] || JSON.parse(JSON.stringify(ex)));
         var changed = false;
         FILL_FIELDS.forEach(function (f) {
-          if (!target[f] && c[f]) { target[f] = c[f]; changed = true; }
+          if (isEmpty(target[f]) && !isEmpty(c[f])) { target[f] = c[f]; changed = true; }
         });
         var merged = cleanTags((target.tags || []).concat(c.tags));
         if (merged.length !== (target.tags || []).length) { target.tags = merged; changed = true; }
@@ -276,6 +300,7 @@
         id: c.id, word: clean(c.word), meaning: clean(c.meaning), pos: clean(c.pos), ipa: clean(c.ipa),
         example: clean(c.example), exampleTr: clean(c.exampleTr), note: clean(c.note),
         forms: clean(c.forms), pattern: cleanPattern(c.pattern), patternEx: clean(c.patternEx), patternNote: clean(c.patternNote),
+        usage: clean(c.usage), colloc: cleanPairs(c.colloc, false), examples: cleanPairs(c.examples, true),
         tags: cleanTags(c.tags || []), units: cleanTags(c.units || []), createdAt: +c.createdAt || Date.now(), updatedAt: +c.updatedAt || 0,
         order: +c.order || +c.createdAt || 0, srs: c.srs || null
       });
@@ -347,7 +372,7 @@
   var api = {
     DEFAULT_SETTINGS: DEFAULT_SETTINGS, APP_ID: APP_ID,
     uid: uid, clean: clean, norm: norm, dedupeKey: dedupeKey, cleanTags: cleanTags, toCard: toCard,
-    parseCSV: parseCSV, parsePaste: parsePaste, planImport: planImport,
+    parseCSV: parseCSV, cleanPairs: cleanPairs, parsePaste: parsePaste, planImport: planImport,
     makeBackup: makeBackup, validateBackup: validateBackup, planRestore: planRestore, cleanDrill: cleanDrill, mergeDrill: mergeDrill,
     open: open, getAll: getAll, putCards: putCards, deleteCard: deleteCard,
     getMeta: getMeta, setMeta: setMeta, clearAll: clearAll, applyRestore: applyRestore

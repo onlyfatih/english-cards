@@ -203,6 +203,21 @@
     var pt = $('#card-pattern');
     pt.hidden = !c.pattern;
     pt.innerHTML = c.pattern ? patternHtml(c) : '';
+    var us = $('#card-usage');
+    us.hidden = !c.usage;
+    us.textContent = c.usage ? '📍 ' + c.usage : '';
+    var col = $('#card-colloc'), cl = c.colloc || [];
+    col.hidden = !cl.length;
+    col.innerHTML = cl.map(function (x) {
+      return '<li><b lang="en">' + esc(x.en) + '</b>' + (x.tr ? ' <span>' + esc(x.tr) + '</span>' : '') + '</li>';
+    }).join('');
+    var more = $('#card-more'), xs = c.examples || [];
+    more.hidden = !xs.length;
+    more.open = false;
+    $('#card-examples').innerHTML = xs.map(function (x) {
+      return '<li>' + (x.tense ? '<span class="tense">' + esc(x.tense) + '</span>' : '') +
+        '<p class="en" lang="en">' + esc(x.en) + '</p>' + (x.tr ? '<p class="tr">' + esc(x.tr) + '</p>' : '') + '</li>';
+    }).join('');
     var ex = '';
     if (c.example) {
       ex = '<p class="en" lang="en">' + esc(c.example) + '</p>' +
@@ -330,7 +345,8 @@
       else if (statusOf(c) !== st) return false;
     }
     if (q) {
-      var hay = (c.word + ' ' + c.meaning + ' ' + c.example + ' ' + c.exampleTr + ' ' + (c.tags || []).join(' ') + ' ' + (c.units || []).join(' ') + ' ' + (c.forms || '')).toLocaleLowerCase('tr');
+      var hay = (c.word + ' ' + c.meaning + ' ' + c.example + ' ' + c.exampleTr + ' ' + (c.tags || []).join(' ') + ' ' + (c.units || []).join(' ') + ' ' + (c.forms || '') + ' ' +
+        (c.colloc || []).map(function (x) { return x.en + ' ' + x.tr; }).join(' ')).toLocaleLowerCase('tr');
       if (hay.indexOf(q) < 0) return false;
     }
     return true;
@@ -361,8 +377,12 @@
     if (!c) return;
     editingId = id;
     var f = $('#edit-form');
-    ['word', 'meaning', 'pos', 'ipa', 'example', 'exampleTr', 'note', 'forms', 'pattern', 'patternEx', 'patternNote']
+    ['word', 'meaning', 'pos', 'ipa', 'example', 'exampleTr', 'note', 'forms', 'pattern', 'patternEx', 'patternNote', 'usage']
       .forEach(function (k) { f.elements[k].value = c[k] || ''; });
+    f.elements.colloc.value = (c.colloc || []).map(function (x) { return x.en + (x.tr ? ' = ' + x.tr : ''); }).join('\n');
+    f.elements.examples.value = (c.examples || []).map(function (x) {
+      return [x.en, x.tr || '', x.tense || ''].join(' | ');
+    }).join('\n');
     f.elements.tags.value = (c.tags || []).join(', ');
     $('#edit-error').textContent = '';
     var s = c.srs;
@@ -381,8 +401,10 @@
     var clash = S.cards.some(function (x) { return x.id !== c.id && Store.dedupeKey(x.word, x.meaning) === key; });
     if (clash) { $('#edit-error').textContent = 'Bu kelime aynı anlamla zaten var.'; return; }
     c.word = word; c.meaning = meaning;
-    ['pos', 'ipa', 'example', 'exampleTr', 'note', 'forms', 'pattern', 'patternEx', 'patternNote']
+    ['pos', 'ipa', 'example', 'exampleTr', 'note', 'forms', 'pattern', 'patternEx', 'patternNote', 'usage']
       .forEach(function (k) { c[k] = Store.clean(f.elements[k].value); });
+    c.colloc = Store.cleanPairs(f.elements.colloc.value, false);
+    c.examples = Store.cleanPairs(f.elements.examples.value, true);
     c.tags = Store.cleanTags(f.elements.tags.value);
     c.updatedAt = Date.now();
     Store.putCards([c]).then(function () {
@@ -766,7 +788,7 @@
   /* Liste sürümü: yeni sürümde eklenen kayıtlar "addedIn" ile işaretlidir.
    * Eski cihazlarda bir kez çalışır: mevcut kartlara eksik alanları (ünite, V1-V2-V3, fiil kalıbı) ekler
    * ve yalnızca yeni sürümde gelen kelimeleri ekler; silinmiş eski kelimeleri geri getirmez. */
-  var CONTENT_VERSION = 2;
+  var CONTENT_VERSION = 3;
 
   function upgradeContentIfNeeded() {
     return Store.getMeta('contentVersion').then(function (v) {
@@ -982,7 +1004,7 @@
   }
 
   /* Sürüm kontrolü: sunucuda daha yeni sürüm varsa yenileme önerir (tarayıcı önbelleği eski kodu tutabilir). */
-  var APP_VERSION = '1.5';
+  var APP_VERSION = '1.6';
   function checkVersion() {
     if (!window.fetch || location.protocol === 'file:') return;
     fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })

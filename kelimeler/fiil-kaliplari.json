@@ -17,7 +17,38 @@
   ],
   "forms": "ask – asked – asked",
   "pattern": "to",
-  "patternEx": "She asked to see the test results."
+  "patternEx": "She asked to see the test results.",
+  "colloc": [
+   {
+    "en": "ask someone about something",
+    "tr": "birine bir şeyi sormak"
+   },
+   {
+    "en": "ask for",
+    "tr": "istemek, talep etmek"
+   },
+   {
+    "en": "ask someone to do",
+    "tr": "birinden …mesini istemek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can I ask a quick question?",
+    "tr": "Kısa bir soru sorabilir miyim?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I asked the developer about the error.",
+    "tr": "Geliştiriciye hatayı sordum.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "I'll ask for more test data.",
+    "tr": "Daha fazla test verisi isteyeceğim.",
+    "tense": "Will"
+   }
+  ]
  },
  {
   "word": "practise",
@@ -78,7 +109,29 @@
   ],
   "forms": "need – needed – needed",
   "pattern": "to",
-  "patternEx": "I need to call the client."
+  "patternEx": "I need to call the client.",
+  "colloc": [
+   {
+    "en": "need to do",
+    "tr": "…mesi gerekmek"
+   },
+   {
+    "en": "need help with",
+    "tr": "…de yardıma ihtiyaç duymak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I need more time for this task.",
+    "tr": "Bu görev için daha fazla zamana ihtiyacım var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We needed admin access yesterday.",
+    "tr": "Dün yönetici erişimine ihtiyacımız vardı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "love",
@@ -120,7 +173,33 @@
   "forms": "try – tried – tried",
   "pattern": "diff",
   "patternEx": "Try restarting the app. / I tried to open it, but I couldn't.",
-  "patternNote": "try doing: bir yöntem olarak denemek · try to do: yapmaya çalışmak (zor)"
+  "patternNote": "try doing: bir yöntem olarak denemek · try to do: yapmaya çalışmak (zor)",
+  "colloc": [
+   {
+    "en": "try to do",
+    "tr": "…meye çalışmak"
+   },
+   {
+    "en": "try doing",
+    "tr": "…meyi (yöntem olarak) denemek"
+   },
+   {
+    "en": "give it a try",
+    "tr": "bir denemek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Try clearing the cache.",
+    "tr": "Önbelleği temizlemeyi dene.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I tried to log in, but it didn't work.",
+    "tr": "Giriş yapmaya çalıştım ama olmadı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "hate",
@@ -162,7 +241,19 @@
   "forms": "remember – remembered – remembered",
   "pattern": "diff",
   "patternEx": "Remember to lock the door. / I remember locking the door.",
-  "patternNote": "remember to do: yapmayı unutmamak (gelecek) · remember doing: yaptığını hatırlamak (geçmiş)"
+  "patternNote": "remember to do: yapmayı unutmamak (gelecek) · remember doing: yaptığını hatırlamak (geçmiş)",
+  "examples": [
+   {
+    "en": "I don't remember the password.",
+    "tr": "Şifreyi hatırlamıyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Remember to update the ticket.",
+    "tr": "Kaydı güncellemeyi unutma.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "forget",
@@ -185,7 +276,19 @@
   "forms": "forget – forgot – forgotten",
   "pattern": "diff",
   "patternEx": "Don't forget to call me. / I'll never forget meeting you.",
-  "patternNote": "forget to do: yapmayı unutmak · forget doing: yaptığını unutmak"
+  "patternNote": "forget to do: yapmayı unutmak · forget doing: yaptığını unutmak",
+  "examples": [
+   {
+    "en": "I forgot my laptop at home.",
+    "tr": "Laptopumu evde unuttum.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Don't forget the retro at four.",
+    "tr": "Saat dörtteki retroyu unutma.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "would like",
@@ -226,7 +329,29 @@
   ],
   "forms": "decide – decided – decided",
   "pattern": "to",
-  "patternEx": "We decided to postpone the release."
+  "patternEx": "We decided to postpone the release.",
+  "colloc": [
+   {
+    "en": "decide to do",
+    "tr": "…meye karar vermek"
+   },
+   {
+    "en": "make a decision",
+    "tr": "karar vermek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We decided to postpone the release.",
+    "tr": "Sürümü ertelemeye karar verdik.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Have you decided which tool to use?",
+    "tr": "Hangi aracı kullanacağına karar verdin mi?",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "start",
@@ -247,7 +372,29 @@
   ],
   "forms": "start – started – started",
   "pattern": "both",
-  "patternEx": "It started to rain. / It started raining."
+  "patternEx": "It started to rain. / It started raining.",
+  "colloc": [
+   {
+    "en": "start doing / to do",
+    "tr": "…meye başlamak"
+   },
+   {
+    "en": "start a new job",
+    "tr": "yeni bir işe başlamak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "The sprint starts on Monday.",
+    "tr": "Sprint pazartesi başlıyor.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I started testing the new feature.",
+    "tr": "Yeni özelliği test etmeye başladım.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "stop",
@@ -288,7 +435,30 @@
   ],
   "forms": "wait – waited – waited",
   "pattern": "to",
-  "patternEx": "I'm waiting to hear from the client."
+  "patternEx": "I'm waiting to hear from the client.",
+  "colloc": [
+   {
+    "en": "wait for",
+    "tr": "…i beklemek"
+   },
+   {
+    "en": "can't wait to",
+    "tr": "…mek için sabırsızlanmak"
+   }
+  ],
+  "usage": "Nesne varsa for gerekir: wait for the results.",
+  "examples": [
+   {
+    "en": "Can you wait a minute?",
+    "tr": "Bir dakika bekleyebilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I waited for the build for an hour.",
+    "tr": "Build'i bir saat bekledim.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "recommend",
@@ -328,7 +498,25 @@
   ],
   "forms": "finish – finished – finished",
   "pattern": "ing",
-  "patternEx": "I finished writing the test cases."
+  "patternEx": "I finished writing the test cases.",
+  "colloc": [
+   {
+    "en": "finish doing",
+    "tr": "…meyi bitirmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I finish work at six.",
+    "tr": "Saat altıda işi bitiririm.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Have you finished the report?",
+    "tr": "Raporu bitirdin mi?",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "like",
@@ -410,7 +598,29 @@
   ],
   "forms": "learn – learnt/learned – learnt/learned",
   "pattern": "to",
-  "patternEx": "I want to learn to drive."
+  "patternEx": "I want to learn to drive.",
+  "colloc": [
+   {
+    "en": "learn to do",
+    "tr": "…meyi öğrenmek"
+   },
+   {
+    "en": "learn from",
+    "tr": "…den öğrenmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm learning English for my job.",
+    "tr": "İşim için İngilizce öğreniyorum.",
+    "tense": "Present continuous"
+   },
+   {
+    "en": "I learnt a lot from this project.",
+    "tr": "Bu projeden çok şey öğrendim.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "miss",
@@ -595,7 +805,20 @@
   ],
   "forms": "explain – explained – explained",
   "pattern": "ing",
-  "patternEx": "He explained being late because of traffic."
+  "patternEx": "He explained being late because of traffic.",
+  "usage": "explain something to someone: “explain me” denmez, “explain to me” denir.",
+  "examples": [
+   {
+    "en": "Can you explain the steps to me?",
+    "tr": "Adımları bana açıklayabilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "He explained why the test failed.",
+    "tr": "Testin neden başarısız olduğunu açıkladı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "give up",

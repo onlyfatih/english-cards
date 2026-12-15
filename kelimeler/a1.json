@@ -29,6 +29,18 @@
   "ipa": "/ˈbædli/",
   "units": [
    "A1 · Ünite 7"
+  ],
+  "examples": [
+   {
+    "en": "The old script was written badly.",
+    "tr": "Eski script kötü yazılmıştı.",
+    "tense": "Past simple passive"
+   },
+   {
+    "en": "I slept badly because of the noise.",
+    "tr": "Gürültü yüzünden kötü uyudum.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -489,6 +501,19 @@
   "ipa": "/ɪn ˈfækt/",
   "units": [
    "A1 · Ünite 9"
+  ],
+  "usage": "Genelde cümle başında, virgülle kullanılır.",
+  "examples": [
+   {
+    "en": "I thought it was a bug. In fact, it was a feature.",
+    "tr": "Hata sandım. Aslında bir özellikmiş.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "In fact, I usually work better in the morning.",
+    "tr": "Aslında sabahları genelde daha iyi çalışırım.",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -772,6 +797,24 @@
   "units": [
    "A1 · Ünite 10",
    "B1 · Ünite 8"
+  ],
+  "usage": "will'den sonra (I'll probably…) ama won't'tan önce gelir: I probably won't come.",
+  "examples": [
+   {
+    "en": "The bug is probably in the payment service.",
+    "tr": "Hata muhtemelen ödeme servisinde.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I'll probably finish it tomorrow.",
+    "tr": "Muhtemelen yarın bitiririm.",
+    "tense": "Will"
+   },
+   {
+    "en": "He probably forgot the meeting.",
+    "tr": "Muhtemelen toplantıyı unuttu.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -822,6 +865,34 @@
   "units": [
    "A1 · Sınıf Dili",
    "A2 · Ünite 3"
+  ],
+  "colloc": [
+   {
+    "en": "again and again",
+    "tr": "tekrar tekrar"
+   },
+   {
+    "en": "once again",
+    "tr": "bir kez daha"
+   }
+  ],
+  "usage": "Genelde cümlenin sonunda gelir.",
+  "examples": [
+   {
+    "en": "Can you say that again, please?",
+    "tr": "Tekrar söyler misin lütfen?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The test failed again this morning.",
+    "tr": "Test bu sabah yine başarısız oldu.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "I'll run the job again.",
+    "tr": "İşi tekrar çalıştıracağım.",
+    "tense": "Will"
+   }
   ]
  },
  {
@@ -873,7 +944,38 @@
   ],
   "forms": "ask – asked – asked",
   "pattern": "to",
-  "patternEx": "She asked to see the test results."
+  "patternEx": "She asked to see the test results.",
+  "colloc": [
+   {
+    "en": "ask someone about something",
+    "tr": "birine bir şeyi sormak"
+   },
+   {
+    "en": "ask for",
+    "tr": "istemek, talep etmek"
+   },
+   {
+    "en": "ask someone to do",
+    "tr": "birinden …mesini istemek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can I ask a quick question?",
+    "tr": "Kısa bir soru sorabilir miyim?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I asked the developer about the error.",
+    "tr": "Geliştiriciye hatayı sordum.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "I'll ask for more test data.",
+    "tr": "Daha fazla test verisi isteyeceğim.",
+    "tense": "Will"
+   }
+  ]
  },
  {
   "word": "check",
@@ -889,7 +991,38 @@
   "units": [
    "A1 · Sınıf Dili"
   ],
-  "forms": "check – checked – checked"
+  "forms": "check – checked – checked",
+  "colloc": [
+   {
+    "en": "check the logs",
+    "tr": "loglara bakmak"
+   },
+   {
+    "en": "check with someone",
+    "tr": "birine danışmak"
+   },
+   {
+    "en": "double-check",
+    "tr": "iki kez kontrol etmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I check my emails before the standup.",
+    "tr": "Standuptan önce e-postalarımı kontrol ederim.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Have you checked the logs?",
+    "tr": "Loglara baktın mı?",
+    "tense": "Present perfect"
+   },
+   {
+    "en": "I'm checking the results now.",
+    "tr": "Şu an sonuçları kontrol ediyorum.",
+    "tense": "Present continuous"
+   }
+  ]
  },
  {
   "word": "circle",
@@ -1066,7 +1199,29 @@
    "A1 · Ünite 4",
    "A2 · Ünite 11"
   ],
-  "forms": "help – helped – helped"
+  "forms": "help – helped – helped",
+  "colloc": [
+   {
+    "en": "help someone with something",
+    "tr": "birine bir konuda yardım etmek"
+   },
+   {
+    "en": "help someone (to) do",
+    "tr": "birinin …mesine yardım etmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can you help me with this test?",
+    "tr": "Bu testte bana yardım edebilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Ali helped me set up the environment.",
+    "tr": "Ali ortamı kurmama yardım etti.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "listen",
@@ -1101,7 +1256,33 @@
   "units": [
    "A1 · Sınıf Dili"
   ],
-  "forms": "look at – looked at – looked at"
+  "forms": "look at – looked at – looked at",
+  "colloc": [
+   {
+    "en": "look for",
+    "tr": "aramak"
+   },
+   {
+    "en": "look into",
+    "tr": "incelemek"
+   },
+   {
+    "en": "look after",
+    "tr": "bakmak, ilgilenmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can you look at my merge request?",
+    "tr": "Birleştirme isteğime bakabilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I looked at the logs, but I didn't see anything.",
+    "tr": "Loglara baktım ama bir şey görmedim.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "mark",
@@ -1266,7 +1447,20 @@
    "A1 · Ünite 4",
    "A2 · Ünite 2"
   ],
-  "forms": "read – read – read"
+  "forms": "read – read – read",
+  "usage": "read – read – read: yazılışı aynı, okunuşu değişir (/riːd/ – /red/ – /red/).",
+  "examples": [
+   {
+    "en": "I read the documentation every time.",
+    "tr": "Her seferinde dokümantasyonu okurum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I read the error message, but I didn't understand it.",
+    "tr": "Hata mesajını okudum ama anlamadım.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "recognize",
@@ -1332,7 +1526,26 @@
   "units": [
    "A1 · Sınıf Dili"
   ],
-  "forms": "say – said – said"
+  "forms": "say – said – said",
+  "colloc": [
+   {
+    "en": "say something to someone",
+    "tr": "birine bir şey söylemek"
+   }
+  ],
+  "usage": "say + söz, tell + kişi: say hello, tell me.",
+  "examples": [
+   {
+    "en": "What did the client say?",
+    "tr": "Müşteri ne dedi?",
+    "tense": "Past simple"
+   },
+   {
+    "en": "The error message says “timeout”.",
+    "tr": "Hata mesajında “timeout” yazıyor.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "statement",
@@ -1413,7 +1626,29 @@
    "A1 · Sınıf Dili",
    "A2 · Ünite 6"
   ],
-  "forms": "talk – talked – talked"
+  "forms": "talk – talked – talked",
+  "colloc": [
+   {
+    "en": "talk to / with someone",
+    "tr": "biriyle konuşmak"
+   },
+   {
+    "en": "talk about",
+    "tr": "hakkında konuşmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can we talk after the standup?",
+    "tr": "Standuptan sonra konuşabilir miyiz?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I talked to the team lead about it.",
+    "tr": "Bunu takım lideriyle konuştum.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "underline",
@@ -1447,7 +1682,20 @@
    "A1 · Sınıf Dili",
    "B1 · Ünite 8"
   ],
-  "forms": "understand – understood – understood"
+  "forms": "understand – understood – understood",
+  "usage": "Durum fiilidir; genelde -ing almaz: “I'm understanding” denmez.",
+  "examples": [
+   {
+    "en": "I don't understand this requirement.",
+    "tr": "Bu gereksinimi anlamıyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Now I understand the problem.",
+    "tr": "Şimdi sorunu anlıyorum.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "use",
@@ -1465,7 +1713,29 @@
    "A2 · Ünite 6",
    "B1 · Ünite 4"
   ],
-  "forms": "use – used – used"
+  "forms": "use – used – used",
+  "colloc": [
+   {
+    "en": "use something for",
+    "tr": "bir şeyi …için kullanmak"
+   },
+   {
+    "en": "used to do",
+    "tr": "eskiden …ardı"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We use Postman for API tests.",
+    "tr": "API testleri için Postman kullanıyoruz.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I used the old data by mistake.",
+    "tr": "Yanlışlıkla eski veriyi kullandım.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "with",
@@ -1480,6 +1750,32 @@
   "ipa": "/wɪð/",
   "units": [
    "A1 · Sınıf Dili"
+  ],
+  "colloc": [
+   {
+    "en": "agree with",
+    "tr": "…e katılmak"
+   },
+   {
+    "en": "help with",
+    "tr": "…de yardım etmek"
+   },
+   {
+    "en": "deal with",
+    "tr": "…ile ilgilenmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I work with three developers.",
+    "tr": "Üç geliştiriciyle çalışıyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I had lunch with my manager.",
+    "tr": "Yöneticimle öğle yemeği yedim.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -1499,7 +1795,38 @@
    "A1 · Ünite 4",
    "A2 · Ünite 2"
   ],
-  "forms": "work – worked – worked"
+  "forms": "work – worked – worked",
+  "colloc": [
+   {
+    "en": "work as",
+    "tr": "…olarak çalışmak"
+   },
+   {
+    "en": "work for a company",
+    "tr": "bir şirkette çalışmak"
+   },
+   {
+    "en": "work from home",
+    "tr": "evden çalışmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I work as a test engineer.",
+    "tr": "Test mühendisi olarak çalışıyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The new fix works.",
+    "tr": "Yeni düzeltme işe yarıyor.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I've worked here for two years.",
+    "tr": "İki yıldır burada çalışıyorum.",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "write",
@@ -1517,7 +1844,29 @@
    "A1 · Sınıf Dili",
    "A1 · Ünite 7"
   ],
-  "forms": "write – wrote – written"
+  "forms": "write – wrote – written",
+  "colloc": [
+   {
+    "en": "write a test",
+    "tr": "test yazmak"
+   },
+   {
+    "en": "write down",
+    "tr": "not etmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I write test cases in Jira.",
+    "tr": "Test senaryolarını Jira'da yazıyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I've written ten new tests this week.",
+    "tr": "Bu hafta on yeni test yazdım.",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "address",
@@ -1720,6 +2069,28 @@
   "ipa": "/frəm/",
   "units": [
    "A1 · Ünite 1"
+  ],
+  "colloc": [
+   {
+    "en": "from … to …",
+    "tr": "…den …e"
+   },
+   {
+    "en": "different from",
+    "tr": "…den farklı"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'm from Turkey.",
+    "tr": "Türkiye'denim.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I got an email from the client.",
+    "tr": "Müşteriden bir e-posta aldım.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -1886,6 +2257,33 @@
   "ipa": "/ɪn/",
   "units": [
    "A1 · Ünite 1"
+  ],
+  "colloc": [
+   {
+    "en": "in the morning",
+    "tr": "sabahleyin"
+   },
+   {
+    "en": "in 2024",
+    "tr": "2024'te"
+   },
+   {
+    "en": "in ten minutes",
+    "tr": "on dakika sonra"
+   }
+  ],
+  "usage": "Ay, yıl, gün bölümü ve kapalı yerlerle kullanılır: in May, in the office.",
+  "examples": [
+   {
+    "en": "The bug is in the login page.",
+    "tr": "Hata login sayfasında.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I'll be back in ten minutes.",
+    "tr": "On dakika içinde dönerim.",
+    "tense": "Will"
+   }
   ]
  },
  {
@@ -2043,6 +2441,33 @@
   "ipa": "/ɒn/",
   "units": [
    "A1 · Ünite 1"
+  ],
+  "colloc": [
+   {
+    "en": "on Monday",
+    "tr": "pazartesi günü"
+   },
+   {
+    "en": "on time",
+    "tr": "zamanında"
+   },
+   {
+    "en": "work on",
+    "tr": "üzerinde çalışmak"
+   }
+  ],
+  "usage": "Günler ve tarihlerle on kullanılır: on Friday, on 5 May.",
+  "examples": [
+   {
+    "en": "The file is on my desktop.",
+    "tr": "Dosya masaüstümde.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We have a demo on Friday.",
+    "tr": "Cuma günü bir demomuz var.",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -2152,6 +2577,19 @@
   "ipa": "/tuː/",
   "units": [
    "A1 · Ünite 1"
+  ],
+  "usage": "“de/da” anlamında cümle sonunda gelir. Sıfattan önce gelirse “fazla, gereğinden çok” demektir: too slow.",
+  "examples": [
+   {
+    "en": "I'm tired too.",
+    "tr": "Ben de yorgunum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "This screen is too slow.",
+    "tr": "Bu ekran çok (fazla) yavaş.",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -2558,6 +2996,32 @@
   "ipa": "/əˈbaʊt/",
   "units": [
    "A1 · Ünite 2"
+  ],
+  "colloc": [
+   {
+    "en": "talk about",
+    "tr": "hakkında konuşmak"
+   },
+   {
+    "en": "worry about",
+    "tr": "…için endişelenmek"
+   },
+   {
+    "en": "think about",
+    "tr": "…i düşünmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Let's talk about the test results.",
+    "tr": "Test sonuçları hakkında konuşalım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I'm thinking about a new job.",
+    "tr": "Yeni bir iş hakkında düşünüyorum.",
+    "tense": "Present continuous"
+   }
   ]
  },
  {
@@ -5348,7 +5812,33 @@
    "A1 · Ünite 4",
    "A2 · Ünite 6"
   ],
-  "forms": "call – called – called"
+  "forms": "call – called – called",
+  "colloc": [
+   {
+    "en": "call someone back",
+    "tr": "birini geri aramak"
+   },
+   {
+    "en": "a video call",
+    "tr": "görüntülü görüşme"
+   },
+   {
+    "en": "call an API",
+    "tr": "bir API'yi çağırmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'll call you after the meeting.",
+    "tr": "Toplantıdan sonra seni ararım.",
+    "tense": "Will"
+   },
+   {
+    "en": "The client called this morning.",
+    "tr": "Müşteri bu sabah aradı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "card games",
@@ -5551,6 +6041,29 @@
   "units": [
    "A1 · Ünite 4",
    "B1 · Ünite 1"
+  ],
+  "colloc": [
+   {
+    "en": "early in the morning",
+    "tr": "sabah erkenden"
+   },
+   {
+    "en": "too early",
+    "tr": "çok erken"
+   }
+  ],
+  "usage": "Hem sıfat (an early meeting) hem zarf (come early) olur; “earlyly” yoktur.",
+  "examples": [
+   {
+    "en": "I get up early on weekdays.",
+    "tr": "Hafta içi erken kalkarım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We finished the sprint two days early.",
+    "tr": "Sprinti iki gün erken bitirdik.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -5708,7 +6221,38 @@
    "A1 · Ünite 4",
    "A2 · Ünite 2"
   ],
-  "forms": "go – went – gone"
+  "forms": "go – went – gone",
+  "colloc": [
+   {
+    "en": "go to work",
+    "tr": "işe gitmek"
+   },
+   {
+    "en": "go home",
+    "tr": "eve gitmek (to yok)"
+   },
+   {
+    "en": "go well / badly",
+    "tr": "iyi / kötü geçmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I go to the office three days a week.",
+    "tr": "Haftada üç gün ofise giderim.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We went to a café after work.",
+    "tr": "İşten sonra bir kafeye gittik.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "How did the demo go?",
+    "tr": "Demo nasıl geçti?",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "go abroad",
@@ -5802,7 +6346,42 @@
   "units": [
    "A1 · Ünite 4"
   ],
-  "forms": "have – had – had"
+  "forms": "have – had – had",
+  "colloc": [
+   {
+    "en": "have a meeting",
+    "tr": "toplantı yapmak"
+   },
+   {
+    "en": "have lunch",
+    "tr": "öğle yemeği yemek"
+   },
+   {
+    "en": "have a look",
+    "tr": "bir göz atmak"
+   },
+   {
+    "en": "have a question",
+    "tr": "sorusu olmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I have a meeting at ten.",
+    "tr": "Saat onda bir toplantım var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We had lunch together.",
+    "tr": "Öğle yemeğini birlikte yedik.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "I've had a busy day.",
+    "tr": "Yoğun bir gün geçirdim.",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "have a bath",
@@ -6010,7 +6589,29 @@
   ],
   "forms": "need – needed – needed",
   "pattern": "to",
-  "patternEx": "I need to call the client."
+  "patternEx": "I need to call the client.",
+  "colloc": [
+   {
+    "en": "need to do",
+    "tr": "…mesi gerekmek"
+   },
+   {
+    "en": "need help with",
+    "tr": "…de yardıma ihtiyaç duymak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I need more time for this task.",
+    "tr": "Bu görev için daha fazla zamana ihtiyacım var.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We needed admin access yesterday.",
+    "tr": "Dün yönetici erişimine ihtiyacımız vardı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "newspaper",
@@ -6177,6 +6778,24 @@
   "ipa": "/ˈsʌmtaɪmz/",
   "units": [
    "A1 · Ünite 4"
+  ],
+  "usage": "Ana fiilden önce gelir; cümle başında ya da sonunda da olabilir: Sometimes I…, … sometimes.",
+  "examples": [
+   {
+    "en": "I sometimes work from home.",
+    "tr": "Bazen evden çalışırım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Sometimes the server is slow in the morning.",
+    "tr": "Bazen sunucu sabahları yavaştır.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We sometimes had problems with the old tool.",
+    "tr": "Eski araçla bazen sorun yaşardık.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -6318,6 +6937,24 @@
   "ipa": "/təˈɡeðə(r)/",
   "units": [
    "A1 · Ünite 4"
+  ],
+  "colloc": [
+   {
+    "en": "work together",
+    "tr": "birlikte çalışmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "We work together on the API tests.",
+    "tr": "API testleri üzerinde birlikte çalışıyoruz.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Let's look at the logs together.",
+    "tr": "Loglara birlikte bakalım.",
+    "tense": "Present simple"
+   }
   ]
  },
  {
@@ -6533,6 +7170,24 @@
   "ipa": "/ˈɔːlweɪz/",
   "units": [
    "A1 · Ünite 5"
+  ],
+  "usage": "Sıklık zarfı: ana fiilden önce, “be” fiilinden sonra gelir. I always work late. · I am always late.",
+  "examples": [
+   {
+    "en": "I always check the logs first.",
+    "tr": "Her zaman önce loglara bakarım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "She is always on time for the standup.",
+    "tr": "Standupa her zaman zamanında gelir.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I have always wanted to work abroad.",
+    "tr": "Hep yurt dışında çalışmak istemişimdir.",
+    "tense": "Present perfect"
+   }
   ]
  },
  {
@@ -6812,7 +7467,29 @@
    "A1 · Ünite 5",
    "A2 · Ünite 6"
   ],
-  "forms": "change – changed – changed"
+  "forms": "change – changed – changed",
+  "colloc": [
+   {
+    "en": "make a change",
+    "tr": "değişiklik yapmak"
+   },
+   {
+    "en": "change your mind",
+    "tr": "fikrini değiştirmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "They changed the API without telling us.",
+    "tr": "Bize söylemeden API'yi değiştirdiler.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Nothing has changed since yesterday.",
+    "tr": "Dünden beri hiçbir şey değişmedi.",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "cinema",
@@ -6985,6 +7662,19 @@
   "ipa": "/ˌevri ˈdeɪ/",
   "units": [
    "A1 · Ünite 5"
+  ],
+  "usage": "İki kelime: every day (zarf). Bitişik “everyday” sıfattır: everyday English.",
+  "examples": [
+   {
+    "en": "We have a standup every day at 9:30.",
+    "tr": "Her gün 9:30'da standup yaparız.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I practised English every day last month.",
+    "tr": "Geçen ay her gün İngilizce çalıştım.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -7430,7 +8120,29 @@
   "units": [
    "A1 · Ünite 5"
   ],
-  "forms": "leave – left – left"
+  "forms": "leave – left – left",
+  "colloc": [
+   {
+    "en": "leave a comment",
+    "tr": "yorum bırakmak"
+   },
+   {
+    "en": "leave for",
+    "tr": "…e doğru yola çıkmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I usually leave the office at six.",
+    "tr": "Ofisten genelde altıda çıkarım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "She left the meeting early.",
+    "tr": "Toplantıdan erken ayrıldı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "leg",
@@ -7582,6 +8294,24 @@
   "ipa": "/ˈnevə(r)/",
   "units": [
    "A1 · Ünite 5"
+  ],
+  "usage": "Sıklık zarfı: ana fiilden önce, “be” fiilinden sonra gelir. I never work late. · I am never late. Cümle zaten olumsuzdur; “don't never” denmez.",
+  "examples": [
+   {
+    "en": "I never drink coffee after six.",
+    "tr": "Saat altıdan sonra asla kahve içmem.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I have never seen this error before.",
+    "tr": "Bu hatayı daha önce hiç görmedim.",
+    "tense": "Present perfect"
+   },
+   {
+    "en": "He never answered my email.",
+    "tr": "E-postama hiç cevap vermedi.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -7627,6 +8357,30 @@
   "ipa": "/ˈɒfn/",
   "units": [
    "A1 · Ünite 5"
+  ],
+  "colloc": [
+   {
+    "en": "how often",
+    "tr": "ne sıklıkla"
+   }
+  ],
+  "usage": "Sıklık zarfı: ana fiilden önce, “be” fiilinden sonra gelir. I often work late. · I am often late.",
+  "examples": [
+   {
+    "en": "I often listen to podcasts on the bus.",
+    "tr": "Otobüste sık sık podcast dinlerim.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "This test often fails on Fridays.",
+    "tr": "Bu test cuma günleri sık sık başarısız olur.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Have you often worked with this team?",
+    "tr": "Bu ekiple sık çalıştın mı?",
+    "tense": "Present perfect"
+   }
   ]
  },
  {
@@ -7735,6 +8489,19 @@
   "ipa": "/ˈrɪəli/",
   "units": [
    "A1 · Ünite 5"
+  ],
+  "usage": "Fiilden önce (I really like) ya da sıfat/zarftan önce (really good) gelir.",
+  "examples": [
+   {
+    "en": "I really like my new team.",
+    "tr": "Yeni ekibimi gerçekten seviyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The demo went really well.",
+    "tr": "Demo gerçekten çok iyi geçti.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -8014,7 +8781,34 @@
   "units": [
    "A1 · Ünite 5"
   ],
-  "forms": "think – thought – thought"
+  "forms": "think – thought – thought",
+  "colloc": [
+   {
+    "en": "think about",
+    "tr": "…i düşünmek"
+   },
+   {
+    "en": "think of",
+    "tr": "…i aklına getirmek"
+   },
+   {
+    "en": "I don't think so",
+    "tr": "sanmıyorum"
+   }
+  ],
+  "usage": "“Bence” anlamında continuous olmaz: I think so (doğru), I'm thinking so (yanlış).",
+  "examples": [
+   {
+    "en": "I think the bug is in the frontend.",
+    "tr": "Bence hata frontend'de.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I'm thinking about the best solution.",
+    "tr": "En iyi çözümü düşünüyorum.",
+    "tense": "Present continuous"
+   }
+  ]
  },
  {
   "word": "top",
@@ -8188,6 +8982,24 @@
   "ipa": "/ˈjuːʒuəli/",
   "units": [
    "A1 · Ünite 5"
+  ],
+  "usage": "Sıklık zarfı: ana fiilden önce, “be” fiilinden sonra gelir. I usually work late. · I am usually late. Cümle başında da olabilir: Usually, I…",
+  "examples": [
+   {
+    "en": "I usually start work at nine.",
+    "tr": "Genelde dokuzda işe başlarım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The pipeline is usually green on Mondays.",
+    "tr": "Pipeline pazartesileri genelde başarılıdır.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We usually went to the beach in summer.",
+    "tr": "Yazın genelde plaja giderdik.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -9291,7 +10103,34 @@
   "units": [
    "A1 · Ünite 6"
   ],
-  "forms": "send – sent – sent"
+  "forms": "send – sent – sent",
+  "colloc": [
+   {
+    "en": "send something to someone",
+    "tr": "birine bir şey göndermek"
+   },
+   {
+    "en": "send a request",
+    "tr": "istek göndermek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'll send you the link.",
+    "tr": "Sana bağlantıyı göndereceğim.",
+    "tense": "Will"
+   },
+   {
+    "en": "I sent the bug report an hour ago.",
+    "tr": "Hata raporunu bir saat önce gönderdim.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Have you sent the invitation?",
+    "tr": "Daveti gönderdin mi?",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "shower",
@@ -9483,7 +10322,33 @@
   "forms": "try – tried – tried",
   "pattern": "diff",
   "patternEx": "Try restarting the app. / I tried to open it, but I couldn't.",
-  "patternNote": "try doing: bir yöntem olarak denemek · try to do: yapmaya çalışmak (zor)"
+  "patternNote": "try doing: bir yöntem olarak denemek · try to do: yapmaya çalışmak (zor)",
+  "colloc": [
+   {
+    "en": "try to do",
+    "tr": "…meye çalışmak"
+   },
+   {
+    "en": "try doing",
+    "tr": "…meyi (yöntem olarak) denemek"
+   },
+   {
+    "en": "give it a try",
+    "tr": "bir denemek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Try clearing the cache.",
+    "tr": "Önbelleği temizlemeyi dene.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I tried to log in, but it didn't work.",
+    "tr": "Giriş yapmaya çalıştım ama olmadı.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "visitor",
@@ -10077,7 +10942,19 @@
   "forms": "remember – remembered – remembered",
   "pattern": "diff",
   "patternEx": "Remember to lock the door. / I remember locking the door.",
-  "patternNote": "remember to do: yapmayı unutmamak (gelecek) · remember doing: yaptığını hatırlamak (geçmiş)"
+  "patternNote": "remember to do: yapmayı unutmamak (gelecek) · remember doing: yaptığını hatırlamak (geçmiş)",
+  "examples": [
+   {
+    "en": "I don't remember the password.",
+    "tr": "Şifreyi hatırlamıyorum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "Remember to update the ticket.",
+    "tr": "Kaydı güncellemeyi unutma.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "research",
@@ -10456,6 +11333,24 @@
   "units": [
    "A1 · Ünite 7",
    "A2 · Ünite 5"
+  ],
+  "usage": "good sıfattır, well zarftır: It's a good test. It works well.",
+  "examples": [
+   {
+    "en": "The new version works well.",
+    "tr": "Yeni sürüm iyi çalışıyor.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The presentation went well.",
+    "tr": "Sunum iyi geçti.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "I didn't sleep well last night.",
+    "tr": "Dün gece iyi uyumadım.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -10765,6 +11660,29 @@
   "ipa": "/ˈjestədeɪ/",
   "units": [
    "A1 · Ünite 8"
+  ],
+  "colloc": [
+   {
+    "en": "yesterday morning",
+    "tr": "dün sabah"
+   },
+   {
+    "en": "the day before yesterday",
+    "tr": "evvelsi gün"
+   }
+  ],
+  "usage": "Past simple ile kullanılır; present perfect ile kullanılmaz.",
+  "examples": [
+   {
+    "en": "Yesterday I finished the test plan.",
+    "tr": "Dün test planını bitirdim.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Where were you yesterday afternoon?",
+    "tr": "Dün öğleden sonra neredeydin?",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -11216,6 +12134,29 @@
   "note": "Süre + ago.",
   "units": [
    "A1 · Ünite 9"
+  ],
+  "colloc": [
+   {
+    "en": "a long time ago",
+    "tr": "uzun zaman önce"
+   },
+   {
+    "en": "a few minutes ago",
+    "tr": "birkaç dakika önce"
+   }
+  ],
+  "usage": "Süreden sonra gelir (two days ago) ve her zaman past simple ile kullanılır, present perfect ile değil.",
+  "examples": [
+   {
+    "en": "I sent the report two hours ago.",
+    "tr": "Raporu iki saat önce gönderdim.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "We met five years ago.",
+    "tr": "Beş yıl önce tanıştık.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -11296,7 +12237,33 @@
    "A1 · Ünite 9",
    "A2 · Ünite 7"
   ],
-  "forms": "come – came – come"
+  "forms": "come – came – come",
+  "colloc": [
+   {
+    "en": "come back",
+    "tr": "geri gelmek"
+   },
+   {
+    "en": "come up with",
+    "tr": "(fikir) bulmak"
+   },
+   {
+    "en": "come in",
+    "tr": "içeri gelmek"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Can you come to the meeting room?",
+    "tr": "Toplantı odasına gelebilir misin?",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The new requirements came yesterday.",
+    "tr": "Yeni gereksinimler dün geldi.",
+    "tense": "Past simple"
+   }
+  ]
  },
  {
   "word": "comedian",
@@ -11412,7 +12379,19 @@
   "forms": "forget – forgot – forgotten",
   "pattern": "diff",
   "patternEx": "Don't forget to call me. / I'll never forget meeting you.",
-  "patternNote": "forget to do: yapmayı unutmak · forget doing: yaptığını unutmak"
+  "patternNote": "forget to do: yapmayı unutmak · forget doing: yaptığını unutmak",
+  "examples": [
+   {
+    "en": "I forgot my laptop at home.",
+    "tr": "Laptopumu evde unuttum.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Don't forget the retro at four.",
+    "tr": "Saat dörtteki retroyu unutma.",
+    "tense": "Present simple"
+   }
+  ]
  },
  {
   "word": "get",
@@ -11429,7 +12408,38 @@
   "units": [
    "A1 · Ünite 9"
   ],
-  "forms": "get – got – got"
+  "forms": "get – got – got",
+  "colloc": [
+   {
+    "en": "get an error",
+    "tr": "hata almak"
+   },
+   {
+    "en": "get access",
+    "tr": "erişim almak"
+   },
+   {
+    "en": "get better",
+    "tr": "daha iyi olmak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I get about fifty emails a day.",
+    "tr": "Günde yaklaşık elli e-posta alırım.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "I got an error when I ran the test.",
+    "tr": "Testi çalıştırınca bir hata aldım.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "Have you got the access yet?",
+    "tr": "Erişimi aldın mı?",
+    "tense": "Present perfect"
+   }
+  ]
  },
  {
   "word": "have a good time",
@@ -11575,7 +12585,34 @@
   "units": [
    "A1 · Ünite 9"
   ],
-  "forms": "meet – met – met"
+  "forms": "meet – met – met",
+  "colloc": [
+   {
+    "en": "meet a deadline",
+    "tr": "son tarihe yetişmek"
+   },
+   {
+    "en": "meet the requirements",
+    "tr": "gereksinimleri karşılamak"
+   }
+  ],
+  "examples": [
+   {
+    "en": "Nice to meet you.",
+    "tr": "Tanıştığımıza memnun oldum.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "We met the new product owner yesterday.",
+    "tr": "Dün yeni ürün sahibiyle tanıştık.",
+    "tense": "Past simple"
+   },
+   {
+    "en": "We're meeting at three.",
+    "tr": "Saat üçte buluşuyoruz.",
+    "tense": "Present continuous"
+   }
+  ]
  },
  {
   "word": "memory",
@@ -12056,6 +13093,19 @@
   "ipa": "/ˈdjʊərɪŋ/",
   "units": [
    "A1 · Ünite 10"
+  ],
+  "usage": "during + isim (during the meeting); fiil cümlesi için while kullanılır: while I was testing.",
+  "examples": [
+   {
+    "en": "Please mute your mic during the meeting.",
+    "tr": "Toplantı sırasında lütfen mikrofonunu kapat.",
+    "tense": "Present simple"
+   },
+   {
+    "en": "The server crashed during the load test.",
+    "tr": "Sunucu yük testi sırasında çöktü.",
+    "tense": "Past simple"
+   }
   ]
  },
  {
@@ -12426,6 +13476,19 @@
   "ipa": "/təˈdeɪ/",
   "units": [
    "A1 · Ünite 10"
+  ],
+  "usage": "Gün bitmediyse present perfect de kullanılabilir: I've had three meetings today.",
+  "examples": [
+   {
+    "en": "Today I'm working on the regression tests.",
+    "tr": "Bugün regresyon testleri üzerinde çalışıyorum.",
+    "tense": "Present continuous"
+   },
+   {
+    "en": "I've had three meetings today.",
+    "tr": "Bugün üç toplantım oldu.",
+    "tense": "Present perfect"
+   }
   ]
  },
  {
@@ -12441,6 +13504,29 @@
   "ipa": "/təˈmɒrəʊ/",
   "units": [
    "A1 · Ünite 10"
+  ],
+  "colloc": [
+   {
+    "en": "tomorrow morning",
+    "tr": "yarın sabah"
+   }
+  ],
+  "examples": [
+   {
+    "en": "I'll send the report tomorrow.",
+    "tr": "Raporu yarın göndereceğim.",
+    "tense": "Will"
+   },
+   {
+    "en": "We're meeting the client tomorrow at ten.",
+    "tr": "Yarın saat onda müşteriyle görüşüyoruz.",
+    "tense": "Present continuous"
+   },
+   {
+    "en": "Tomorrow is a holiday.",
+    "tr": "Yarın tatil.",
+    "tense": "Present simple"
+   }
   ]
  },
  {
