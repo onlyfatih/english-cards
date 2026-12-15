@@ -121,9 +121,11 @@
       $('#today-detail').textContent = weak + ' kelimede son cevabın “Bilmiyorum” veya “Zorlandım” idi.';
     } else {
       $('#today-num').textContent = p.totalToday;
-      var parts = [p.due.length + ' tekrar'];
+      $('.today-label').textContent = p.unlimited ? 'Sıradaki seans' : 'Bugün çalışılacak';
+      var parts = [(p.unlimited ? p.dueInSession : p.due.length) + ' tekrar'];
       if (p.overdue) parts[0] += ' (' + p.overdue + ' gecikmiş)';
       parts.push(p.newAllowed + ' yeni');
+      if (p.unlimited) parts.push('toplam ' + p.due.length + ' tekrar, ' + p.newCards.length + ' yeni sırada');
       $('#today-detail').textContent = parts.join(' · ');
     }
 
@@ -285,9 +287,14 @@
       '<div class="stat"><b>' + n.again + '</b><span>Bilmiyorum</span></div>';
     var p = SRS.plan(S.cards, S.settings, today(), '');
     $('#done-msg').textContent = p.totalToday ?
-      'Bugün için ' + p.totalToday + ' kart daha var. İstersen yeni bir seans başlatabilirsin.' :
+      (p.unlimited ? 'Sıradaki seans hazır: ' + p.dueInSession + ' tekrar, ' + p.newAllowed + ' yeni kelime.' :
+        'Bugün için ' + p.totalToday + ' kart daha var. İstersen yeni bir seans başlatabilirsin.') :
       'Bugünkü tekrarların tamam. Bilmediğin kelimeler yarın yeniden gelecek.';
+    var more = $('#btn-done-more');
+    more.hidden = !p.totalToday;
+    more.textContent = 'Devam et (' + p.totalToday + ' kart)';
     S.session = null;
+    S.doneMore = 'cards';
     Store.setMeta('session', null).catch(showError);
     show('done');
   }
@@ -486,13 +493,15 @@
     var stat = function (v, l, cls) { return '<div class="stat' + (cls ? ' ' + cls : '') + '"><b>' + v + '</b><span>' + l + '</span></div>'; };
     $('#stats').innerHTML = stat(n.total, 'Toplam kelime', 'wide') + stat(n['new'], 'Yeni') + stat(n.learning, 'Öğreniliyor') +
       stat(n.learned, 'Öğrenildi') + stat(n.due, 'Bugün tekrar edilecek') +
-      (p.newAllowed ? stat(p.newAllowed, 'Bugün eklenecek yeni', 'wide') : '') +
+      (p.unlimited ? stat(p.newCards.length, 'Sırada bekleyen yeni kelime', 'wide') :
+        (p.newAllowed ? stat(p.newAllowed, 'Bugün eklenecek yeni', 'wide') : '')) +
       (n.missing ? stat(n.missing, 'İçerik eksik', 'wide') : '');
     var dt = drillTotals();
     if (dt.r + dt.w) $('#stats').innerHTML += stat(dt.r + ' / ' + (dt.r + dt.w), 'Alıştırmada doğru cevap', 'wide');
     var f = $('#settings-form');
     f.elements.sessionSize.value = S.settings.sessionSize;
     f.elements.newPerDay.value = S.settings.newPerDay;
+    f.elements.unlimitedNew.checked = S.settings.unlimitedNew !== false;
     Store.getMeta('lastBackup').then(function (v) {
       $('#backup-info').textContent = v ? 'Son yedek: ' + new Date(v).toLocaleString('tr-TR') : 'Henüz yedek indirilmedi.';
     });
@@ -713,6 +722,9 @@
     $('#done-stats').innerHTML = '<div class="stat"><b>' + r.right + '</b><span>Doğru</span></div>' +
       '<div class="stat"><b>' + (n - r.right) + '</b><span>Yanlış</span></div>';
     $('#done-msg').textContent = 'Yanlış yaptıkların sonraki alıştırmalarda daha sık çıkar.';
+    $('#btn-done-more').hidden = false;
+    $('#btn-done-more').textContent = 'Yeni 10 soru';
+    S.doneMore = 'drill';
     show('done');
   }
 
@@ -839,6 +851,9 @@
     $('#btn-skip').addEventListener('click', skipCurrent);
     $('#btn-pause').addEventListener('click', pauseSession);
     $('#btn-done-home').addEventListener('click', function () { show('home'); });
+    $('#btn-done-more').addEventListener('click', function () {
+      if (S.doneMore === 'drill') startDrill(); else startSession(currentMode());
+    });
     $('#btn-fix').addEventListener('click', function () { var c = currentCard(); if (c) openEdit(c.id); });
     $('#btn-speak').addEventListener('click', function () {
       var c = currentCard();
@@ -924,6 +939,7 @@
       var size = Math.round(+f.elements.sessionSize.value), np = Math.round(+f.elements.newPerDay.value);
       if (!(size >= 1 && size <= 100) || !(np >= 0 && np <= 100)) { toast('Değerler 1–100 (yeni kelime için 0–100) arasında olmalı.'); return; }
       S.settings.sessionSize = size; S.settings.newPerDay = np;
+      S.settings.unlimitedNew = f.elements.unlimitedNew.checked;
       Store.setMeta('settings', S.settings).then(function () { toast('Ayarlar kaydedildi.'); renderProgress(); });
     });
     $('#btn-export').addEventListener('click', exportBackup);

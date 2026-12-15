@@ -116,7 +116,8 @@
       <h2>Seans bitti</h2>
       <div class="stats3" id="done-stats"></div>
       <p id="done-msg" class="muted"></p>
-      <button id="btn-done-home" class="btn btn-primary btn-huge">Ana ekrana dön</button>
+      <button id="btn-done-more" class="btn btn-primary btn-huge" hidden>Devam et</button>
+      <button id="btn-done-home" class="btn btn-secondary btn-huge">Ana ekrana dön</button>
     </section>
 
     <!-- KELİMELERİM -->
@@ -220,7 +221,8 @@ deadline,son teslim tarihi,isim,The deadline is Friday.,Son teslim tarihi cuma.,
       <h3>Ayarlar</h3>
       <form id="settings-form" class="settings">
         <label class="field"><span class="label">Seanstaki kart sayısı</span><input type="number" name="sessionSize" min="1" max="100" inputmode="numeric"></label>
-        <label class="field"><span class="label">Günlük yeni kelime sınırı</span><input type="number" name="newPerDay" min="0" max="100" inputmode="numeric"></label>
+        <label class="check"><input type="checkbox" name="unlimitedNew"> Sınırsız: seans bitince devam et, sıradaki yeni kelimeler tekrarlarla karışık gelsin</label>
+        <label class="field"><span class="label">Günlük yeni kelime sınırı (sınırsız kapalıyken)</span><input type="number" name="newPerDay" min="0" max="100" inputmode="numeric"></label>
         <button class="btn btn-secondary" type="submit">Ayarları kaydet</button>
       </form>
 

@@ -30,6 +30,7 @@ Yayın adresi: https://onlyfatih.github.io/english-cards/
 
 - Fiil kartlarının arkasında **V1 – V2 – V3** halleri görünür (düzensiz fiiller `düzensiz fiil` etiketli).
 - Ardından **+ing** mi **to + V1** mi geldiği (`fiil kalıbı` etiketi) kısa not ve örnekle gösterilir.
+- **Sınırsız çalışma (varsayılan):** seans bitince *Devam et* ile sıradaki yeni kelimeler tekrarlarla karışık gelir. *Ayarlar*dan kapatırsan günlük yeni kelime sınırı geçerli olur.
 - **Çalış → Zaman & fiil alıştırması**: 10 soruluk kısa test (zaman seçme, V2/V3, +ing / to). Yanlış yapılanlar daha sık çıkar; sonuçlar yedeğe girer.
 - Excel'de olmayan, Claude'un eklediği kelimeler `Claude · seviye` etiketiyle görünür.
 

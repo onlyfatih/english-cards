@@ -133,10 +133,23 @@
       return (a.order || 0) - (b.order || 0) || (a.createdAt || 0) - (b.createdAt || 0);
     });
     var size = settings.sessionSize;
-    var newLeft = Math.max(0, settings.newPerDay - introducedToday(cards, today));
-    // Tekrar yükü arttıkça yeni kart sayısı azalır; seans tekrarla dolarsa yeni yok
-    var newAllowed = Math.min(newLeft, Math.max(0, size - due.length), newCards.length);
+    var unlimited = settings.unlimitedNew !== false;
+    var newLeft, newAllowed, dueInSession;
+    if (unlimited) {
+      // Sınırsız: her seans dolu gelir. Tekrarlar önce gelir ama seansın en az %30'u yeni kelimedir
+      // (tekrar yükü yeni kelimeleri yavaşlatır, durdurmaz). Seans bitince yenisi başlatılabilir.
+      newLeft = newCards.length;
+      newAllowed = Math.min(newCards.length, Math.max(size - due.length, Math.ceil(size * 0.3)));
+      dueInSession = Math.min(due.length, size - newAllowed);
+    } else {
+      newLeft = Math.max(0, settings.newPerDay - introducedToday(cards, today));
+      // Tekrar yükü arttıkça yeni kart sayısı azalır; seans tekrarla dolarsa yeni yok
+      newAllowed = Math.min(newLeft, Math.max(0, size - due.length), newCards.length);
+      dueInSession = Math.min(due.length, size);
+    }
     return {
+      unlimited: unlimited,
+      dueInSession: dueInSession,
       due: due,
       overdue: due.filter(function (c) { return c.srs.due < today; }).length,
       newCards: newCards,
@@ -159,8 +172,15 @@
       // Kullanıcı açıkça istediğinde günlük sınırın dışında 5 yeni kart
       return p.newCards.slice(0, Math.min(5, size)).map(function (c) { return c.id; });
     }
-    var ids = p.due.slice(0, size).map(function (c) { return c.id; });
-    p.newCards.slice(0, p.newAllowed).forEach(function (c) { ids.push(c.id); });
+    var dueIds = p.due.slice(0, p.dueInSession).map(function (c) { return c.id; });
+    var newIds = p.newCards.slice(0, p.newAllowed).map(function (c) { return c.id; });
+    if (!p.unlimited) return dueIds.concat(newIds);
+    // Tekrarlar ile yeni kelimeleri karıştır: tekrar, yeni, tekrar, yeni…
+    var ids = [];
+    while (dueIds.length || newIds.length) {
+      if (dueIds.length) ids.push(dueIds.shift());
+      if (newIds.length) ids.push(newIds.shift());
+    }
     return ids;
   }
 
