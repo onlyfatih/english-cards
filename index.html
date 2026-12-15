@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1f4e79">
+  <meta name="referrer" content="no-referrer">
+  <title>Kelime Kartları</title>
+  <meta name="claude:search" content="Kişisel İngilizce kelime kartı uygulaması. Kartın ön yüzünde İngilizce kelime, arka yüzünde Türkçe anlam ve örnek cümle görünür; Bilmiyorum, Zorlandım, Biliyorum düğmeleriyle aralıklı tekrar yapılır. Mobil öncelikli, sade, mavi tonlu bir flashcard uygulaması.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231f4e79'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'%3EK%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <nav class="tabs" aria-label="Ana bölümler">
+    <button class="tab" data-view="home" aria-current="page"><span aria-hidden="true">▶</span> Çalış</button>
+    <button class="tab" data-view="words"><span aria-hidden="true">☰</span> Kelimelerim</button>
+    <button class="tab" data-view="progress"><span aria-hidden="true">✓</span> İlerlemem</button>
+  </nav>
+
+  <main id="main">
+    <!-- ÇALIŞ -->
+    <section id="view-home" class="view">
+      <div class="today">
+        <p class="today-label">Bugün çalışılacak</p>
+        <p class="today-num" id="today-num">0</p>
+        <p class="today-detail" id="today-detail"></p>
+      </div>
+      <button id="btn-start" class="btn btn-primary btn-huge">Çalışmaya başla</button>
+      <p id="home-msg" class="muted center"></p>
+      <button id="btn-extra" class="btn btn-secondary" hidden>5 yeni kelime daha çalış</button>
+
+      <details class="options" id="study-options">
+        <summary>Çalışma seçenekleri</summary>
+        <div class="field">
+          <span class="label">Kart yönü</span>
+          <div class="seg" role="radiogroup" aria-label="Kart yönü">
+            <label><input type="radio" name="dir" value="en-tr"> İngilizce → Türkçe</label>
+            <label><input type="radio" name="dir" value="tr-en"> Türkçe → İngilizce</label>
+          </div>
+        </div>
+        <div class="field">
+          <span class="label">Çalışma modu</span>
+          <div class="seg" role="radiogroup" aria-label="Çalışma modu">
+            <label><input type="radio" name="mode" value="normal" checked> Günlük tekrar</label>
+            <label><input type="radio" name="mode" value="weak"> Sadece bilmediklerim <span id="weak-count" class="pill"></span></label>
+          </div>
+        </div>
+        <label class="field">
+          <span class="label">Konu (etiket)</span>
+          <select id="study-tag"><option value="">Tüm kelimeler</option></select>
+        </label>
+      </details>
+    </section>
+
+    <!-- KART ÇALIŞMA -->
+    <section id="view-study" class="view" hidden>
+      <div class="study-top">
+        <button id="btn-pause" class="btn btn-ghost" title="Ara ver (Esc)">✕ Ara ver</button>
+        <span id="study-progress" class="muted"></span>
+      </div>
+      <div class="bar"><div id="study-bar"></div></div>
+
+      <article id="card" class="card" aria-live="polite">
+        <div class="card-front">
+          <p id="card-hint" class="muted small"></p>
+          <h1 id="card-q" class="card-q"></h1>
+          <p id="card-q-sub" class="muted"></p>
+        </div>
+        <div id="card-back" class="card-back" hidden>
+          <hr>
+          <p id="card-a" class="card-a"></p>
+          <p id="card-a-sub" class="muted"></p>
+          <div id="card-example" class="example"></div>
+          <p id="card-note" class="note"></p>
+          <p id="card-missing" class="missing" hidden>İçerik eksik. <button class="link" id="btn-fix">Düzenle</button></p>
+        </div>
+        <button id="btn-speak" class="btn-icon" title="Sesli oku (tarayıcının kendi sesi)" aria-label="Sesli oku">🔊</button>
+      </article>
+
+      <div id="study-actions-front" class="actions">
+        <button id="btn-show" class="btn btn-primary btn-huge">Cevabı göster <kbd>Boşluk</kbd></button>
+      </div>
+      <div id="study-actions-back" class="actions" hidden>
+        <div class="rate">
+          <button class="btn btn-again" data-rate="again">Bilmiyorum <kbd>1</kbd></button>
+          <button class="btn btn-hard" data-rate="hard">Zorlandım <kbd>2</kbd></button>
+          <button class="btn btn-good" data-rate="good">Biliyorum <kbd>3</kbd></button>
+        </div>
+      </div>
+      <button id="btn-skip" class="btn btn-ghost skip">Geç (sona bırak) <kbd>G</kbd></button>
+    </section>
+
+    <!-- SEANS SONU -->
+    <section id="view-done" class="view" hidden>
+      <h2>Seans bitti</h2>
+      <div class="stats3" id="done-stats"></div>
+      <p id="done-msg" class="muted"></p>
+      <button id="btn-done-home" class="btn btn-primary btn-huge">Ana ekrana dön</button>
+    </section>
+
+    <!-- KELİMELERİM -->
+    <section id="view-words" class="view" hidden>
+      <div class="row">
+        <input id="search" type="search" placeholder="Ara: kelime, anlam, örnek…" aria-label="Ara">
+        <button id="btn-add" class="btn btn-primary">+ Ekle</button>
+      </div>
+      <div class="row filters">
+        <select id="filter-status" aria-label="Durum">
+          <option value="">Tüm durumlar</option>
+          <option value="new">Yeni</option>
+          <option value="learning">Öğreniliyor</option>
+          <option value="learned">Öğrenildi</option>
+          <option value="due">Bugün tekrar</option>
+          <option value="weak">Bilmediklerim</option>
+          <option value="missing">İçerik eksik</option>
+        </select>
+        <select id="filter-tag" aria-label="Etiket"><option value="">Tüm etiketler</option></select>
+      </div>
+      <p id="list-count" class="muted small"></p>
+      <ul id="word-list" class="word-list"></ul>
+      <button id="btn-more" class="btn btn-secondary" hidden>Daha fazla göster</button>
+    </section>
+
+    <!-- KELİME EKLE -->
+    <section id="view-add" class="view" hidden>
+      <div class="study-top">
+        <button class="btn btn-ghost" data-go="words">← Kelimelerim</button>
+      </div>
+      <h2>Kelime ekle</h2>
+      <div class="seg tabs2" role="tablist">
+        <button role="tab" class="t2" data-pane="single" aria-selected="true">Tek kelime</button>
+        <button role="tab" class="t2" data-pane="bulk">Liste yapıştır</button>
+        <button role="tab" class="t2" data-pane="file">Dosyadan (CSV/JSON)</button>
+      </div>
+
+      <form id="pane-single" class="pane">
+        <label class="field"><span class="label">İngilizce kelime / ifade *</span><input name="word" required autocomplete="off"></label>
+        <label class="field"><span class="label">Türkçe anlam</span><input name="meaning" autocomplete="off" placeholder="Boş bırakılırsa “İçerik eksik” olur"></label>
+        <label class="field"><span class="label">Sözcük türü</span><input name="pos" list="pos-list" autocomplete="off" placeholder="isim, fiil, ifade…"></label>
+        <label class="field"><span class="label">Örnek cümle (İngilizce)</span><input name="example" autocomplete="off"></label>
+        <label class="field"><span class="label">Örneğin Türkçesi</span><input name="exampleTr" autocomplete="off"></label>
+        <label class="field"><span class="label">Etiketler (virgülle)</span><input name="tags" list="tag-list" autocomplete="off" placeholder="günlük, iş"></label>
+        <button class="btn btn-primary btn-huge" type="submit">Kaydet</button>
+      </form>
+
+      <form id="pane-bulk" class="pane" hidden>
+        <p class="muted small">Her satıra bir kelime. İstersen noktalı virgülle anlam ve örnek ekle:</p>
+        <pre class="sample">deadline
+bug report; hata raporu
+deploy; yayına almak; We deploy on Fridays.; Cuma günleri yayına alırız.</pre>
+        <label class="field"><span class="label">Liste</span><textarea name="text" rows="8" required></textarea></label>
+        <label class="field"><span class="label">Hepsine etiket ekle (isteğe bağlı)</span><input name="tags" list="tag-list" placeholder="iş"></label>
+        <button class="btn btn-primary btn-huge" type="submit">Listeyi ekle</button>
+      </form>
+
+      <form id="pane-file" class="pane" hidden>
+        <label class="field"><span class="label">Dosya seç (.json veya .csv)</span><input type="file" name="file" accept=".json,.csv,.txt,application/json,text/csv"></label>
+        <label class="field"><span class="label">Hepsine etiket ekle (isteğe bağlı)</span><input name="tags" list="tag-list"></label>
+        <button class="btn btn-primary btn-huge" type="submit">İçe aktar</button>
+        <details class="options">
+          <summary>JSON formatı örneği</summary>
+<pre class="sample">[
+  {
+    "word": "regression test",
+    "meaning": "regresyon testi",
+    "pos": "isim",
+    "example": "We run regression tests before every release.",
+    "exampleTr": "Her sürümden önce regresyon testleri çalıştırırız.",
+    "tags": ["iş", "test automation"]
+  }
+]</pre>
+          <p class="muted small">Sadece <code>word</code> zorunlu. <code>{"cards": [...]}</code> biçimi de kabul edilir.</p>
+        </details>
+        <details class="options">
+          <summary>CSV formatı örneği</summary>
+<pre class="sample">word,meaning,pos,example,exampleTr,tags
+deadline,son teslim tarihi,isim,The deadline is Friday.,Son teslim tarihi cuma.,iş|sprint
+"follow up",takip etmek,fiil,"I'll follow up, okay?","Takip edeceğim, tamam mı?",iş</pre>
+          <p class="muted small">İlk satır başlık olmalı. Ayraç virgül veya noktalı virgül olabilir. Birden fazla etiketi <code>|</code> ile ayır. Excel’den “CSV UTF-8” olarak kaydet.</p>
+        </details>
+      </form>
+      <div id="add-result" class="result" role="status"></div>
+    </section>
+
+    <!-- İLERLEMEM -->
+    <section id="view-progress" class="view" hidden>
+      <h2>İlerlemem</h2>
+      <div class="stats" id="stats"></div>
+      <p class="muted small">Bir kelime, farklı günlerde en az 3 kez “Biliyorum” dendiğinde <b>öğrenildi</b> sayılır. Öğrenilen kelimeler de seyrek aralıklarla (en çok 30 günde bir) sorulmaya devam eder.</p>
+
+      <h3>Ayarlar</h3>
+      <form id="settings-form" class="settings">
+        <label class="field"><span class="label">Seanstaki kart sayısı</span><input type="number" name="sessionSize" min="1" max="100" inputmode="numeric"></label>
+        <label class="field"><span class="label">Günlük yeni kelime sınırı</span><input type="number" name="newPerDay" min="0" max="100" inputmode="numeric"></label>
+        <button class="btn btn-secondary" type="submit">Ayarları kaydet</button>
+      </form>
+
+      <h3>Yedek</h3>
+      <p class="muted small">Yedek; kelimeleri, ayarları ve tekrar durumlarını birlikte içerir. Telefon ile bilgisayar arasında aktarmak için bir cihazda yedeği indir, diğerinde geri yükle.</p>
+      <div class="row wrap">
+        <button id="btn-export" class="btn btn-primary">Yedeği indir (JSON)</button>
+        <label class="btn btn-secondary file-btn">Yedeği geri yükle<input type="file" id="restore-file" accept=".json,application/json" hidden></label>
+      </div>
+      <label class="check"><input type="checkbox" id="restore-replace"> Geri yüklerken buradaki verileri tamamen yedekteki ile değiştir</label>
+      <p id="backup-info" class="muted small"></p>
+      <div id="restore-result" class="result" role="status"></div>
+
+      <h3>Verilerim nerede?</h3>
+      <div class="where" id="where"></div>
+
+      <details class="options danger-zone">
+        <summary>Tüm verileri sil</summary>
+        <p class="muted small">Bu cihazdaki tüm kelimeler ve ilerleme silinir, kelime listesi yeniden yüklenir. Önce yedek almanı öneririm.</p>
+        <button id="btn-wipe" class="btn btn-again">Her şeyi sil</button>
+      </details>
+    </section>
+  </main>
+
+  <!-- Düzenleme penceresi -->
+  <dialog id="edit-dialog">
+    <form id="edit-form" method="dialog">
+      <h2>Kelimeyi düzenle</h2>
+      <label class="field"><span class="label">İngilizce *</span><input name="word" required autocomplete="off"></label>
+      <label class="field"><span class="label">Türkçe anlam</span><input name="meaning" autocomplete="off"></label>
+      <label class="field"><span class="label">Sözcük türü</span><input name="pos" list="pos-list" autocomplete="off"></label>
+      <label class="field"><span class="label">Telaffuz (IPA)</span><input name="ipa" autocomplete="off"></label>
+      <label class="field"><span class="label">Örnek cümle</span><textarea name="example" rows="2"></textarea></label>
+      <label class="field"><span class="label">Örneğin Türkçesi</span><textarea name="exampleTr" rows="2"></textarea></label>
+      <label class="field"><span class="label">Not</span><input name="note" autocomplete="off"></label>
+      <label class="field"><span class="label">Etiketler (virgülle)</span><input name="tags" list="tag-list" autocomplete="off"></label>
+      <p id="edit-srs" class="muted small"></p>
+      <p id="edit-error" class="error" role="alert"></p>
+      <div class="row wrap">
+        <button class="btn btn-primary" value="save" id="edit-save">Kaydet</button>
+        <button class="btn btn-secondary" value="cancel" formnovalidate>Vazgeç</button>
+      </div>
+      <div class="row wrap edit-extra">
+        <button class="btn btn-ghost" value="reset" formnovalidate id="edit-reset">İlerlemeyi sıfırla</button>
+        <button class="btn btn-ghost danger" value="delete" formnovalidate id="edit-delete">Sil</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Onay penceresi -->
+  <dialog id="confirm-dialog">
+    <form method="dialog">
+      <p id="confirm-text"></p>
+      <div class="row wrap">
+        <button class="btn btn-again" value="ok" id="confirm-ok">Evet</button>
+        <button class="btn btn-secondary" value="cancel">Vazgeç</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" hidden><span id="toast-text"></span> <button id="toast-btn" class="link"></button></div>
+
+  <datalist id="pos-list">
+    <option value="isim"><option value="fiil"><option value="sıfat"><option value="zarf">
+    <option value="ifade"><option value="çok sözcüklü fiil"><option value="edat"><option value="bağlaç">
+  </datalist>
+  <datalist id="tag-list"></datalist>
+
+  <script src="js/srs.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/samples.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

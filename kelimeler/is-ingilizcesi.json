@@ -1,0 +1,1044 @@
+[
+ {
+  "word": "work on",
+  "meaning": "üzerinde çalışmak",
+  "pos": "fiil",
+  "example": "Yesterday, I worked on the Grocery Search API tests.",
+  "exampleTr": "Dün Grocery Search API testleri üzerinde çalıştım.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "finish / complete",
+  "meaning": "bitirmek / tamamlamak",
+  "pos": "fiil",
+  "example": "I completed the CBS test automation task yesterday.",
+  "exampleTr": "Dün CBS test otomasyonu görevini tamamladım.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "continue working on",
+  "meaning": "üzerinde çalışmaya devam etmek",
+  "pos": "ifade",
+  "example": "Today, I'll continue working on the regression tests.",
+  "exampleTr": "Bugün regresyon testleri üzerinde çalışmaya devam edeceğim.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "pick up a ticket",
+  "meaning": "bir işi üstlenmek",
+  "pos": "ifade",
+  "example": "I'll pick up the next Jira ticket after the standup.",
+  "exampleTr": "Standup'tan sonra sıradaki Jira kaydını üstleneceğim.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "make progress on",
+  "meaning": "bir işte ilerleme kaydetmek",
+  "pos": "ifade",
+  "example": "I made progress on the Python migration.",
+  "exampleTr": "Python geçişinde ilerleme kaydettim.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "be on track",
+  "meaning": "planlandığı gibi ilerlemek",
+  "pos": "ifade",
+  "example": "We're on track to finish testing this sprint.",
+  "exampleTr": "Bu sprintte testleri bitirmek için planlandığı gibi ilerliyoruz.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "follow up with",
+  "meaning": "biriyle tekrar iletişime geçip konuyu takip etmek",
+  "pos": "ifade",
+  "example": "I'll follow up with the Meal Search team after the standup.",
+  "exampleTr": "Standup'tan sonra Meal Search ekibiyle konuyu takip edeceğim.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "blocker",
+  "meaning": "işin ilerlemesini engelleyen durum",
+  "pos": "isim",
+  "example": "I don't have any blockers.",
+  "exampleTr": "Beni engelleyen bir durum yok.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "be blocked by",
+  "meaning": "bir nedenle ilerleyememek",
+  "pos": "ifade",
+  "example": "I'm blocked by a staging issue.",
+  "exampleTr": "Staging ortamındaki bir sorun yüzünden ilerleyemiyorum.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "be waiting for",
+  "meaning": "bir şeyi beklemek",
+  "pos": "ifade",
+  "example": "I'm waiting for the fix to be deployed to staging.",
+  "exampleTr": "Düzeltmenin staging ortamına dağıtılmasını bekliyorum.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "dependency",
+  "meaning": "bağımlılık",
+  "pos": "isim",
+  "example": "This ticket has a dependency on the Meal Product API.",
+  "exampleTr": "Bu kaydın Meal Product API'sine bağımlılığı var.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "unblock",
+  "meaning": "engeli kaldırmak",
+  "pos": "fiil",
+  "example": "Could you help me unblock this ticket?",
+  "exampleTr": "Bu kaydın önündeki engeli kaldırmama yardım eder misin?",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "handoff",
+  "meaning": "işi veya sorumluluğu devretme",
+  "pos": "isim",
+  "example": "I'll send the team a handoff with the test results.",
+  "exampleTr": "Ekibe test sonuçlarıyla birlikte bir devir notu göndereceğim.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "sync with",
+  "meaning": "görüşüp konuyu netleştirmek",
+  "pos": "ifade",
+  "example": "I'll sync with the backend team about the new response fields.",
+  "exampleTr": "Yeni yanıt alanları hakkında backend ekibiyle görüşüp netleştireceğim.",
+  "tags": [
+   "iş",
+   "daily standup"
+  ]
+ },
+ {
+  "word": "ticket",
+  "meaning": "iş kaydı",
+  "pos": "isim",
+  "example": "I updated the Jira ticket with the test results.",
+  "exampleTr": "Jira kaydını test sonuçlarıyla güncelledim.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "board / column",
+  "meaning": "pano / sütun",
+  "pos": "isim",
+  "example": "The ticket is in the QA column on the Search board.",
+  "exampleTr": "Kayıt, Search panosundaki QA sütununda.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "move to",
+  "meaning": "bir duruma veya sütuna taşımak",
+  "pos": "ifade",
+  "example": "I moved the ticket from In Progress to Ready for QA.",
+  "exampleTr": "Kaydı In Progress'ten Ready for QA'ya taşıdım.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "status",
+  "meaning": "durum",
+  "pos": "isim",
+  "example": "I changed the status to In Progress.",
+  "exampleTr": "Durumu In Progress olarak değiştirdim.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "assign a ticket to",
+  "meaning": "iş kaydını birine atamak",
+  "pos": "ifade",
+  "example": "I assigned the ticket to the backend developer.",
+  "exampleTr": "Kaydı backend geliştiricisine atadım.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "link two tickets",
+  "meaning": "iki iş kaydını bağlamak",
+  "pos": "ifade",
+  "example": "I linked the bug to the original story.",
+  "exampleTr": "Hatayı asıl story ile bağladım.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "blocks / is blocked by",
+  "meaning": "engelliyor / şu işe bağlı olduğu için ilerlemiyor",
+  "pos": "ifade",
+  "example": "This bug blocks the homepage search story.",
+  "exampleTr": "Bu hata, ana sayfa arama story'sini engelliyor.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "acceptance criteria",
+  "meaning": "kabul kriterleri",
+  "pos": "isim",
+  "example": "I checked the implementation against the acceptance criteria.",
+  "exampleTr": "Geliştirmeyi kabul kriterlerine göre kontrol ettim.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "out of scope",
+  "meaning": "kapsam dışı",
+  "pos": "ifade",
+  "example": "Performance testing is out of scope for this ticket.",
+  "exampleTr": "Performans testi bu kaydın kapsamı dışında.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "ready for QA",
+  "meaning": "test edilmeye hazır",
+  "pos": "ifade",
+  "example": "The change is deployed and ready for QA.",
+  "exampleTr": "Değişiklik dağıtıldı ve test edilmeye hazır.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "reopen a ticket",
+  "meaning": "iş kaydını yeniden açmak",
+  "pos": "ifade",
+  "example": "I reopened the ticket because the bug still occurs.",
+  "exampleTr": "Hata hâlâ oluştuğu için kaydı yeniden açtım.",
+  "tags": [
+   "iş",
+   "jira"
+  ]
+ },
+ {
+  "word": "backlog refinement",
+  "meaning": "iş listesindeki maddeleri netleştirme",
+  "pos": "isim",
+  "example": "Let's clarify the expected behavior during backlog refinement.",
+  "exampleTr": "Beklenen davranışı backlog refinement sırasında netleştirelim.",
+  "tags": [
+   "iş",
+   "sprint"
+  ]
+ },
+ {
+  "word": "estimate the effort",
+  "meaning": "gereken eforu tahmin etmek",
+  "pos": "ifade",
+  "example": "We need to estimate the testing effort for this story.",
+  "exampleTr": "Bu story için test eforunu tahmin etmemiz gerekiyor.",
+  "tags": [
+   "iş",
+   "sprint"
+  ]
+ },
+ {
+  "word": "carry over",
+  "meaning": "bir sonraki sprinte devretmek",
+  "pos": "çok sözcüklü fiil",
+  "example": "We'll carry this ticket over to the next sprint.",
+  "exampleTr": "Bu kaydı bir sonraki sprinte devredeceğiz.",
+  "tags": [
+   "iş",
+   "sprint"
+  ]
+ },
+ {
+  "word": "action item",
+  "meaning": "toplantı sonrası yapılacak iş",
+  "pos": "isim",
+  "example": "My action item is to document the flaky tests.",
+  "exampleTr": "Benim yapılacak işim, güvenilmez testleri belgelemek.",
+  "tags": [
+   "iş",
+   "sprint"
+  ]
+ },
+ {
+  "word": "reproduce a bug",
+  "meaning": "hatanın tekrar ortaya çıkmasını sağlamak",
+  "pos": "ifade",
+  "example": "I reproduced the bug on staging.",
+  "exampleTr": "Hatayı staging ortamında yeniden oluşturdum.",
+  "tags": [
+   "iş",
+   "bug triage"
+  ]
+ },
+ {
+  "word": "steps to reproduce",
+  "meaning": "hatayı tekrar oluşturma adımları",
+  "pos": "isim",
+  "example": "I added the steps to reproduce to the Jira ticket.",
+  "exampleTr": "Hatayı oluşturma adımlarını Jira kaydına ekledim.",
+  "tags": [
+   "iş",
+   "bug triage"
+  ]
+ },
+ {
+  "word": "expected behavior",
+  "meaning": "beklenen davranış",
+  "pos": "isim",
+  "example": "The API should return an empty list when there are no matches.",
+  "exampleTr": "Eşleşme olmadığında API boş bir liste döndürmeli.",
+  "tags": [
+   "iş",
+   "bug triage"
+  ]
+ },
+ {
+  "word": "actual behavior",
+  "meaning": "gözlenen davranış",
+  "pos": "isim",
+  "example": "The API returns a 500 error when there are no matches.",
+  "exampleTr": "Eşleşme olmadığında API 500 hatası döndürüyor.",
+  "tags": [
+   "iş",
+   "bug triage"
+  ]
+ },
+ {
+  "word": "intermittent issue",
+  "meaning": "ara sıra ortaya çıkan sorun",
+  "pos": "isim",
+  "example": "The timeout is intermittent and usually occurs under load.",
+  "exampleTr": "Zaman aşımı ara sıra oluyor ve genellikle yük altında ortaya çıkıyor.",
+  "tags": [
+   "iş",
+   "bug triage"
+  ]
+ },
+ {
+  "word": "root cause",
+  "meaning": "temel neden",
+  "pos": "isim",
+  "example": "We're investigating the root cause of the timeout.",
+  "exampleTr": "Zaman aşımının temel nedenini araştırıyoruz.",
+  "tags": [
+   "iş",
+   "bug triage"
+  ]
+ },
+ {
+  "word": "verify the fix",
+  "meaning": "düzeltmeyi doğrulamak",
+  "pos": "ifade",
+  "example": "I'll verify the fix on staging today.",
+  "exampleTr": "Düzeltmeyi bugün staging ortamında doğrulayacağım.",
+  "tags": [
+   "iş",
+   "bug triage"
+  ]
+ },
+ {
+  "word": "severity / priority",
+  "meaning": "hatanın etki düzeyi / çözüm önceliği",
+  "pos": "isim",
+  "example": "The bug has high severity, and we'll discuss its priority in triage.",
+  "exampleTr": "Hatanın etki düzeyi yüksek; önceliğini triage'da konuşacağız.",
+  "tags": [
+   "iş",
+   "bug triage"
+  ]
+ },
+ {
+  "word": "endpoint",
+  "meaning": "API uç noktası",
+  "pos": "isim",
+  "example": "I tested the grocery search endpoint with different queries.",
+  "exampleTr": "Market arama uç noktasını farklı sorgularla test ettim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "request payload",
+  "meaning": "isteğin gövdesindeki veri",
+  "pos": "isim",
+  "example": "I updated the request payload to include the new field.",
+  "exampleTr": "İstek gövdesini yeni alanı içerecek şekilde güncelledim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "response schema",
+  "meaning": "yanıt şeması",
+  "pos": "isim",
+  "example": "I validated the response schema against the API contract.",
+  "exampleTr": "Yanıt şemasını API sözleşmesine göre doğruladım.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "assertion",
+  "meaning": "testte yapılan doğrulama",
+  "pos": "isim",
+  "example": "I added an assertion for the HTTP status code.",
+  "exampleTr": "HTTP durum kodu için bir doğrulama ekledim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "edge case",
+  "meaning": "nadir veya sınırda kalan senaryo",
+  "pos": "isim",
+  "example": "I added an edge case for an empty search query.",
+  "exampleTr": "Boş arama sorgusu için bir uç durum senaryosu ekledim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "test coverage",
+  "meaning": "test kapsamı",
+  "pos": "isim",
+  "example": "I improved test coverage for sponsored stores on the homepage.",
+  "exampleTr": "Ana sayfadaki sponsorlu mağazalar için test kapsamını artırdım.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "regression test",
+  "meaning": "değişiklik sonrası mevcut davranışı doğrulayan test",
+  "pos": "isim",
+  "example": "I ran the regression tests after the API change.",
+  "exampleTr": "API değişikliğinden sonra regresyon testlerini çalıştırdım.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "smoke test",
+  "meaning": "temel işlevlerin çalıştığını kontrol eden hızlı test",
+  "pos": "isim",
+  "example": "I ran smoke tests after the deployment.",
+  "exampleTr": "Dağıtımdan sonra smoke testleri çalıştırdım.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "flaky test",
+  "meaning": "aynı koşullarda bazen geçen bazen başarısız olan test",
+  "pos": "isim",
+  "example": "I'm investigating a flaky test in the CI pipeline.",
+  "exampleTr": "CI pipeline'ındaki güvenilmez bir testi inceliyorum.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "mock a service",
+  "meaning": "bir servisin yanıtlarını taklit etmek",
+  "pos": "ifade",
+  "example": "I mocked the downstream service with WireMock.",
+  "exampleTr": "Bağlı servisi WireMock ile taklit ettim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "contract test",
+  "meaning": "servisler arasındaki sözleşmeyi doğrulayan test",
+  "pos": "isim",
+  "example": "I added a Pact contract test for the search response.",
+  "exampleTr": "Arama yanıtı için bir Pact sözleşme testi ekledim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "test data",
+  "meaning": "test verisi",
+  "pos": "isim",
+  "example": "I prepared test data for stores with different opening hours.",
+  "exampleTr": "Farklı çalışma saatleri olan mağazalar için test verisi hazırladım.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "bucket",
+  "meaning": "Couchbase veri bölmesi",
+  "pos": "isim",
+  "example": "I updated the tests to use the new Couchbase bucket.",
+  "exampleTr": "Testleri yeni Couchbase bucket'ını kullanacak şekilde güncelledim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "data structure",
+  "meaning": "veri yapısı",
+  "pos": "isim",
+  "example": "The restaurant data structure changed, so I updated the test fixtures.",
+  "exampleTr": "Restoran veri yapısı değişti, bu yüzden test fixture'larını güncelledim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "test fixture",
+  "meaning": "test için önceden hazırlanan veri veya ortam",
+  "pos": "isim",
+  "example": "I updated the test fixtures after the schema change.",
+  "exampleTr": "Şema değişikliğinden sonra test fixture'larını güncelledim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "automate a scenario",
+  "meaning": "bir senaryoyu otomatikleştirmek",
+  "pos": "ifade",
+  "example": "I automated the no-results scenario in Behave.",
+  "exampleTr": "Sonuç bulunamadı senaryosunu Behave ile otomatikleştirdim.",
+  "tags": [
+   "iş",
+   "API & otomasyon"
+  ]
+ },
+ {
+  "word": "pipeline",
+  "meaning": "otomatik iş akışı",
+  "pos": "isim",
+  "example": "The GitLab pipeline failed during the integration tests.",
+  "exampleTr": "GitLab pipeline'ı entegrasyon testleri sırasında başarısız oldu.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "rerun the job",
+  "meaning": "işi yeniden çalıştırmak",
+  "pos": "ifade",
+  "example": "I reran the job after fixing the test data.",
+  "exampleTr": "Test verisini düzelttikten sonra işi yeniden çalıştırdım.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "merge request",
+  "meaning": "birleştirme isteği",
+  "pos": "isim",
+  "example": "I opened a merge request for the new test scenarios.",
+  "exampleTr": "Yeni test senaryoları için bir merge request açtım.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "deploy to staging",
+  "meaning": "test ortamına dağıtmak",
+  "pos": "ifade",
+  "example": "The backend team deployed the fix to staging.",
+  "exampleTr": "Backend ekibi düzeltmeyi staging ortamına dağıttı.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "roll back",
+  "meaning": "önceki sürüme dönmek",
+  "pos": "çok sözcüklü fiil",
+  "example": "We rolled back the deployment after the error rate increased.",
+  "exampleTr": "Hata oranı artınca dağıtımı geri aldık.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "load test",
+  "meaning": "yük testi",
+  "pos": "isim",
+  "example": "I ran a load test on the search endpoint.",
+  "exampleTr": "Arama uç noktasında bir yük testi çalıştırdım.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "latency",
+  "meaning": "yanıt gecikmesi",
+  "pos": "isim",
+  "example": "Search latency increased under heavy load.",
+  "exampleTr": "Yoğun yük altında arama gecikmesi arttı.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "throughput",
+  "meaning": "birim zamanda işlenen istek sayısı",
+  "pos": "isim",
+  "example": "We measured throughput in requests per second.",
+  "exampleTr": "Throughput'u saniyedeki istek sayısı olarak ölçtük.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "error rate",
+  "meaning": "hata oranı",
+  "pos": "isim",
+  "example": "The error rate went down after the fix.",
+  "exampleTr": "Düzeltmeden sonra hata oranı düştü.",
+  "tags": [
+   "iş",
+   "CI/CD"
+  ]
+ },
+ {
+  "word": "Yesterday I finished…",
+  "meaning": "Dün … bitirdim.",
+  "pos": "ifade",
+  "example": "Yesterday I finished the login tests.",
+  "exampleTr": "Dün giriş testlerini bitirdim.",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "Today I'm going to…",
+  "meaning": "Bugün … yapacağım.",
+  "pos": "ifade",
+  "example": "Today I'm going to review the test cases.",
+  "exampleTr": "Bugün test senaryolarını gözden geçireceğim.",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "Nothing blocking me.",
+  "meaning": "Beni engelleyen bir şey yok.",
+  "pos": "ifade",
+  "example": "Nothing blocking me, everything is on track.",
+  "exampleTr": "Beni engelleyen bir şey yok, her şey yolunda.",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "Can we take this offline?",
+  "meaning": "Bunu toplantıdan sonra ayrıca konuşalım mı?",
+  "pos": "ifade",
+  "example": "This is a long topic. Can we take this offline?",
+  "exampleTr": "Bu uzun bir konu. Toplantıdan sonra ayrıca konuşalım mı?",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "quick question",
+  "meaning": "kısa bir soru",
+  "pos": "ifade",
+  "example": "Quick question: which environment should I use?",
+  "exampleTr": "Kısa bir soru: hangi ortamı kullanmalıyım?",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "heads-up",
+  "meaning": "önceden haber, uyarı",
+  "pos": "isim",
+  "example": "Just a heads-up: staging will be down tomorrow.",
+  "exampleTr": "Haberiniz olsun: staging yarın kapalı olacak.",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "ETA (estimated time of arrival)",
+  "meaning": "tahmini bitiş / varış zamanı",
+  "pos": "kısaltma",
+  "example": "What's the ETA for the fix?",
+  "exampleTr": "Düzeltmenin tahmini bitiş zamanı ne?",
+  "tags": [
+   "iş",
+   "sprint",
+   "öneri"
+  ]
+ },
+ {
+  "word": "deadline",
+  "meaning": "son teslim tarihi",
+  "pos": "isim",
+  "example": "The deadline for this feature is Friday.",
+  "exampleTr": "Bu özelliğin son teslim tarihi cuma.",
+  "tags": [
+   "iş",
+   "sprint",
+   "öneri"
+  ]
+ },
+ {
+  "word": "priority",
+  "meaning": "öncelik",
+  "pos": "isim",
+  "example": "This bug is our top priority.",
+  "exampleTr": "Bu hata en öncelikli işimiz.",
+  "tags": [
+   "iş",
+   "bug triage",
+   "öneri"
+  ]
+ },
+ {
+  "word": "workaround",
+  "meaning": "geçici çözüm",
+  "pos": "isim",
+  "example": "There is a workaround until the fix is ready.",
+  "exampleTr": "Düzeltme hazır olana kadar geçici bir çözüm var.",
+  "tags": [
+   "iş",
+   "bug triage",
+   "öneri"
+  ]
+ },
+ {
+  "word": "regression",
+  "meaning": "önceden çalışan bir özelliğin bozulması",
+  "pos": "isim",
+  "example": "This looks like a regression from the last release.",
+  "exampleTr": "Bu, son sürümden kaynaklanan bir gerileme gibi görünüyor.",
+  "tags": [
+   "iş",
+   "bug triage",
+   "öneri"
+  ]
+ },
+ {
+  "word": "It works on my machine.",
+  "meaning": "Benim bilgisayarımda çalışıyor.",
+  "pos": "ifade",
+  "example": "It works on my machine, but it fails in CI.",
+  "exampleTr": "Benim bilgisayarımda çalışıyor ama CI'da başarısız oluyor.",
+  "tags": [
+   "iş",
+   "bug triage",
+   "öneri"
+  ]
+ },
+ {
+  "word": "duplicate",
+  "meaning": "aynı kaydın kopyası",
+  "pos": "isim",
+  "example": "I closed the ticket because it's a duplicate.",
+  "exampleTr": "Kayıt bir kopyası olduğu için kapattım.",
+  "tags": [
+   "iş",
+   "jira",
+   "öneri"
+  ]
+ },
+ {
+  "word": "can't reproduce",
+  "meaning": "hatayı yeniden oluşturamamak",
+  "pos": "ifade",
+  "example": "I can't reproduce the issue on my side.",
+  "exampleTr": "Sorunu kendi tarafımda yeniden oluşturamıyorum.",
+  "tags": [
+   "iş",
+   "bug triage",
+   "öneri"
+  ]
+ },
+ {
+  "word": "log",
+  "meaning": "kayıt (sistem günlüğü)",
+  "pos": "isim",
+  "example": "Can you send me the error log?",
+  "exampleTr": "Bana hata kaydını gönderebilir misin?",
+  "tags": [
+   "iş",
+   "API testing",
+   "öneri"
+  ]
+ },
+ {
+  "word": "status code",
+  "meaning": "durum kodu (HTTP)",
+  "pos": "isim",
+  "example": "The endpoint returns a 401 status code without a token.",
+  "exampleTr": "Uç nokta token olmadan 401 durum kodu döndürüyor.",
+  "tags": [
+   "iş",
+   "API testing",
+   "öneri"
+  ]
+ },
+ {
+  "word": "header",
+  "meaning": "başlık (HTTP isteğinde)",
+  "pos": "isim",
+  "example": "Add the authorization header to the request.",
+  "exampleTr": "İsteğe yetkilendirme başlığını ekle.",
+  "tags": [
+   "iş",
+   "API testing",
+   "öneri"
+  ]
+ },
+ {
+  "word": "query parameter",
+  "meaning": "sorgu parametresi",
+  "pos": "isim",
+  "example": "The query parameter is missing in the URL.",
+  "exampleTr": "URL'de sorgu parametresi eksik.",
+  "tags": [
+   "iş",
+   "API testing",
+   "öneri"
+  ]
+ },
+ {
+  "word": "timeout",
+  "meaning": "zaman aşımı",
+  "pos": "isim",
+  "example": "The request failed with a timeout after 30 seconds.",
+  "exampleTr": "İstek 30 saniye sonra zaman aşımıyla başarısız oldu.",
+  "tags": [
+   "iş",
+   "API testing",
+   "öneri"
+  ]
+ },
+ {
+  "word": "test case",
+  "meaning": "test senaryosu",
+  "pos": "isim",
+  "example": "I wrote ten new test cases for the checkout flow.",
+  "exampleTr": "Ödeme akışı için on yeni test senaryosu yazdım.",
+  "tags": [
+   "iş",
+   "test automation",
+   "öneri"
+  ]
+ },
+ {
+  "word": "test suite",
+  "meaning": "test paketi",
+  "pos": "isim",
+  "example": "The whole test suite takes twenty minutes.",
+  "exampleTr": "Tüm test paketi yirmi dakika sürüyor.",
+  "tags": [
+   "iş",
+   "test automation",
+   "öneri"
+  ]
+ },
+ {
+  "word": "pass / fail",
+  "meaning": "(test) geçmek / kalmak",
+  "pos": "fiil",
+  "example": "Two tests failed and the rest passed.",
+  "exampleTr": "İki test kaldı, geri kalanı geçti.",
+  "tags": [
+   "iş",
+   "test automation",
+   "öneri"
+  ]
+ },
+ {
+  "word": "manual testing",
+  "meaning": "manuel test",
+  "pos": "isim",
+  "example": "We still do some manual testing before release.",
+  "exampleTr": "Yayından önce hâlâ biraz manuel test yapıyoruz.",
+  "tags": [
+   "iş",
+   "test automation",
+   "öneri"
+  ]
+ },
+ {
+  "word": "release",
+  "meaning": "sürüm / yayına alma",
+  "pos": "isim",
+  "example": "The next release is planned for Monday.",
+  "exampleTr": "Bir sonraki sürüm pazartesiye planlandı.",
+  "tags": [
+   "iş",
+   "sprint",
+   "öneri"
+  ]
+ },
+ {
+  "word": "retro (retrospective)",
+  "meaning": "sprint değerlendirme toplantısı",
+  "pos": "isim",
+  "example": "Let's discuss this in the retro.",
+  "exampleTr": "Bunu retroda konuşalım.",
+  "tags": [
+   "iş",
+   "sprint",
+   "öneri"
+  ]
+ },
+ {
+  "word": "story points",
+  "meaning": "hikâye puanı (iş büyüklüğü tahmini)",
+  "pos": "isim",
+  "example": "We gave this story five story points.",
+  "exampleTr": "Bu story'ye beş hikâye puanı verdik.",
+  "tags": [
+   "iş",
+   "sprint",
+   "öneri"
+  ]
+ },
+ {
+  "word": "I'm not sure I follow.",
+  "meaning": "Tam anlayamadım.",
+  "pos": "ifade",
+  "example": "Sorry, I'm not sure I follow. Can you explain again?",
+  "exampleTr": "Kusura bakma, tam anlayamadım. Tekrar açıklar mısın?",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "Could you repeat that, please?",
+  "meaning": "Tekrar eder misin, lütfen?",
+  "pos": "ifade",
+  "example": "The connection is bad. Could you repeat that, please?",
+  "exampleTr": "Bağlantı kötü. Tekrar eder misin, lütfen?",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "Let me check and get back to you.",
+  "meaning": "Kontrol edip sana dönerim.",
+  "pos": "ifade",
+  "example": "I don't know yet. Let me check and get back to you.",
+  "exampleTr": "Henüz bilmiyorum. Kontrol edip sana dönerim.",
+  "tags": [
+   "iş",
+   "daily standup",
+   "öneri"
+  ]
+ },
+ {
+  "word": "in progress",
+  "meaning": "devam ediyor, üzerinde çalışılıyor",
+  "pos": "ifade",
+  "example": "The API tests are still in progress.",
+  "exampleTr": "API testleri hâlâ devam ediyor.",
+  "tags": [
+   "iş",
+   "jira",
+   "öneri"
+  ]
+ }
+]

@@ -1,0 +1,9665 @@
+[
+ {
+  "word": "a bottle of",
+  "meaning": "bir şişe",
+  "pos": "ifade",
+  "example": "Can I have a bottle of water, please?",
+  "exampleTr": "Bir şişe su alabilir miyim, lütfen?",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ə ˈbɒtl əv/"
+ },
+ {
+  "word": "badly",
+  "meaning": "kötü bir şekilde",
+  "pos": "zarf",
+  "example": "I like playing the guitar, but I play badly.",
+  "exampleTr": "Gitar çalmayı seviyorum ama kötü çalıyorum.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈbædli/"
+ },
+ {
+  "word": "behaviour",
+  "meaning": "davranış",
+  "pos": "isim",
+  "example": "The Dolphin Research Project studies dolphins' behaviour.",
+  "exampleTr": "Dolphin Research Project yunusların davranışlarını inceliyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/bɪˈheɪvjə(r)/"
+ },
+ {
+  "word": "contact",
+  "meaning": "iletişime geçmek",
+  "pos": "fiil",
+  "example": "Please contact me, so we can speak English to each other.",
+  "exampleTr": "Lütfen benimle iletişime geç, böylece birbirimizle İngilizce konuşabiliriz.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈkɒntækt/"
+ },
+ {
+  "word": "cost",
+  "meaning": "tutmak / mal olmak",
+  "pos": "fiil",
+  "example": "How much does it cost?",
+  "exampleTr": "Bu ne kadar tutuyor?",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/kɒst/"
+ },
+ {
+  "word": "each other",
+  "meaning": "birbirini / birbirine",
+  "pos": "zamir",
+  "example": "My friend and I speak Spanish to each other.",
+  "exampleTr": "Arkadaşım ve ben birbirimizle İspanyolca konuşuruz.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/iːtʃ ˈʌðə(r)/"
+ },
+ {
+  "word": "enthusiastic",
+  "meaning": "hevesli",
+  "pos": "sıfat",
+  "example": "We want enthusiastic English teachers for our summer school.",
+  "exampleTr": "Yaz okulumuz için hevesli İngilizce öğretmenleri arıyoruz.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ɪnˌθjuːziˈæstɪk/"
+ },
+ {
+  "word": "goldfish",
+  "meaning": "japon balığı",
+  "pos": "isim",
+  "example": "Comet the goldfish can play football and basketball.",
+  "exampleTr": "Japon balığı Comet futbol ve basketbol oynayabiliyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈɡəʊldfɪʃ/"
+ },
+ {
+  "word": "guide",
+  "meaning": "rehber",
+  "pos": "isim",
+  "example": "My mother is a tour guide in Cambridge.",
+  "exampleTr": "Annem Cambridge'de tur rehberi.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ɡaɪd/"
+ },
+ {
+  "word": "interest",
+  "meaning": "ilgi",
+  "pos": "isim",
+  "example": "Do you have a lot of interests?",
+  "exampleTr": "Birçok ilgi alanın var mı?",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈɪntrəst/"
+ },
+ {
+  "word": "interested in",
+  "meaning": "… ile ilgilenmek",
+  "pos": "sıfat",
+  "example": "She is very interested in Koko.",
+  "exampleTr": "Koko ile çok ilgileniyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈɪntrəstɪd ɪn/",
+  "note": "be interested in + isim veya fiil-ing."
+ },
+ {
+  "word": "lost",
+  "meaning": "kaybolmuş",
+  "pos": "sıfat",
+  "example": "I'm lost. Can you tell me the way to the station?",
+  "exampleTr": "Kayboldum. Bana istasyonun yolunu tarif edebilir misin?",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/lɒst/"
+ },
+ {
+  "word": "make things",
+  "meaning": "bir şeyler yapmak",
+  "pos": "ifade",
+  "example": "My sister often makes things to give as presents.",
+  "exampleTr": "Kız kardeşim sık sık hediye olarak vermek için bir şeyler yapar.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈmeɪk θɪŋz/"
+ },
+ {
+  "word": "nobody",
+  "meaning": "hiç kimse",
+  "pos": "zamir",
+  "example": "Nobody in our group goes to work by ferry.",
+  "exampleTr": "Grubumuzda hiç kimse işe vapurla gitmiyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈnəʊbədi/"
+ },
+ {
+  "word": "paintbrush",
+  "meaning": "boya fırçası",
+  "pos": "isim",
+  "example": "Koko can use a paintbrush.",
+  "exampleTr": "Koko boya fırçası kullanabiliyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈpeɪntbrʌʃ/"
+ },
+ {
+  "word": "article",
+  "meaning": "makale / yazı",
+  "pos": "isim",
+  "example": "This is an interesting article about people from history.",
+  "exampleTr": "Bu, tarihteki insanlar hakkında ilginç bir makale.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈɑːtɪkl/"
+ },
+ {
+  "word": "carpenter",
+  "meaning": "marangoz",
+  "pos": "isim",
+  "example": "Wnek ˛ was a carpenter and had no school education.",
+  "exampleTr": "Wnęk bir marangozdu ve hiç okula gitmemişti.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈkɑːpəntə(r)/"
+ },
+ {
+  "word": "century",
+  "meaning": "yüzyıl",
+  "pos": "isim",
+  "example": "The Brothers Grimm lived in the 19th century.",
+  "exampleTr": "Grimm Kardeşler 19. yüzyılda yaşadı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈsentʃəri/"
+ },
+ {
+  "word": "collect",
+  "meaning": "toplamak",
+  "pos": "fiil",
+  "example": "They were interested in tales and started to collect them.",
+  "exampleTr": "Masallarla ilgileniyorlardı ve onları toplamaya başladılar.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/kəˈlekt/"
+ },
+ {
+  "word": "foundation",
+  "meaning": "vakıf / kuruluş",
+  "pos": "isim",
+  "example": "They use the Gates Foundation to help poor people.",
+  "exampleTr": "Yoksul insanlara yardım etmek için Gates Vakfı'nı kullanıyorlar.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/faʊnˈdeɪʃn/"
+ },
+ {
+  "word": "glider",
+  "meaning": "planör",
+  "pos": "isim",
+  "example": "He wanted to make the world's first glider.",
+  "exampleTr": "Dünyanın ilk planörünü yapmak istiyordu.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈɡlaɪdə(r)/"
+ },
+ {
+  "word": "return",
+  "meaning": "geri dönmek",
+  "pos": "fiil",
+  "example": "When she returned to the USA, she talked to people about her travels.",
+  "exampleTr": "ABD'ye döndüğünde insanlara yolculuklarını anlattı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/rɪˈtɜːn/"
+ },
+ {
+  "word": "storyteller",
+  "meaning": "hikâye anlatıcısı",
+  "pos": "isim",
+  "example": "Hans Christian Andersen was a famous storyteller from Denmark.",
+  "exampleTr": "Hans Christian Andersen, Danimarkalı ünlü bir hikâye anlatıcısıydı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈstɔːritelə(r)/"
+ },
+ {
+  "word": "tale",
+  "meaning": "masal",
+  "pos": "isim",
+  "example": "He wrote tales for children.",
+  "exampleTr": "Çocuklar için masallar yazdı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/teɪl/"
+ },
+ {
+  "word": "a day off",
+  "meaning": "izin günü",
+  "pos": "isim",
+  "example": "I didn't go to work yesterday – it was my day off.",
+  "exampleTr": "Dün işe gitmedim, izin günümdü.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ə ˌdeɪ ˈɒf/"
+ },
+ {
+  "word": "cost",
+  "meaning": "mal olmak",
+  "pos": "isim",
+  "example": "Normally the tip is between 10 and 20% of the cost of the meal.",
+  "exampleTr": "Normalde bahşiş, yemek ücretinin %10 ile %20'si arasındadır.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/kɒst/"
+ },
+ {
+  "word": "excuse",
+  "meaning": "bahane",
+  "pos": "isim",
+  "example": "What's your excuse for being late?",
+  "exampleTr": "Geç kalmak için bahanen ne?",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ɪkˈskjuːs/"
+ },
+ {
+  "word": "get ill",
+  "meaning": "hastalanmak",
+  "pos": "ifade",
+  "example": "He had a good holiday, but he got ill in Tangiers.",
+  "exampleTr": "Güzel bir tatil geçirdi ama Tanca'da hastalandı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ɡet ˈɪl/"
+ },
+ {
+  "word": "happen",
+  "meaning": "olmak / meydana gelmek",
+  "pos": "fiil",
+  "example": "When did it happen?",
+  "exampleTr": "Bu ne zaman oldu?",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈhæpən/"
+ },
+ {
+  "word": "in fact",
+  "meaning": "aslında",
+  "pos": "zarf",
+  "example": "In fact, one or two of the bands were terrible.",
+  "exampleTr": "Aslında, grupların bir ikisi berbattı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ɪn ˈfækt/"
+ },
+ {
+  "word": "meat",
+  "meaning": "et",
+  "pos": "isim",
+  "example": "We need some meat for the barbecue.",
+  "exampleTr": "Mangal için biraz ete ihtiyacımız var.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/miːt/"
+ },
+ {
+  "word": "miss (the train)",
+  "meaning": "treni kaçırmak",
+  "pos": "fiil",
+  "example": "I was late for work because I missed the train.",
+  "exampleTr": "Treni kaçırdığım için işe geç kaldım.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/mɪs/"
+ },
+ {
+  "word": "mistake",
+  "meaning": "hata",
+  "pos": "isim",
+  "example": "The waiter thought it was a mistake.",
+  "exampleTr": "Garson bunun bir hata olduğunu düşündü.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/mɪˈsteɪk/"
+ },
+ {
+  "word": "realize",
+  "meaning": "fark etmek",
+  "pos": "fiil",
+  "example": "He realized his mistake later.",
+  "exampleTr": "Hatasını daha sonra fark etti.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈrɪəlaɪz/"
+ },
+ {
+  "word": "receipt",
+  "meaning": "fiş / makbuz",
+  "pos": "isim",
+  "example": "Mr Kinney wants to find the credit card receipt.",
+  "exampleTr": "Bay Kinney kredi kartı fişini bulmak istiyor.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/rɪˈsiːt/"
+ },
+ {
+  "word": "retirement",
+  "meaning": "emeklilik",
+  "pos": "isim",
+  "example": "He needs some money for his retirement.",
+  "exampleTr": "Emekliliği için biraz paraya ihtiyacı var.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/rɪˈtaɪəmənt/"
+ },
+ {
+  "word": "subtropical",
+  "meaning": "subtropikal",
+  "pos": "sıfat",
+  "example": "Auckland has subtropical weather.",
+  "exampleTr": "Auckland'ın subtropikal bir iklimi var.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˌsʌbˈtrɒpɪkl/"
+ },
+ {
+  "word": "terrible",
+  "meaning": "berbat",
+  "pos": "sıfat",
+  "example": "I had a terrible day yesterday.",
+  "exampleTr": "Dün berbat bir gün geçirdim.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈterəbl/"
+ },
+ {
+  "word": "throw away",
+  "meaning": "çöpe atmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "The waiter threw away the bill.",
+  "exampleTr": "Garson hesabı çöpe attı.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˌθrəʊ əˈweɪ/"
+ },
+ {
+  "word": "chance",
+  "meaning": "şans / fırsat",
+  "pos": "isim",
+  "example": "Next year, she has a chance to go to Europe.",
+  "exampleTr": "Gelecek yıl Avrupa'ya gitme fırsatı var.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/tʃɑːns/"
+ },
+ {
+  "word": "chips",
+  "meaning": "patates kızartması",
+  "pos": "çoğul isim",
+  "example": "Fish and chips is a traditional British dinner.",
+  "exampleTr": "Balık ve patates kızartması geleneksel bir İngiliz akşam yemeğidir.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/tʃɪps/"
+ },
+ {
+  "word": "croissant",
+  "meaning": "kruvasan",
+  "pos": "isim",
+  "example": "I sometimes have a chocolate croissant for breakfast.",
+  "exampleTr": "Kahvaltıda bazen çikolatalı kruvasan yerim.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈkrwæsɒ̃/"
+ },
+ {
+  "word": "filling",
+  "meaning": "iç malzeme / dolgu",
+  "pos": "isim",
+  "example": "Moi-ji is a kind of rice cake with a sweet filling.",
+  "exampleTr": "Moi-ji, tatlı iç dolgusu olan bir tür pirinç keki.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈfɪlɪŋ/"
+ },
+ {
+  "word": "in three days",
+  "meaning": "üç gün sonra",
+  "pos": "zarf",
+  "example": "She's going to visit her friends in Spain in three days.",
+  "exampleTr": "Üç gün sonra İspanya'daki arkadaşlarını ziyaret edecek.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ɪn ˌθriː ˈdeɪz/",
+  "note": "Şu andan üç gün sonrasını anlatır."
+ },
+ {
+  "word": "invitation",
+  "meaning": "davet / davetiye",
+  "pos": "isim",
+  "example": "Thank you very much for the invitation.",
+  "exampleTr": "Davetiniz için çok teşekkür ederim.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˌɪnvɪˈteɪʃn/"
+ },
+ {
+  "word": "move abroad",
+  "meaning": "yurt dışına taşınmak",
+  "pos": "ifade",
+  "example": "We're going to move abroad.",
+  "exampleTr": "Yurt dışına taşınacağız.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˌmuːv əˈbrɔːd/"
+ },
+ {
+  "word": "probably",
+  "meaning": "muhtemelen",
+  "pos": "zarf",
+  "example": "My father is probably going to change jobs.",
+  "exampleTr": "Babam muhtemelen iş değiştirecek.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ˈprɒbəbli/"
+ },
+ {
+  "word": "snack",
+  "meaning": "atıştırmalık",
+  "pos": "isim",
+  "example": "It's very popular with coffee as a snack.",
+  "exampleTr": "Kahvenin yanında atıştırmalık olarak çok sevilir.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/snæk/"
+ },
+ {
+  "word": "the day after tomorrow",
+  "meaning": "öbür gün / yarından sonraki gün",
+  "pos": "zarf",
+  "example": "The day after tomorrow my parents and my brother are going to visit me.",
+  "exampleTr": "Öbür gün annemle babam ve erkek kardeşim beni ziyarete gelecek.",
+  "tags": [
+   "A1",
+   "günlük",
+   "öncelikli"
+  ],
+  "ipa": "/ðə ˌdeɪ ɑːftə(r) təˈmɒrəʊ/"
+ },
+ {
+  "word": "again",
+  "meaning": "tekrar",
+  "pos": "zarf",
+  "example": "Say it again, please.",
+  "exampleTr": "Tekrar söyler misin, lütfen?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈɡen/",
+  "note": "Genellikle cümlenin sonunda gelir."
+ },
+ {
+  "word": "answer",
+  "meaning": "cevap",
+  "pos": "isim",
+  "example": "What's the answer?",
+  "exampleTr": "Cevap ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɑːnsə(r)/"
+ },
+ {
+  "word": "answer",
+  "meaning": "cevaplamak",
+  "pos": "fiil",
+  "example": "Answer the question.",
+  "exampleTr": "Soruyu cevapla.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɑːnsə(r)/"
+ },
+ {
+  "word": "ask",
+  "meaning": "sormak",
+  "pos": "fiil",
+  "example": "Ask me a question.",
+  "exampleTr": "Bana bir soru sor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɑːsk/"
+ },
+ {
+  "word": "check",
+  "meaning": "kontrol etmek",
+  "pos": "fiil",
+  "example": "Check your answer again.",
+  "exampleTr": "Cevabını tekrar kontrol et.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tʃek/"
+ },
+ {
+  "word": "circle",
+  "meaning": "daire içine almak",
+  "pos": "fiil",
+  "example": "Circle the correct word.",
+  "exampleTr": "Doğru kelimeyi daire içine al.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsɜːkl/"
+ },
+ {
+  "word": "compare",
+  "meaning": "karşılaştırmak",
+  "pos": "fiil",
+  "example": "Compare your answers.",
+  "exampleTr": "Cevaplarınızı karşılaştırın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kəmˈpeə(r)/",
+  "note": "compare A with/to B veya compare + çoğul isim"
+ },
+ {
+  "word": "complete",
+  "meaning": "tamamlamak",
+  "pos": "fiil",
+  "example": "Complete the sentence.",
+  "exampleTr": "Cümleyi tamamla.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kəmˈpliːt/"
+ },
+ {
+  "word": "conversation",
+  "meaning": "konuşma / sohbet",
+  "pos": "isim",
+  "example": "Listen to the conversation.",
+  "exampleTr": "Konuşmayı dinle.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌkɒnvəˈseɪʃn/"
+ },
+ {
+  "word": "correct",
+  "meaning": "doğru",
+  "pos": "sıfat",
+  "example": "Is this answer correct?",
+  "exampleTr": "Bu cevap doğru mu?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kəˈrekt/"
+ },
+ {
+  "word": "correct",
+  "meaning": "düzeltmek",
+  "pos": "fiil",
+  "example": "Correct the error in the sentence.",
+  "exampleTr": "Cümledeki hatayı düzelt.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kəˈrekt/"
+ },
+ {
+  "word": "exercise",
+  "meaning": "alıştırma",
+  "pos": "isim",
+  "example": "Do the exercise.",
+  "exampleTr": "Alıştırmayı yap.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈeksəsaɪz/"
+ },
+ {
+  "word": "find",
+  "meaning": "bulmak",
+  "pos": "fiil",
+  "example": "Find the mistake.",
+  "exampleTr": "Hatayı bul.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/faɪnd/"
+ },
+ {
+  "word": "full stop",
+  "meaning": "nokta (noktalama işareti)",
+  "pos": "isim",
+  "example": "Put a full stop at the end.",
+  "exampleTr": "Sonuna nokta koy.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌfʊl ˈstɒp/"
+ },
+ {
+  "word": "gap",
+  "meaning": "boşluk",
+  "pos": "isim",
+  "example": "Fill in the gaps with the correct words.",
+  "exampleTr": "Boşlukları doğru kelimelerle doldur.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡæp/",
+  "note": "fill in the gap / fill in the gaps"
+ },
+ {
+  "word": "help",
+  "meaning": "yardım etmek",
+  "pos": "fiil",
+  "example": "Can you help me?",
+  "exampleTr": "Bana yardım edebilir misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/help/"
+ },
+ {
+  "word": "listen",
+  "meaning": "dinlemek",
+  "pos": "fiil",
+  "example": "Listen to your partner.",
+  "exampleTr": "Partnerini dinle.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlɪsn/",
+  "note": "listen to + kişi/şey"
+ },
+ {
+  "word": "look at",
+  "meaning": "bakmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "Look at the picture.",
+  "exampleTr": "Resme bak.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlʊk æt/",
+  "note": "look at + bakılan şey"
+ },
+ {
+  "word": "mark",
+  "meaning": "işaretlemek",
+  "pos": "fiil",
+  "example": "Mark the correct answer.",
+  "exampleTr": "Doğru cevabı işaretle.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/mɑːk/"
+ },
+ {
+  "word": "match",
+  "meaning": "eşleştirmek",
+  "pos": "fiil",
+  "example": "Match the words to the pictures.",
+  "exampleTr": "Kelimeleri resimlerle eşleştir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/mætʃ/",
+  "note": "match A to B"
+ },
+ {
+  "word": "noun",
+  "meaning": "isim (sözcük türü)",
+  "pos": "isim",
+  "example": "Underline the nouns.",
+  "exampleTr": "İsimlerin altını çiz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/naʊn/"
+ },
+ {
+  "word": "order",
+  "meaning": "sıra / düzen",
+  "pos": "isim",
+  "example": "Put the words in the correct order.",
+  "exampleTr": "Kelimeleri doğru sıraya koy.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɔːdə(r)/"
+ },
+ {
+  "word": "partner",
+  "meaning": "eş / birlikte çalıştığın kişi",
+  "pos": "isim",
+  "example": "Work with your partner.",
+  "exampleTr": "Partnerinle çalış.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpɑːtnə(r)/"
+ },
+ {
+  "word": "practise",
+  "meaning": "pratik yapmak",
+  "pos": "fiil",
+  "example": "Practise speaking English with your partner.",
+  "exampleTr": "Partnerinle İngilizce konuşma pratiği yap.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpræktɪs/",
+  "note": "practise + fiil-ing. Amerikan İngilizcesinde practice yazılır."
+ },
+ {
+  "word": "prompt",
+  "meaning": "ipucu / yönlendirici ifade",
+  "pos": "isim",
+  "example": "Use the prompt to start your answer.",
+  "exampleTr": "Cevabına başlamak için ipucunu kullan.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/prɒmpt/"
+ },
+ {
+  "word": "put",
+  "meaning": "koymak",
+  "pos": "fiil",
+  "example": "Put the words in the correct order.",
+  "exampleTr": "Kelimeleri doğru sıraya koy.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pʊt/"
+ },
+ {
+  "word": "question",
+  "meaning": "soru",
+  "pos": "isim",
+  "example": "I have a question.",
+  "exampleTr": "Bir sorum var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkwestʃən/"
+ },
+ {
+  "word": "read",
+  "meaning": "okumak",
+  "pos": "fiil",
+  "example": "Read the sentence again.",
+  "exampleTr": "Cümleyi tekrar oku.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/riːd/"
+ },
+ {
+  "word": "recognize",
+  "meaning": "tanımak / fark etmek",
+  "pos": "fiil",
+  "example": "Do you recognize this word?",
+  "exampleTr": "Bu kelimeyi tanıyor musun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈrekəɡnaɪz/"
+ },
+ {
+  "word": "repeat",
+  "meaning": "tekrar etmek",
+  "pos": "fiil",
+  "example": "Repeat the correct word.",
+  "exampleTr": "Doğru kelimeyi tekrar et.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rɪˈpiːt/"
+ },
+ {
+  "word": "respond",
+  "meaning": "yanıt vermek",
+  "pos": "fiil",
+  "example": "Respond to the email.",
+  "exampleTr": "E-postaya yanıt ver.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rɪˈspɒnd/",
+  "note": "respond to + kişi/şey"
+ },
+ {
+  "word": "say",
+  "meaning": "söylemek",
+  "pos": "fiil",
+  "example": "Say your name.",
+  "exampleTr": "Adını söyle.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/seɪ/"
+ },
+ {
+  "word": "statement",
+  "meaning": "bildirim cümlesi / ifade",
+  "pos": "isim",
+  "example": "Is it a question or a statement?",
+  "exampleTr": "Bu bir soru mu yoksa bir bildirim cümlesi mi?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsteɪtmənt/"
+ },
+ {
+  "word": "stress",
+  "meaning": "vurgu",
+  "pos": "isim",
+  "example": "Mark the stress in the word.",
+  "exampleTr": "Kelimedeki vurguyu işaretle.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/stres/"
+ },
+ {
+  "word": "swap",
+  "meaning": "değiş tokuş etmek",
+  "pos": "fiil",
+  "example": "Swap your answers and compare them.",
+  "exampleTr": "Cevaplarınızı değiş tokuş edip karşılaştırın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/swɒp/",
+  "note": "swap + değiş tokuş edilen şey"
+ },
+ {
+  "word": "take turns",
+  "meaning": "sırayla yapmak",
+  "pos": "ifade",
+  "example": "Take turns reading the sentences.",
+  "exampleTr": "Cümleleri sırayla okuyun.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌteɪk ˈtɜːnz/",
+  "note": "take turns + fiil-ing"
+ },
+ {
+  "word": "talk",
+  "meaning": "konuşmak",
+  "pos": "fiil",
+  "example": "Talk to your partner.",
+  "exampleTr": "Partnerinle konuş.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tɔːk/",
+  "note": "talk to / talk with + kişi"
+ },
+ {
+  "word": "underline",
+  "meaning": "altını çizmek",
+  "pos": "fiil",
+  "example": "Underline the correct answer.",
+  "exampleTr": "Doğru cevabın altını çiz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌʌndəˈlaɪn/"
+ },
+ {
+  "word": "understand",
+  "meaning": "anlamak",
+  "pos": "fiil",
+  "example": "I don't understand the question.",
+  "exampleTr": "Soruyu anlamıyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌʌndəˈstænd/"
+ },
+ {
+  "word": "use",
+  "meaning": "kullanmak",
+  "pos": "fiil",
+  "example": "Use the correct word.",
+  "exampleTr": "Doğru kelimeyi kullan.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/juːz/"
+ },
+ {
+  "word": "with",
+  "meaning": "ile",
+  "pos": "edat",
+  "example": "Read with your partner.",
+  "exampleTr": "Partnerinle birlikte oku.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɪð/"
+ },
+ {
+  "word": "work",
+  "meaning": "çalışmak",
+  "pos": "fiil",
+  "example": "Work in pairs.",
+  "exampleTr": "İkili gruplar halinde çalışın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɜːk/",
+  "note": "work in pairs = ikili çalışmak"
+ },
+ {
+  "word": "write",
+  "meaning": "yazmak",
+  "pos": "fiil",
+  "example": "Write your name at the top.",
+  "exampleTr": "Adını en üste yaz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/raɪt/"
+ },
+ {
+  "word": "address",
+  "meaning": "adres",
+  "pos": "isim",
+  "example": "What is your home address?",
+  "exampleTr": "Ev adresin ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈdres/"
+ },
+ {
+  "word": "alphabet",
+  "meaning": "alfabe",
+  "pos": "isim",
+  "example": "The English alphabet has twenty-six letters.",
+  "exampleTr": "İngiliz alfabesinde yirmi altı harf vardır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈælfəbet/"
+ },
+ {
+  "word": "am",
+  "meaning": "ben …im",
+  "pos": "fiil",
+  "example": "I am here on holiday.",
+  "exampleTr": "Burada tatildeyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/æm/",
+  "note": "I ile kullanılır."
+ },
+ {
+  "word": "and",
+  "meaning": "ve",
+  "pos": "bağlaç",
+  "example": "'Nice to meet you.' 'And you.'",
+  "exampleTr": "\"Tanıştığıma memnun oldum.\" \"Ben de.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ənd/"
+ },
+ {
+  "word": "are",
+  "meaning": "…sın / …siniz / …ler",
+  "pos": "fiil",
+  "example": "Are you here to study?",
+  "exampleTr": "Burada okumak için mi bulunuyorsun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɑː(r)/",
+  "note": "You, we, they ve çoğul isimlerle kullanılır."
+ },
+ {
+  "word": "be",
+  "meaning": "olmak",
+  "pos": "fiil",
+  "example": "I want to be a doctor.",
+  "exampleTr": "Doktor olmak istiyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/biː/"
+ },
+ {
+  "word": "business",
+  "meaning": "iş",
+  "pos": "isim",
+  "example": "I'm here on business.",
+  "exampleTr": "Buraya iş için geldim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɪznəs/"
+ },
+ {
+  "word": "city",
+  "meaning": "şehir",
+  "pos": "isim",
+  "example": "What city are you from?",
+  "exampleTr": "Hangi şehirdensin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsɪti/"
+ },
+ {
+  "word": "country",
+  "meaning": "ülke",
+  "pos": "isim",
+  "example": "What country are you from?",
+  "exampleTr": "Hangi ülkedensin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkʌntri/"
+ },
+ {
+  "word": "day",
+  "meaning": "gün",
+  "pos": "isim",
+  "example": "Have a nice day.",
+  "exampleTr": "İyi günler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/deɪ/"
+ },
+ {
+  "word": "fine",
+  "meaning": "iyi",
+  "pos": "sıfat",
+  "example": "I'm fine, thanks.",
+  "exampleTr": "İyiyim, teşekkürler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/faɪn/"
+ },
+ {
+  "word": "first name",
+  "meaning": "ad",
+  "pos": "isim",
+  "example": "My first name is Anna.",
+  "exampleTr": "Adım Anna.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfɜːst neɪm/"
+ },
+ {
+  "word": "from",
+  "meaning": "…den / …dan",
+  "pos": "edat",
+  "example": "I'm from Bhutan.",
+  "exampleTr": "Bhutan'lıyım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/frəm/"
+ },
+ {
+  "word": "good morning",
+  "meaning": "günaydın",
+  "pos": "ifade",
+  "example": "Good morning. How are you?",
+  "exampleTr": "Günaydın. Nasılsın?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡʊd ˈmɔːnɪŋ/"
+ },
+ {
+  "word": "goodbye",
+  "meaning": "hoşça kal",
+  "pos": "ünlem",
+  "example": "'See you later.' 'Goodbye.'",
+  "exampleTr": "\"Sonra görüşürüz.\" \"Hoşça kal.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɡʊdˈbaɪ/"
+ },
+ {
+  "word": "great",
+  "meaning": "harika",
+  "pos": "sıfat",
+  "example": "New York is a great city!",
+  "exampleTr": "New York harika bir şehir!",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡreɪt/"
+ },
+ {
+  "word": "hello",
+  "meaning": "merhaba",
+  "pos": "ünlem",
+  "example": "Hello, I'm Alisa.",
+  "exampleTr": "Merhaba, ben Alisa.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/həˈləʊ/"
+ },
+ {
+  "word": "here",
+  "meaning": "burada",
+  "pos": "zarf",
+  "example": "Are you here on business?",
+  "exampleTr": "Burada iş için mi bulunuyorsun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hɪə(r)/"
+ },
+ {
+  "word": "hi",
+  "meaning": "selam",
+  "pos": "ünlem",
+  "example": "Hi, I'm Paul.",
+  "exampleTr": "Selam, ben Paul.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/haɪ/"
+ },
+ {
+  "word": "holiday",
+  "meaning": "tatil",
+  "pos": "isim",
+  "example": "I'm here on holiday.",
+  "exampleTr": "Burada tatildeyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhɒlədeɪ/"
+ },
+ {
+  "word": "hotel",
+  "meaning": "otel",
+  "pos": "isim",
+  "example": "We are in a hotel in Granada.",
+  "exampleTr": "Granada'da bir oteldeyiz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/həʊˈtel/"
+ },
+ {
+  "word": "how",
+  "meaning": "nasıl",
+  "pos": "zarf",
+  "example": "How do you spell that?",
+  "exampleTr": "Onu nasıl heceliyorsun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/haʊ/"
+ },
+ {
+  "word": "I",
+  "meaning": "ben",
+  "pos": "zamir",
+  "example": "I'm from Brazil.",
+  "exampleTr": "Brezilyalıyım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/aɪ/"
+ },
+ {
+  "word": "in",
+  "meaning": "içinde / …de",
+  "pos": "edat",
+  "example": "We're from Chennai in India.",
+  "exampleTr": "Hindistan'daki Chennai'deniz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪn/"
+ },
+ {
+  "word": "introduce",
+  "meaning": "tanıtmak",
+  "pos": "fiil",
+  "example": "Henry, let me introduce you to Lena.",
+  "exampleTr": "Henry, seni Lena ile tanıştırayım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɪntrəˈdjuːs/"
+ },
+ {
+  "word": "is",
+  "meaning": "…dır / …dir",
+  "pos": "fiil",
+  "example": "My address is 909 Cameron Road, Austin, Texas.",
+  "exampleTr": "Adresim 909 Cameron Road, Austin, Texas.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪz/",
+  "note": "He, she, it ve tekil isimlerle kullanılır."
+ },
+ {
+  "word": "last name",
+  "meaning": "soyadı",
+  "pos": "isim",
+  "example": "What's your last name?",
+  "exampleTr": "Soyadın ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlɑːst neɪm/"
+ },
+ {
+  "word": "letter",
+  "meaning": "harf",
+  "pos": "isim",
+  "example": "There are five letters in my first name.",
+  "exampleTr": "Adımda beş harf var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈletə(r)/"
+ },
+ {
+  "word": "map",
+  "meaning": "harita",
+  "pos": "isim",
+  "example": "This is a map of the world.",
+  "exampleTr": "Bu bir dünya haritası.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/mæp/"
+ },
+ {
+  "word": "meeting",
+  "meaning": "toplantı",
+  "pos": "isim",
+  "example": "What time's the meeting?",
+  "exampleTr": "Toplantı saat kaçta?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmiːtɪŋ/"
+ },
+ {
+  "word": "name",
+  "meaning": "isim",
+  "pos": "isim",
+  "example": "What's your name?",
+  "exampleTr": "Adın ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/neɪm/"
+ },
+ {
+  "word": "no",
+  "meaning": "hayır",
+  "pos": "ünlem",
+  "example": "'Are you American?' 'No, I'm not. I'm Canadian.'",
+  "exampleTr": "\"Amerikalı mısın?\" \"Hayır, değilim. Kanadalıyım.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/nəʊ/"
+ },
+ {
+  "word": "number",
+  "meaning": "sayı / numara",
+  "pos": "isim",
+  "example": "I think number 1 is China.",
+  "exampleTr": "Bence 1 numara Çin.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈnʌmbə(r)/"
+ },
+ {
+  "word": "on",
+  "meaning": "üzerinde / …de",
+  "pos": "edat",
+  "example": "Are you on holiday?",
+  "exampleTr": "Tatilde misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɒn/"
+ },
+ {
+  "word": "right",
+  "meaning": "doğru",
+  "pos": "sıfat",
+  "example": "That's right.",
+  "exampleTr": "Doğru.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/raɪt/"
+ },
+ {
+  "word": "phone number",
+  "meaning": "telefon numarası",
+  "pos": "isim",
+  "example": "My mobile phone number is 0918-143-4267.",
+  "exampleTr": "Cep telefonu numaram 0918-143-4267.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfəʊn ˌnʌmbə(r)/"
+ },
+ {
+  "word": "spell",
+  "meaning": "harf harf söylemek",
+  "pos": "fiil",
+  "example": "How do you spell your name?",
+  "exampleTr": "Adını nasıl heceliyorsun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/spel/"
+ },
+ {
+  "word": "study",
+  "meaning": "ders çalışmak / okumak",
+  "pos": "fiil",
+  "example": "I'm here to study.",
+  "exampleTr": "Buraya okumak için geldim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈstʌdi/"
+ },
+ {
+  "word": "thanks",
+  "meaning": "teşekkürler",
+  "pos": "ünlem",
+  "example": "'Have a nice day.' 'Thanks.'",
+  "exampleTr": "\"İyi günler.\" \"Teşekkürler.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/θæŋks/"
+ },
+ {
+  "word": "that",
+  "meaning": "şu / o",
+  "pos": "belirleyici",
+  "example": "How do you spell that?",
+  "exampleTr": "Onu nasıl heceliyorsun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ðæt/"
+ },
+ {
+  "word": "too",
+  "meaning": "de / da",
+  "pos": "zarf",
+  "example": "'Nice to meet you, Gary.' 'You too.'",
+  "exampleTr": "\"Tanıştığıma memnun oldum, Gary.\" \"Ben de.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tuː/"
+ },
+ {
+  "word": "what",
+  "meaning": "ne",
+  "pos": "soru sözcüğü",
+  "example": "What's your first name?",
+  "exampleTr": "Adın ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɒt/"
+ },
+ {
+  "word": "where",
+  "meaning": "nerede / nereye",
+  "pos": "soru sözcüğü",
+  "example": "Where are you from?",
+  "exampleTr": "Nerelisin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/weə(r)/"
+ },
+ {
+  "word": "yes",
+  "meaning": "evet",
+  "pos": "ünlem",
+  "example": "'Are you from the UK?' 'Yes, I am.'",
+  "exampleTr": "\"Birleşik Krallık'tan mısın?\" \"Evet, öyleyim.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/jes/"
+ },
+ {
+  "word": "you",
+  "meaning": "sen / siz",
+  "pos": "zamir",
+  "example": "Hello. Are you Angela?",
+  "exampleTr": "Merhaba. Sen Angela mısın?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/juː/"
+ },
+ {
+  "word": "your",
+  "meaning": "senin / sizin",
+  "pos": "belirleyici",
+  "example": "What's your email address?",
+  "exampleTr": "E-posta adresin ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/jɔː(r)/"
+ },
+ {
+  "word": "one",
+  "meaning": "bir",
+  "pos": "sayı",
+  "example": "one page (1)",
+  "exampleTr": "bir sayfa (1)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wʌn/"
+ },
+ {
+  "word": "two",
+  "meaning": "iki",
+  "pos": "sayı",
+  "example": "two pages (2)",
+  "exampleTr": "iki sayfa (2)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tuː/"
+ },
+ {
+  "word": "three",
+  "meaning": "üç",
+  "pos": "sayı",
+  "example": "three pages (3)",
+  "exampleTr": "üç sayfa (3)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/θriː/"
+ },
+ {
+  "word": "four",
+  "meaning": "dört",
+  "pos": "sayı",
+  "example": "four pages (4)",
+  "exampleTr": "dört sayfa (4)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fɔː(r)/"
+ },
+ {
+  "word": "five",
+  "meaning": "beş",
+  "pos": "sayı",
+  "example": "five pages (5)",
+  "exampleTr": "beş sayfa (5)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/faɪv/"
+ },
+ {
+  "word": "six",
+  "meaning": "altı",
+  "pos": "sayı",
+  "example": "six pages (6)",
+  "exampleTr": "altı sayfa (6)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sɪks/"
+ },
+ {
+  "word": "seven",
+  "meaning": "yedi",
+  "pos": "sayı",
+  "example": "seven pages (7)",
+  "exampleTr": "yedi sayfa (7)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsevn/"
+ },
+ {
+  "word": "eight",
+  "meaning": "sekiz",
+  "pos": "sayı",
+  "example": "eight pages (8)",
+  "exampleTr": "sekiz sayfa (8)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/eɪt/"
+ },
+ {
+  "word": "nine",
+  "meaning": "dokuz",
+  "pos": "sayı",
+  "example": "nine pages (9)",
+  "exampleTr": "dokuz sayfa (9)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/naɪn/"
+ },
+ {
+  "word": "ten",
+  "meaning": "on",
+  "pos": "sayı",
+  "example": "ten pages (10)",
+  "exampleTr": "on sayfa (10)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ten/"
+ },
+ {
+  "word": "Australia",
+  "meaning": "Avustralya",
+  "pos": "isim",
+  "example": "I'm from Australia.",
+  "exampleTr": "Avustralyalıyım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɒˈstreɪlɪə/"
+ },
+ {
+  "word": "Brazil",
+  "meaning": "Brezilya",
+  "pos": "isim",
+  "example": "I'm from Brazil.",
+  "exampleTr": "Brezilyalıyım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/brəˈzɪl/"
+ },
+ {
+  "word": "China",
+  "meaning": "Çin",
+  "pos": "isim",
+  "example": "I'm from China.",
+  "exampleTr": "Çinliyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtʃaɪnə/"
+ },
+ {
+  "word": "Indonesia",
+  "meaning": "Endonezya",
+  "pos": "isim",
+  "example": "I'm from Indonesia.",
+  "exampleTr": "Endonezyalıyım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɪndəˈniːʒə/"
+ },
+ {
+  "word": "Japan",
+  "meaning": "Japonya",
+  "pos": "isim",
+  "example": "I'm from Japan.",
+  "exampleTr": "Japonyalıyım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dʒəˈpæn/"
+ },
+ {
+  "word": "Russia",
+  "meaning": "Rusya",
+  "pos": "isim",
+  "example": "I'm from Russia.",
+  "exampleTr": "Rusyalıyım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈrʌʃə/"
+ },
+ {
+  "word": "Spain",
+  "meaning": "İspanya",
+  "pos": "isim",
+  "example": "I'm from Spain.",
+  "exampleTr": "İspanyalıyım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/speɪn/"
+ },
+ {
+  "word": "Turkey",
+  "meaning": "Türkiye",
+  "pos": "isim",
+  "example": "I'm from Turkey.",
+  "exampleTr": "Türkiyeliyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtɜːki/"
+ },
+ {
+  "word": "the UK",
+  "meaning": "Birleşik Krallık",
+  "pos": "isim",
+  "example": "I'm from the UK.",
+  "exampleTr": "Birleşik Krallık'tanım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ðə ˌjuː ˈkeɪ/"
+ },
+ {
+  "word": "the USA",
+  "meaning": "Amerika Birleşik Devletleri",
+  "pos": "isim",
+  "example": "I'm from the USA.",
+  "exampleTr": "ABD'denim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ðə ˌjuː es ˈeɪ/"
+ },
+ {
+  "word": "a, an",
+  "meaning": "bir (belirsiz tanımlık)",
+  "pos": "tanımlık",
+  "example": "She's an engineer and he's a chef.",
+  "exampleTr": "O bir mühendis, o da bir aşçı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ə, ən/",
+  "note": "Ünsüz sesi önünde a, ünlü sesi önünde an kullanılır."
+ },
+ {
+  "word": "about",
+  "meaning": "hakkında",
+  "pos": "edat",
+  "example": "Tell me about your family.",
+  "exampleTr": "Bana aileni anlat.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈbaʊt/"
+ },
+ {
+  "word": "airport",
+  "meaning": "havalimanı",
+  "pos": "isim",
+  "example": "The offices are near Ciampino Airport.",
+  "exampleTr": "Ofisler Ciampino Havalimanı'nın yakınında.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈeəpɔːt/"
+ },
+ {
+  "word": "apple",
+  "meaning": "elma",
+  "pos": "isim",
+  "example": "'What are these?' 'They're apples from England.'",
+  "exampleTr": "\"Bunlar ne?\" \"İngiltere'den gelen elmalar.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈæpl/"
+ },
+ {
+  "word": "Argentina",
+  "meaning": "Arjantin",
+  "pos": "isim",
+  "example": "This is my friend Romina. She's from Argentina.",
+  "exampleTr": "Bu arkadaşım Romina. Arjantinli.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɑːdʒənˈtiːnə/"
+ },
+ {
+  "word": "bag",
+  "meaning": "çanta",
+  "pos": "isim",
+  "example": "What's in the bag?",
+  "exampleTr": "Çantada ne var?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bæɡ/"
+ },
+ {
+  "word": "book",
+  "meaning": "kitap",
+  "pos": "isim",
+  "example": "There are thirty students and fifteen books.",
+  "exampleTr": "Otuz öğrenci ve on beş kitap var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bʊk/"
+ },
+ {
+  "word": "building",
+  "meaning": "bina",
+  "pos": "isim",
+  "example": "What's the name of that building over there?",
+  "exampleTr": "Şuradaki binanın adı ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɪldɪŋ/"
+ },
+ {
+  "word": "bus",
+  "meaning": "otobüs",
+  "pos": "isim",
+  "example": "What time's the next bus?",
+  "exampleTr": "Sonraki otobüs saat kaçta?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bʌs/"
+ },
+ {
+  "word": "chef",
+  "meaning": "aşçı",
+  "pos": "isim",
+  "example": "Pedro isn't a student. He's a chef in a restaurant.",
+  "exampleTr": "Pedro öğrenci değil. Bir restoranda aşçı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ʃef/"
+ },
+ {
+  "word": "class",
+  "meaning": "sınıf / ders",
+  "pos": "isim",
+  "example": "The students in my class are really friendly.",
+  "exampleTr": "Sınıfımdaki öğrenciler gerçekten cana yakın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/klɑːs/"
+ },
+ {
+  "word": "company",
+  "meaning": "şirket",
+  "pos": "isim",
+  "example": "ENI is an electricity company in Rome.",
+  "exampleTr": "ENI, Roma'da bir elektrik şirketi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkʌmpəni/"
+ },
+ {
+  "word": "doctor",
+  "meaning": "doktor",
+  "pos": "isim",
+  "example": "He's a doctor at a hospital in Cancún.",
+  "exampleTr": "Cancún'da bir hastanede doktor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdɒktə(r)/"
+ },
+ {
+  "word": "email",
+  "meaning": "e-posta",
+  "pos": "isim",
+  "example": "Thanks for your email.",
+  "exampleTr": "E-postan için teşekkürler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈiːmeɪl/"
+ },
+ {
+  "word": "engineer",
+  "meaning": "mühendis",
+  "pos": "isim",
+  "example": "I'm an engineer for a telecoms company.",
+  "exampleTr": "Bir telekom şirketinde mühendisim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌendʒɪˈnɪə(r)/"
+ },
+ {
+  "word": "English",
+  "meaning": "İngilizce / İngiliz",
+  "pos": "sıfat",
+  "example": "We're in an English class together.",
+  "exampleTr": "Birlikte bir İngilizce dersindeyiz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɪŋɡlɪʃ/"
+ },
+ {
+  "word": "friend",
+  "meaning": "arkadaş",
+  "pos": "isim",
+  "example": "This is my friend Pieter.",
+  "exampleTr": "Bu arkadaşım Pieter.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/frend/"
+ },
+ {
+  "word": "garden",
+  "meaning": "bahçe",
+  "pos": "isim",
+  "example": "It's a small house, but it's got a garden.",
+  "exampleTr": "Küçük bir ev ama bahçesi var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɡɑːdn/"
+ },
+ {
+  "word": "guy",
+  "meaning": "adam / kişi",
+  "pos": "isim",
+  "example": "I'm with my friend Pedro in this photo. He's a nice guy.",
+  "exampleTr": "Bu fotoğrafta arkadaşım Pedro ile birlikteyim. O iyi biridir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡaɪ/"
+ },
+ {
+  "word": "hospital",
+  "meaning": "hastane",
+  "pos": "isim",
+  "example": "They're nurses at a hospital in London.",
+  "exampleTr": "Londra'da bir hastanede hemşireler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhɒspɪtl/"
+ },
+ {
+  "word": "Italian",
+  "meaning": "İtalyanca / İtalyan",
+  "pos": "sıfat",
+  "example": "She's a chef in an Italian restaurant.",
+  "exampleTr": "İtalyan bir restoranda aşçı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪˈtæliən/"
+ },
+ {
+  "word": "Italy",
+  "meaning": "İtalya",
+  "pos": "isim",
+  "example": "I'm Gio from Italy.",
+  "exampleTr": "Ben İtalya'dan Gio.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɪtəli/"
+ },
+ {
+  "word": "job",
+  "meaning": "iş / meslek",
+  "pos": "isim",
+  "example": "'What's his job?' 'He's an engineer.'",
+  "exampleTr": "\"Onun mesleği ne?\" \"Mühendis.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dʒɒb/"
+ },
+ {
+  "word": "key",
+  "meaning": "anahtar",
+  "pos": "isim",
+  "example": "Are these your keys?",
+  "exampleTr": "Bunlar senin anahtarların mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kiː/"
+ },
+ {
+  "word": "language school",
+  "meaning": "dil okulu",
+  "pos": "isim",
+  "example": "He is a teacher at a language school.",
+  "exampleTr": "Bir dil okulunda öğretmen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlæŋɡwɪdʒ skuːl/"
+ },
+ {
+  "word": "laptop",
+  "meaning": "dizüstü bilgisayar",
+  "pos": "isim",
+  "example": "I've got an old laptop.",
+  "exampleTr": "Eski bir dizüstü bilgisayarım var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlæptɒp/"
+ },
+ {
+  "word": "letter",
+  "meaning": "mektup",
+  "pos": "isim",
+  "example": "I write letters to my friends.",
+  "exampleTr": "Arkadaşlarıma mektup yazarım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈletə(r)/"
+ },
+ {
+  "word": "Mexico",
+  "meaning": "Meksika",
+  "pos": "isim",
+  "example": "He's a teacher at a school in Mexico.",
+  "exampleTr": "Meksika'da bir okulda öğretmen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmeksɪkəʊ/"
+ },
+ {
+  "word": "museum",
+  "meaning": "müze",
+  "pos": "isim",
+  "example": "The Palace Museum is in Beijing.",
+  "exampleTr": "Saray Müzesi Pekin'de.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/mjuˈziːəm/"
+ },
+ {
+  "word": "near",
+  "meaning": "yakınında",
+  "pos": "zarf",
+  "example": "It's on Cromwell Road, near the Science Museum.",
+  "exampleTr": "Cromwell Road'da, Bilim Müzesi'nin yakınında.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/nɪə(r)/"
+ },
+ {
+  "word": "next to",
+  "meaning": "yanında",
+  "pos": "zarf",
+  "example": "It's next to the City Hall.",
+  "exampleTr": "Belediye binasının yanında.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈnekst tuː/"
+ },
+ {
+  "word": "nice",
+  "meaning": "güzel / hoş",
+  "pos": "sıfat",
+  "example": "Have a nice day.",
+  "exampleTr": "İyi günler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/naɪs/"
+ },
+ {
+  "word": "notepad",
+  "meaning": "not defteri",
+  "pos": "isim",
+  "example": "It's a notepad.",
+  "exampleTr": "Bu bir not defteri.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈnəʊtpæd/"
+ },
+ {
+  "word": "nurse",
+  "meaning": "hemşire",
+  "pos": "isim",
+  "example": "He's a nurse at Westmore Hospital.",
+  "exampleTr": "Westmore Hastanesi'nde hemşire.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/nɜːs/"
+ },
+ {
+  "word": "object",
+  "meaning": "nesne",
+  "pos": "isim",
+  "example": "This is an interesting object.",
+  "exampleTr": "Bu ilginç bir nesne.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɒbdʒɪkt/"
+ },
+ {
+  "word": "o'clock",
+  "meaning": "tam saat",
+  "pos": "zarf",
+  "example": "Is the film at eight o'clock?",
+  "exampleTr": "Film saat sekizde mi?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈklɒk/"
+ },
+ {
+  "word": "office",
+  "meaning": "ofis",
+  "pos": "isim",
+  "example": "Where are the ENI offices?",
+  "exampleTr": "ENI ofisleri nerede?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɒfɪs/"
+ },
+ {
+  "word": "pen",
+  "meaning": "kalem",
+  "pos": "isim",
+  "example": "This is a pen.",
+  "exampleTr": "Bu bir kalem.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pen/"
+ },
+ {
+  "word": "phone",
+  "meaning": "telefon",
+  "pos": "isim",
+  "example": "It's a new phone.",
+  "exampleTr": "Bu yeni bir telefon.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fəʊn/"
+ },
+ {
+  "word": "photo",
+  "meaning": "fotoğraf",
+  "pos": "isim",
+  "example": "In this photo I'm with Nevin.",
+  "exampleTr": "Bu fotoğrafta Nevin ile birlikteyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfəʊtəʊ/"
+ },
+ {
+  "word": "restaurant",
+  "meaning": "restoran",
+  "pos": "isim",
+  "example": "He's a chef in a Spanish restaurant.",
+  "exampleTr": "İspanyol bir restoranda aşçı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈrestrɒnt/"
+ },
+ {
+  "word": "river",
+  "meaning": "nehir",
+  "pos": "isim",
+  "example": "London is on the River Thames.",
+  "exampleTr": "Londra, Thames Nehri kıyısındadır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈrɪvə(r)/"
+ },
+ {
+  "word": "road",
+  "meaning": "yol",
+  "pos": "isim",
+  "example": "Madame Tussauds is on Marylebone Road.",
+  "exampleTr": "Madame Tussauds, Marylebone Road'da.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rəʊd/"
+ },
+ {
+  "word": "Romania",
+  "meaning": "Romanya",
+  "pos": "isim",
+  "example": "This is a photo of my house in Romania.",
+  "exampleTr": "Bu, Romanya'daki evimin fotoğrafı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ruˈmeɪniə/"
+ },
+ {
+  "word": "school",
+  "meaning": "okul",
+  "pos": "isim",
+  "example": "I'm a student at a language school in Vancouver.",
+  "exampleTr": "Vancouver'da bir dil okulunda öğrenciyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/skuːl/"
+ },
+ {
+  "word": "shop assistant",
+  "meaning": "mağaza görevlisi",
+  "pos": "isim",
+  "example": "Kumiko's a shop assistant.",
+  "exampleTr": "Kumiko bir mağaza görevlisi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈʃɒp əˌsɪstənt/"
+ },
+ {
+  "word": "sister",
+  "meaning": "kız kardeş",
+  "pos": "isim",
+  "example": "She's Tibor's sister.",
+  "exampleTr": "O, Tibor'un kız kardeşi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsɪstə(r)/"
+ },
+ {
+  "word": "square",
+  "meaning": "meydan",
+  "pos": "isim",
+  "example": "The restaurant is on Church Square.",
+  "exampleTr": "Restoran Church Meydanı'nda.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/skweə(r)/"
+ },
+ {
+  "word": "station",
+  "meaning": "istasyon",
+  "pos": "isim",
+  "example": "Madame Tussauds is near Baker Street Station.",
+  "exampleTr": "Madame Tussauds, Baker Street İstasyonu'nun yakınında.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsteɪʃn/"
+ },
+ {
+  "word": "street",
+  "meaning": "sokak / cadde",
+  "pos": "isim",
+  "example": "The Metropolitan Opera is on 65th Street.",
+  "exampleTr": "Metropolitan Opera 65. Cadde'de.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/striːt/"
+ },
+ {
+  "word": "student",
+  "meaning": "öğrenci",
+  "pos": "isim",
+  "example": "My name is Tai. I'm a student in Hanoi.",
+  "exampleTr": "Adım Tai. Hanoi'de öğrenciyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈstjuːdnt/"
+ },
+ {
+  "word": "tablet",
+  "meaning": "tablet",
+  "pos": "isim",
+  "example": "It's a phone, not a tablet.",
+  "exampleTr": "Bu bir telefon, tablet değil.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtæblət/"
+ },
+ {
+  "word": "taxi driver",
+  "meaning": "taksi şoförü",
+  "pos": "isim",
+  "example": "Yanni's a taxi driver.",
+  "exampleTr": "Yanni bir taksi şoförü.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtæksi ˌdraɪvə(r)/"
+ },
+ {
+  "word": "teacher",
+  "meaning": "öğretmen",
+  "pos": "isim",
+  "example": "She's a teacher at a language school.",
+  "exampleTr": "Bir dil okulunda öğretmen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtiːtʃə(r)/"
+ },
+ {
+  "word": "Thailand",
+  "meaning": "Tayland",
+  "pos": "isim",
+  "example": "They're in Thailand for a week.",
+  "exampleTr": "Bir haftalığına Tayland'dalar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtaɪlænd/"
+ },
+ {
+  "word": "there",
+  "meaning": "orada / var yapısında kullanılır",
+  "pos": "zarf",
+  "example": "He's there on business.",
+  "exampleTr": "Orada iş için bulunuyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ðeə(r)/"
+ },
+ {
+  "word": "these",
+  "meaning": "bunlar",
+  "pos": "zamir",
+  "example": "These are my friends, Jana and Milos.",
+  "exampleTr": "Bunlar arkadaşlarım Jana ve Milos.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ðiːz/",
+  "note": "Yakındaki çoğul şeyleri gösterir."
+ },
+ {
+  "word": "this",
+  "meaning": "bu",
+  "pos": "zamir",
+  "example": "What's this in English?",
+  "exampleTr": "Bunun İngilizcesi ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ðɪs/"
+ },
+ {
+  "word": "those",
+  "meaning": "şunlar / onlar",
+  "pos": "zamir",
+  "example": "Where are those people from?",
+  "exampleTr": "Şu insanlar nereli?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ðəʊz/",
+  "note": "Uzaktaki çoğul şeyleri gösterir."
+ },
+ {
+  "word": "time",
+  "meaning": "zaman / saat",
+  "pos": "isim",
+  "example": "What's the time?",
+  "exampleTr": "Saat kaç?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/taɪm/"
+ },
+ {
+  "word": "train",
+  "meaning": "tren",
+  "pos": "isim",
+  "example": "What time is the next train to the university?",
+  "exampleTr": "Üniversiteye giden sonraki tren saat kaçta?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/treɪn/"
+ },
+ {
+  "word": "umbrella",
+  "meaning": "şemsiye",
+  "pos": "isim",
+  "example": "That's an umbrella.",
+  "exampleTr": "O bir şemsiye.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ʌmˈbrelə/"
+ },
+ {
+  "word": "university",
+  "meaning": "üniversite",
+  "pos": "isim",
+  "example": "Hannah and David are students at Columbia University.",
+  "exampleTr": "Hannah ve David, Columbia Üniversitesi'nde öğrenciler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌjuːnɪˈvɜːsəti/"
+ },
+ {
+  "word": "waiter",
+  "meaning": "garson",
+  "pos": "isim",
+  "example": "Thierry's a waiter.",
+  "exampleTr": "Thierry bir garson.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈweɪtə(r)/"
+ },
+ {
+  "word": "wallet",
+  "meaning": "cüzdan",
+  "pos": "isim",
+  "example": "This is my wallet.",
+  "exampleTr": "Bu benim cüzdanım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈwɒlɪt/"
+ },
+ {
+  "word": "week",
+  "meaning": "hafta",
+  "pos": "isim",
+  "example": "I'm in Italy for a week.",
+  "exampleTr": "Bir haftalığına İtalya'dayım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wiːk/"
+ },
+ {
+  "word": "who",
+  "meaning": "kim",
+  "pos": "soru sözcüğü",
+  "example": "'Who's that?' 'It's my friend, Lynne.'",
+  "exampleTr": "\"O kim?\" \"Arkadaşım Lynne.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/huː/"
+ },
+ {
+  "word": "eleven",
+  "meaning": "on bir",
+  "pos": "sayı",
+  "example": "eleven pages (11)",
+  "exampleTr": "on bir sayfa (11)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪˈlevn/"
+ },
+ {
+  "word": "twelve",
+  "meaning": "on iki",
+  "pos": "sayı",
+  "example": "twelve pages (12)",
+  "exampleTr": "on iki sayfa (12)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/twelv/"
+ },
+ {
+  "word": "thirteen",
+  "meaning": "on üç",
+  "pos": "sayı",
+  "example": "thirteen pages (13)",
+  "exampleTr": "on üç sayfa (13)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌθɜːˈtiːn/"
+ },
+ {
+  "word": "fourteen",
+  "meaning": "on dört",
+  "pos": "sayı",
+  "example": "fourteen pages (14)",
+  "exampleTr": "on dört sayfa (14)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌfɔːˈtiːn/"
+ },
+ {
+  "word": "fifteen",
+  "meaning": "on beş",
+  "pos": "sayı",
+  "example": "fifteen pages (15)",
+  "exampleTr": "on beş sayfa (15)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌfɪfˈtiːn/"
+ },
+ {
+  "word": "sixteen",
+  "meaning": "on altı",
+  "pos": "sayı",
+  "example": "sixteen pages (16)",
+  "exampleTr": "on altı sayfa (16)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌsɪksˈtiːn/"
+ },
+ {
+  "word": "seventeen",
+  "meaning": "on yedi",
+  "pos": "sayı",
+  "example": "seventeen pages (17)",
+  "exampleTr": "on yedi sayfa (17)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌsevnˈtiːn/"
+ },
+ {
+  "word": "eighteen",
+  "meaning": "on sekiz",
+  "pos": "sayı",
+  "example": "eighteen pages (18)",
+  "exampleTr": "on sekiz sayfa (18)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌeɪˈtiːn/"
+ },
+ {
+  "word": "nineteen",
+  "meaning": "on dokuz",
+  "pos": "sayı",
+  "example": "nineteen pages (19)",
+  "exampleTr": "on dokuz sayfa (19)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌnaɪnˈtiːn/"
+ },
+ {
+  "word": "twenty",
+  "meaning": "yirmi",
+  "pos": "sayı",
+  "example": "twenty pages (20)",
+  "exampleTr": "yirmi sayfa (20)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtwenti/"
+ },
+ {
+  "word": "twenty-one",
+  "meaning": "yirmi bir",
+  "pos": "sayı",
+  "example": "twenty-one pages (21)",
+  "exampleTr": "yirmi bir sayfa (21)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌtwentiˈwʌn/"
+ },
+ {
+  "word": "twenty-two",
+  "meaning": "yirmi iki",
+  "pos": "sayı",
+  "example": "twenty-two pages (22)",
+  "exampleTr": "yirmi iki sayfa (22)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌtwentiˈtuː/"
+ },
+ {
+  "word": "thirty",
+  "meaning": "otuz",
+  "pos": "sayı",
+  "example": "thirty pages (30)",
+  "exampleTr": "otuz sayfa (30)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈθɜːti/"
+ },
+ {
+  "word": "forty",
+  "meaning": "kırk",
+  "pos": "sayı",
+  "example": "forty pages (40)",
+  "exampleTr": "kırk sayfa (40)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfɔːti/"
+ },
+ {
+  "word": "fifty",
+  "meaning": "elli",
+  "pos": "sayı",
+  "example": "fifty pages (50)",
+  "exampleTr": "elli sayfa (50)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfɪfti/"
+ },
+ {
+  "word": "sixty",
+  "meaning": "altmış",
+  "pos": "sayı",
+  "example": "sixty pages (60)",
+  "exampleTr": "altmış sayfa (60)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsɪksti/"
+ },
+ {
+  "word": "seventy",
+  "meaning": "yetmiş",
+  "pos": "sayı",
+  "example": "seventy pages (70)",
+  "exampleTr": "yetmiş sayfa (70)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsevnti/"
+ },
+ {
+  "word": "eighty",
+  "meaning": "seksen",
+  "pos": "sayı",
+  "example": "eighty pages (80)",
+  "exampleTr": "seksen sayfa (80)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈeɪti/"
+ },
+ {
+  "word": "ninety",
+  "meaning": "doksan",
+  "pos": "sayı",
+  "example": "ninety pages (90)",
+  "exampleTr": "doksan sayfa (90)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈnaɪnti/"
+ },
+ {
+  "word": "a hundred",
+  "meaning": "yüz",
+  "pos": "sayı",
+  "example": "a hundred pages (100)",
+  "exampleTr": "yüz sayfa (100)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ə ˈhʌndrəd/"
+ },
+ {
+  "word": "a.m.",
+  "meaning": "öğleden önce",
+  "pos": "kısaltma",
+  "example": "I'm at work from 8 a.m. to 7 p.m.",
+  "exampleTr": "Sabah 8'den akşam 7'ye kadar işteyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌeɪ ˈem/"
+ },
+ {
+  "word": "artist",
+  "meaning": "sanatçı",
+  "pos": "isim",
+  "example": "Emilie and Bruno are artists.",
+  "exampleTr": "Emilie ve Bruno sanatçı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɑːtɪst/"
+ },
+ {
+  "word": "bad",
+  "meaning": "kötü",
+  "pos": "sıfat",
+  "example": "This apple is bad.",
+  "exampleTr": "Bu elma bozuk.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bæd/"
+ },
+ {
+  "word": "bank account",
+  "meaning": "banka hesabı",
+  "pos": "isim",
+  "example": "30% of people in the world have got a bank account.",
+  "exampleTr": "Dünyadaki insanların %30'unun banka hesabı var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbæŋk əˌkaʊnt/"
+ },
+ {
+  "word": "beautiful",
+  "meaning": "güzel",
+  "pos": "sıfat",
+  "example": "It's a beautiful city.",
+  "exampleTr": "Güzel bir şehir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbjuːtɪfl/"
+ },
+ {
+  "word": "bedroom",
+  "meaning": "yatak odası",
+  "pos": "isim",
+  "example": "It's only got one bedroom.",
+  "exampleTr": "Sadece bir yatak odası var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbedrʊm/"
+ },
+ {
+  "word": "best friend",
+  "meaning": "en iyi arkadaş",
+  "pos": "isim",
+  "example": "Has your best friend got a pet?",
+  "exampleTr": "En iyi arkadaşının evcil hayvanı var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/best frend/"
+ },
+ {
+  "word": "bicycle",
+  "meaning": "bisiklet",
+  "pos": "isim",
+  "example": "Has your neighbour got a bicycle?",
+  "exampleTr": "Komşunun bisikleti var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbaɪsɪkl/"
+ },
+ {
+  "word": "big",
+  "meaning": "büyük",
+  "pos": "sıfat",
+  "example": "Mr Thompson is a teacher at a big school.",
+  "exampleTr": "Bay Thompson büyük bir okulda öğretmen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɪɡ/"
+ },
+ {
+  "word": "boy",
+  "meaning": "erkek çocuk",
+  "pos": "isim",
+  "example": "The boy is her son.",
+  "exampleTr": "Oğlan onun oğlu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɔɪ/"
+ },
+ {
+  "word": "brother",
+  "meaning": "erkek kardeş",
+  "pos": "isim",
+  "example": "Andy and Anna are brother and sister.",
+  "exampleTr": "Andy ve Anna kardeş.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbrʌðə(r)/"
+ },
+ {
+  "word": "but",
+  "meaning": "ama",
+  "pos": "bağlaç",
+  "example": "It's a hard job, but she's happy.",
+  "exampleTr": "Zor bir iş ama mutlu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bət/"
+ },
+ {
+  "word": "called",
+  "meaning": "… adlı",
+  "pos": "sıfat",
+  "example": "Amy's father is called Lee.",
+  "exampleTr": "Amy'nin babasının adı Lee.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kɔːld/"
+ },
+ {
+  "word": "car",
+  "meaning": "araba",
+  "pos": "isim",
+  "example": "Have your parents got a car?",
+  "exampleTr": "Annenle babanın arabası var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kɑː(r)/"
+ },
+ {
+  "word": "cat",
+  "meaning": "kedi",
+  "pos": "isim",
+  "example": "My mother's got nine cats.",
+  "exampleTr": "Annemin dokuz kedisi var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kæt/"
+ },
+ {
+  "word": "centre",
+  "meaning": "merkez",
+  "pos": "isim",
+  "example": "The hotel is nice and it's near the city centre.",
+  "exampleTr": "Otel güzel ve şehir merkezine yakın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsentə(r)/"
+ },
+ {
+  "word": "cheap",
+  "meaning": "ucuz",
+  "pos": "sıfat",
+  "example": "It's a good restaurant but it's not cheap.",
+  "exampleTr": "İyi bir restoran ama ucuz değil.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tʃiːp/"
+ },
+ {
+  "word": "child",
+  "meaning": "çocuk",
+  "pos": "isim",
+  "example": "My aunt and uncle have got one child.",
+  "exampleTr": "Teyzemle eniştemin bir çocuğu var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tʃaɪld/"
+ },
+ {
+  "word": "children",
+  "meaning": "çocuklar",
+  "pos": "çoğul isim",
+  "example": "They've got four children.",
+  "exampleTr": "Dört çocukları var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtʃɪldrən/"
+ },
+ {
+  "word": "clever",
+  "meaning": "zeki",
+  "pos": "sıfat",
+  "example": "She's a clever woman.",
+  "exampleTr": "O zeki bir kadın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈklevə(r)/"
+ },
+ {
+  "word": "coffee",
+  "meaning": "kahve",
+  "pos": "isim",
+  "example": "This coffee is hot.",
+  "exampleTr": "Bu kahve sıcak.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkɒfi/"
+ },
+ {
+  "word": "cold",
+  "meaning": "soğuk",
+  "pos": "sıfat",
+  "example": "My room is very cold.",
+  "exampleTr": "Odam çok soğuk.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kəʊld/"
+ },
+ {
+  "word": "conference",
+  "meaning": "konferans",
+  "pos": "isim",
+  "example": "He's here for a conference, but I'm on holiday.",
+  "exampleTr": "O buraya bir konferans için geldi ama ben tatildeyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkɒnfərəns/"
+ },
+ {
+  "word": "daughter",
+  "meaning": "kız evlat",
+  "pos": "isim",
+  "example": "Marichka and Mikolaj's daughter is ten.",
+  "exampleTr": "Marichka ile Mikolaj'ın kızı on yaşında.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdɔːtə(r)/"
+ },
+ {
+  "word": "dog",
+  "meaning": "köpek",
+  "pos": "isim",
+  "example": "Sarah's got a friendly dog.",
+  "exampleTr": "Sarah'nın cana yakın bir köpeği var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dɒɡ/"
+ },
+ {
+  "word": "expensive",
+  "meaning": "pahalı",
+  "pos": "sıfat",
+  "example": "London is a great city but it's very expensive.",
+  "exampleTr": "Londra harika bir şehir ama çok pahalı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪkˈspensɪv/"
+ },
+ {
+  "word": "family",
+  "meaning": "aile",
+  "pos": "isim",
+  "example": "Their family is poor, but they are happy.",
+  "exampleTr": "Aileleri yoksul ama mutlular.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfæməli/"
+ },
+ {
+  "word": "father",
+  "meaning": "baba",
+  "pos": "isim",
+  "example": "His father is very young.",
+  "exampleTr": "Babası çok genç.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfɑːðə(r)/"
+ },
+ {
+  "word": "film",
+  "meaning": "film",
+  "pos": "isim",
+  "example": "It's a happy film.",
+  "exampleTr": "Mutlu bir film.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fɪlm/"
+ },
+ {
+  "word": "flat",
+  "meaning": "daire",
+  "pos": "isim",
+  "example": "We've got a flat near Notre Dame de Paris.",
+  "exampleTr": "Notre Dame de Paris'in yakınında bir dairemiz var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/flæt/"
+ },
+ {
+  "word": "for me",
+  "meaning": "benim için",
+  "pos": "ifade",
+  "example": "So for me, the flat is like a hotel.",
+  "exampleTr": "Yani benim için daire bir otel gibi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fə ˈmiː/"
+ },
+ {
+  "word": "friendly",
+  "meaning": "cana yakın",
+  "pos": "sıfat",
+  "example": "The people are very friendly.",
+  "exampleTr": "İnsanlar çok cana yakın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfrendli/"
+ },
+ {
+  "word": "funny",
+  "meaning": "komik",
+  "pos": "sıfat",
+  "example": "Will Ferrell is a funny man.",
+  "exampleTr": "Will Ferrell komik bir adam.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfʌni/"
+ },
+ {
+  "word": "girl",
+  "meaning": "kız çocuk",
+  "pos": "isim",
+  "example": "The girl is their daughter.",
+  "exampleTr": "Kız onların kızı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡɜːl/"
+ },
+ {
+  "word": "good",
+  "meaning": "iyi",
+  "pos": "sıfat",
+  "example": "I've got a good job.",
+  "exampleTr": "İyi bir işim var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡʊd/"
+ },
+ {
+  "word": "grandfather",
+  "meaning": "büyükbaba",
+  "pos": "isim",
+  "example": "David's grandfather is from the USA.",
+  "exampleTr": "David'in büyükbabası ABD'li.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɡrænfɑːðə(r)/"
+ },
+ {
+  "word": "grandmother",
+  "meaning": "büyükanne",
+  "pos": "isim",
+  "example": "Where's your grandmother?",
+  "exampleTr": "Büyükannen nerede?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɡrænmʌðə(r)/"
+ },
+ {
+  "word": "grandparents",
+  "meaning": "büyükanne ve büyükbaba",
+  "pos": "çoğul isim",
+  "example": "Derek and Carol are Fergus, Olivia and Katie's grandparents.",
+  "exampleTr": "Derek ve Carol; Fergus, Olivia ve Katie'nin büyükanne ve büyükbabası.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɡrænpeərənts/"
+ },
+ {
+  "word": "happy",
+  "meaning": "mutlu",
+  "pos": "sıfat",
+  "example": "He's very happy in Australia.",
+  "exampleTr": "Avustralya'da çok mutlu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhæpi/"
+ },
+ {
+  "word": "hard",
+  "meaning": "zor",
+  "pos": "sıfat",
+  "example": "Agnieszka is a doctor. She's got a hard job.",
+  "exampleTr": "Agnieszka doktor. Zor bir işi var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hɑːd/"
+ },
+ {
+  "word": "hot",
+  "meaning": "sıcak",
+  "pos": "sıfat",
+  "example": "It's very hot, but that's OK.",
+  "exampleTr": "Çok sıcak ama sorun değil.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hɒt/"
+ },
+ {
+  "word": "house",
+  "meaning": "ev",
+  "pos": "isim",
+  "example": "Filipa's house is in Warsaw.",
+  "exampleTr": "Filipa'nın evi Varşova'da.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/haʊs/"
+ },
+ {
+  "word": "husband",
+  "meaning": "koca / eş",
+  "pos": "isim",
+  "example": "Agneta's husband is a doctor.",
+  "exampleTr": "Agneta'nın kocası doktor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhʌzbənd/"
+ },
+ {
+  "word": "interesting",
+  "meaning": "ilginç",
+  "pos": "sıfat",
+  "example": "I've got an interesting job.",
+  "exampleTr": "İlginç bir işim var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɪntrəstɪŋ/"
+ },
+ {
+  "word": "lovely",
+  "meaning": "çok hoş",
+  "pos": "sıfat",
+  "example": "Amit and Syreeta are lovely people.",
+  "exampleTr": "Amit ve Syreeta çok hoş insanlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlʌvli/"
+ },
+ {
+  "word": "man",
+  "meaning": "adam",
+  "pos": "isim",
+  "example": "He isn't a rich man.",
+  "exampleTr": "Zengin bir adam değil.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/mæn/"
+ },
+ {
+  "word": "married",
+  "meaning": "evli",
+  "pos": "sıfat",
+  "example": "Are you married?",
+  "exampleTr": "Evli misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmærid/"
+ },
+ {
+  "word": "men",
+  "meaning": "erkekler",
+  "pos": "çoğul isim",
+  "example": "We've got five neighbours – three men and two women.",
+  "exampleTr": "Beş komşumuz var: üç erkek ve iki kadın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/men/"
+ },
+ {
+  "word": "message",
+  "meaning": "mesaj atmak",
+  "pos": "fiil",
+  "example": "Message me soon. Bye.",
+  "exampleTr": "Yakında mesaj at. Hoşça kal.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmesɪdʒ/"
+ },
+ {
+  "word": "mobile phone",
+  "meaning": "cep telefonu",
+  "pos": "isim",
+  "example": "70% of people in the world have got a mobile phone.",
+  "exampleTr": "Dünyadaki insanların %70'inin cep telefonu var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌməʊbaɪl ˈfəʊn/"
+ },
+ {
+  "word": "mother",
+  "meaning": "anne",
+  "pos": "isim",
+  "example": "This is my mother.",
+  "exampleTr": "Bu benim annem.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmʌðə(r)/"
+ },
+ {
+  "word": "musician",
+  "meaning": "müzisyen",
+  "pos": "isim",
+  "example": "He's a musician, too.",
+  "exampleTr": "O da müzisyen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/mjuˈzɪʃn/"
+ },
+ {
+  "word": "neighbour",
+  "meaning": "komşu",
+  "pos": "isim",
+  "example": "My other neighbour, Cedric, is a teacher.",
+  "exampleTr": "Diğer komşum Cedric öğretmen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈneɪbə(r)/"
+ },
+ {
+  "word": "new",
+  "meaning": "yeni",
+  "pos": "sıfat",
+  "example": "It's a new phone.",
+  "exampleTr": "Bu yeni bir telefon.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/njuː/"
+ },
+ {
+  "word": "New Zealand",
+  "meaning": "Yeni Zelanda",
+  "pos": "isim",
+  "example": "They're from New Zealand and they're lovely people.",
+  "exampleTr": "Yeni Zelandalılar ve çok hoş insanlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌnjuː ˈziːlənd/"
+ },
+ {
+  "word": "of course",
+  "meaning": "elbette",
+  "pos": "ifade",
+  "example": "'Can I sit here?' 'Of course.'",
+  "exampleTr": "\"Buraya oturabilir miyim?\" \"Elbette.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əv ˈkɔːs/"
+ },
+ {
+  "word": "old",
+  "meaning": "eski",
+  "pos": "sıfat",
+  "example": "I've got an old bicycle.",
+  "exampleTr": "Eski bir bisikletim var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əʊld/"
+ },
+ {
+  "word": "old (age)",
+  "meaning": "yaşında / yaşlı",
+  "pos": "sıfat",
+  "example": "Oliver is eight years old.",
+  "exampleTr": "Oliver sekiz yaşında.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əʊld/",
+  "note": "Yaş söylerken sayı + years old."
+ },
+ {
+  "word": "p.m.",
+  "meaning": "öğleden sonra",
+  "pos": "kısaltma",
+  "example": "She's at work from 6 a.m. to 5 p.m. every day.",
+  "exampleTr": "Her gün sabah 6'dan öğleden sonra 5'e kadar işte.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌpiː ˈem/"
+ },
+ {
+  "word": "painting",
+  "meaning": "tablo / resim",
+  "pos": "isim",
+  "example": "They've got a lovely painting in their room.",
+  "exampleTr": "Odalarında çok hoş bir tablo var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpeɪntɪŋ/"
+ },
+ {
+  "word": "parents",
+  "meaning": "ebeveynler",
+  "pos": "çoğul isim",
+  "example": "Amy's parents are in Taiwan.",
+  "exampleTr": "Amy'nin annesi ile babası Tayvan'da.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpeərənts/"
+ },
+ {
+  "word": "people",
+  "meaning": "insanlar",
+  "pos": "çoğul isim",
+  "example": "The people here are very nice.",
+  "exampleTr": "Buradaki insanlar çok iyi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpiːpl/"
+ },
+ {
+  "word": "person",
+  "meaning": "kişi",
+  "pos": "isim",
+  "example": "Sam is a lovely person.",
+  "exampleTr": "Sam çok hoş biri.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpɜːsn/"
+ },
+ {
+  "word": "pet",
+  "meaning": "evcil hayvan",
+  "pos": "isim",
+  "example": "The children's pet is a dog called Benji.",
+  "exampleTr": "Çocukların evcil hayvanı Benji adında bir köpek.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pet/"
+ },
+ {
+  "word": "place",
+  "meaning": "yer",
+  "pos": "isim",
+  "example": "It's a nice place.",
+  "exampleTr": "Güzel bir yer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pleɪs/"
+ },
+ {
+  "word": "please",
+  "meaning": "lütfen",
+  "pos": "ünlem",
+  "example": "'Coffee?' 'Yes, please.'",
+  "exampleTr": "\"Kahve?\" \"Evet, lütfen.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pliːz/"
+ },
+ {
+  "word": "poor",
+  "meaning": "yoksul",
+  "pos": "sıfat",
+  "example": "They are poor, but they are happy.",
+  "exampleTr": "Yoksullar ama mutlular.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pɔː(r)/"
+ },
+ {
+  "word": "possession",
+  "meaning": "sahip olunan eşya",
+  "pos": "isim",
+  "example": "Have you got a lot of possessions?",
+  "exampleTr": "Çok fazla eşyan var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pəˈzeʃn/"
+ },
+ {
+  "word": "project",
+  "meaning": "proje",
+  "pos": "isim",
+  "example": "He's got a job on a big project in Vietnam.",
+  "exampleTr": "Vietnam'da büyük bir projede işi var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈprɒdʒekt/"
+ },
+ {
+  "word": "rich",
+  "meaning": "zengin",
+  "pos": "sıfat",
+  "example": "The USA is a rich country.",
+  "exampleTr": "ABD zengin bir ülke.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rɪtʃ/"
+ },
+ {
+  "word": "room",
+  "meaning": "oda",
+  "pos": "isim",
+  "example": "We're in a hotel and our room is really big.",
+  "exampleTr": "Bir oteldeyiz ve odamız gerçekten büyük.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ruːm/"
+ },
+ {
+  "word": "sad",
+  "meaning": "üzgün",
+  "pos": "sıfat",
+  "example": "Why is the woman sad?",
+  "exampleTr": "Kadın neden üzgün?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sæd/"
+ },
+ {
+  "word": "sea",
+  "meaning": "deniz",
+  "pos": "isim",
+  "example": "We're in a hotel near the sea.",
+  "exampleTr": "Denize yakın bir oteldeyiz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/siː/"
+ },
+ {
+  "word": "seat",
+  "meaning": "koltuk / oturacak yer",
+  "pos": "isim",
+  "example": "Excuse me. That's my seat.",
+  "exampleTr": "Affedersiniz. Orası benim koltuğum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/siːt/"
+ },
+ {
+  "word": "shop",
+  "meaning": "dükkân",
+  "pos": "isim",
+  "example": "My village hasn't got a shop.",
+  "exampleTr": "Köyümde dükkân yok.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ʃɒp/"
+ },
+ {
+  "word": "small",
+  "meaning": "küçük",
+  "pos": "sıfat",
+  "example": "Her flat is nice, but it's small.",
+  "exampleTr": "Dairesi güzel ama küçük.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/smɔːl/"
+ },
+ {
+  "word": "son",
+  "meaning": "erkek evlat",
+  "pos": "isim",
+  "example": "This is Xavier and Carmen's son, Cristóbal.",
+  "exampleTr": "Bu, Xavier ile Carmen'in oğlu Cristóbal.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sʌn/"
+ },
+ {
+  "word": "song",
+  "meaning": "şarkı",
+  "pos": "isim",
+  "example": "What's your favourite song?",
+  "exampleTr": "En sevdiğin şarkı ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sɒŋ/"
+ },
+ {
+  "word": "sorry",
+  "meaning": "üzgünüm / pardon",
+  "pos": "sıfat",
+  "example": "Sorry I'm late.",
+  "exampleTr": "Geç kaldığım için özür dilerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsɒri/"
+ },
+ {
+  "word": "TV",
+  "meaning": "televizyon",
+  "pos": "isim",
+  "example": "20% of people in the world have got a TV.",
+  "exampleTr": "Dünyadaki insanların %20'sinin televizyonu var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌtiː ˈviː/"
+ },
+ {
+  "word": "toilet",
+  "meaning": "tuvalet",
+  "pos": "isim",
+  "example": "Excuse me. Where is the toilet?",
+  "exampleTr": "Affedersiniz, tuvalet nerede?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtɔɪlət/"
+ },
+ {
+  "word": "village",
+  "meaning": "köy",
+  "pos": "isim",
+  "example": "This is my village.",
+  "exampleTr": "Bu benim köyüm.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈvɪlɪdʒ/"
+ },
+ {
+  "word": "wife",
+  "meaning": "eş (kadın)",
+  "pos": "isim",
+  "example": "His wife's name is Yu.",
+  "exampleTr": "Karısının adı Yu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/waɪf/"
+ },
+ {
+  "word": "woman",
+  "meaning": "kadın",
+  "pos": "isim",
+  "example": "The woman next to the man is his wife.",
+  "exampleTr": "Adamın yanındaki kadın onun karısı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈwʊmən/"
+ },
+ {
+  "word": "women",
+  "meaning": "kadınlar",
+  "pos": "çoğul isim",
+  "example": "These women are Japanese Maiko.",
+  "exampleTr": "Bu kadınlar Japon maikolar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈwɪmɪn/"
+ },
+ {
+  "word": "world",
+  "meaning": "dünya",
+  "pos": "isim",
+  "example": "9% of people in the world have got a car.",
+  "exampleTr": "Dünyadaki insanların %9'unun arabası var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɜːld/"
+ },
+ {
+  "word": "young",
+  "meaning": "genç",
+  "pos": "sıfat",
+  "example": "The young boy is her son.",
+  "exampleTr": "Küçük oğlan onun oğlu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/jʌŋ/"
+ },
+ {
+  "word": "a lot",
+  "meaning": "çok",
+  "pos": "zamir",
+  "example": "We watch a lot of films.",
+  "exampleTr": "Çok film izleriz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ə ˈlɒt/"
+ },
+ {
+  "word": "actor",
+  "meaning": "oyuncu",
+  "pos": "isim",
+  "example": "Matt Damon is a film actor and writer.",
+  "exampleTr": "Matt Damon bir sinema oyuncusu ve yazar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈæktə(r)/"
+ },
+ {
+  "word": "art",
+  "meaning": "sanat",
+  "pos": "isim",
+  "example": "Koko likes art.",
+  "exampleTr": "Koko sanatı seviyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɑːt/"
+ },
+ {
+  "word": "at the weekend",
+  "meaning": "hafta sonu",
+  "pos": "ifade",
+  "example": "Does she work at the weekend?",
+  "exampleTr": "Hafta sonu çalışıyor mu?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/æt ðə ˌwiːkˈend/"
+ },
+ {
+  "word": "baseball",
+  "meaning": "beyzbol",
+  "pos": "isim",
+  "example": "When he has time, Matt Damon watches baseball.",
+  "exampleTr": "Matt Damon vakti olduğunda beyzbol izler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbeɪsbɔːl/"
+ },
+ {
+  "word": "basketball",
+  "meaning": "basketbol",
+  "pos": "isim",
+  "example": "When he has time, he plays basketball.",
+  "exampleTr": "Vakti olduğunda basketbol oynar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɑːskɪtbɔːl/"
+ },
+ {
+  "word": "beach",
+  "meaning": "plaj",
+  "pos": "isim",
+  "example": "At the weekend, Valentina goes to the beach.",
+  "exampleTr": "Valentina hafta sonu plaja gider.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/biːtʃ/"
+ },
+ {
+  "word": "bookshop",
+  "meaning": "kitapçı",
+  "pos": "isim",
+  "example": "I work in a bookshop.",
+  "exampleTr": "Bir kitapçıda çalışıyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbʊkʃɒp/"
+ },
+ {
+  "word": "call",
+  "meaning": "aramak",
+  "pos": "fiil",
+  "example": "Call me when you get to the hotel.",
+  "exampleTr": "Otele varınca beni ara.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kɔːl/"
+ },
+ {
+  "word": "card games",
+  "meaning": "iskambil / kart oyunları",
+  "pos": "çoğul isim",
+  "example": "He also plays card games.",
+  "exampleTr": "Kart oyunları da oynar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkɑːd ɡeɪmz/"
+ },
+ {
+  "word": "cent",
+  "meaning": "sent",
+  "pos": "isim",
+  "example": "It's two dollars fifty cents.",
+  "exampleTr": "İki dolar elli sent.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sent/"
+ },
+ {
+  "word": "charity",
+  "meaning": "hayır kurumu",
+  "pos": "isim",
+  "example": "She works for a charity.",
+  "exampleTr": "Bir hayır kurumunda çalışıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtʃærəti/"
+ },
+ {
+  "word": "check emails",
+  "meaning": "e-postaları kontrol etmek",
+  "pos": "ifade",
+  "example": "When do you check emails?",
+  "exampleTr": "E-postaları ne zaman kontrol edersin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tʃek ˈiːmeɪlz/"
+ },
+ {
+  "word": "comics",
+  "meaning": "çizgi romanlar",
+  "pos": "çoğul isim",
+  "example": "He likes Spider-Man comics!",
+  "exampleTr": "Örümcek Adam çizgi romanlarını seviyor!",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkɒmɪks/"
+ },
+ {
+  "word": "customer",
+  "meaning": "müşteri",
+  "pos": "isim",
+  "example": "I'm a waiter in a café and I serve customers.",
+  "exampleTr": "Bir kafede garsonum ve müşterilere servis yapıyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkʌstəmə(r)/"
+ },
+ {
+  "word": "cycle",
+  "meaning": "bisiklete binmek",
+  "pos": "fiil",
+  "example": "Do you cycle to work?",
+  "exampleTr": "İşe bisikletle mi gidiyorsun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsaɪkl/"
+ },
+ {
+  "word": "Denmark",
+  "meaning": "Danimarka",
+  "pos": "isim",
+  "example": "In Denmark, 36% of people cycle to work, school or university.",
+  "exampleTr": "Danimarka'da insanların %36'sı işe, okula ya da üniversiteye bisikletle gider.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdenmɑːk/"
+ },
+ {
+  "word": "department store",
+  "meaning": "çok bölümlü mağaza",
+  "pos": "isim",
+  "example": "My brother works in a big department store.",
+  "exampleTr": "Erkek kardeşim büyük bir mağazada çalışıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dɪˈpɑːtmənt stɔː(r)/"
+ },
+ {
+  "word": "different",
+  "meaning": "farklı",
+  "pos": "sıfat",
+  "example": "We are twins, but we have very different lives.",
+  "exampleTr": "İkiziz ama hayatlarımız çok farklı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdɪfrənt/"
+ },
+ {
+  "word": "dollar",
+  "meaning": "dolar",
+  "pos": "isim",
+  "example": "It's ten dollars.",
+  "exampleTr": "On dolar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdɒlə(r)/"
+ },
+ {
+  "word": "drive",
+  "meaning": "araç sürmek",
+  "pos": "fiil",
+  "example": "We drive to work.",
+  "exampleTr": "İşe arabayla gideriz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/draɪv/"
+ },
+ {
+  "word": "early",
+  "meaning": "erken",
+  "pos": "zarf",
+  "example": "Does she get up early?",
+  "exampleTr": "Erken kalkar mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɜːli/"
+ },
+ {
+  "word": "electronics shop",
+  "meaning": "elektronik mağazası",
+  "pos": "isim",
+  "example": "My best friend works in an electronics shop.",
+  "exampleTr": "En iyi arkadaşım bir elektronik mağazasında çalışıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪˌlekˈtrɒnɪks ʃɒp/"
+ },
+ {
+  "word": "euro",
+  "meaning": "avro",
+  "pos": "isim",
+  "example": "It's six euros fifty cents.",
+  "exampleTr": "Altı avro elli sent.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈjʊərəʊ/"
+ },
+ {
+  "word": "factory",
+  "meaning": "fabrika",
+  "pos": "isim",
+  "example": "John works in a car factory.",
+  "exampleTr": "John bir araba fabrikasında çalışıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfæktri/"
+ },
+ {
+  "word": "favourite",
+  "meaning": "en sevilen",
+  "pos": "sıfat",
+  "example": "My favourite day is Saturday.",
+  "exampleTr": "En sevdiğim gün cumartesi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfeɪvərɪt/"
+ },
+ {
+  "word": "ferry",
+  "meaning": "feribot",
+  "pos": "isim",
+  "example": "No one in our group goes to work by ferry.",
+  "exampleTr": "Grubumuzda kimse işe feribotla gitmiyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈferi/"
+ },
+ {
+  "word": "finish work",
+  "meaning": "işi bitirmek",
+  "pos": "ifade",
+  "example": "I finish work at 6 p.m.",
+  "exampleTr": "İşi akşam 6'da bitiririm.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌfɪnɪʃ ˈwɜːk/"
+ },
+ {
+  "word": "get dressed",
+  "meaning": "giyinmek",
+  "pos": "ifade",
+  "example": "I have a shower, and then I get dressed.",
+  "exampleTr": "Duş alırım, sonra giyinirim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡet ˈdrest/"
+ },
+ {
+  "word": "get home",
+  "meaning": "eve varmak",
+  "pos": "ifade",
+  "example": "I get home at 5 a.m.",
+  "exampleTr": "Eve sabah 5'te varırım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡet ˈhəʊm/"
+ },
+ {
+  "word": "get up",
+  "meaning": "kalkmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "What time do you get up?",
+  "exampleTr": "Saat kaçta kalkarsın?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡet ˈʌp/"
+ },
+ {
+  "word": "go",
+  "meaning": "gitmek",
+  "pos": "fiil",
+  "example": "I go to work by train.",
+  "exampleTr": "İşe trenle giderim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡəʊ/"
+ },
+ {
+  "word": "go abroad",
+  "meaning": "yurt dışına gitmek",
+  "pos": "ifade",
+  "example": "I go abroad a lot.",
+  "exampleTr": "Sık sık yurt dışına giderim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡəʊ əˈbrɔːd/"
+ },
+ {
+  "word": "go out",
+  "meaning": "dışarı çıkmak",
+  "pos": "çok sözcüklü fiil",
+  "example": "On Saturdays we go out with friends.",
+  "exampleTr": "Cumartesileri arkadaşlarla dışarı çıkarız.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡəʊ ˈaʊt/"
+ },
+ {
+  "word": "go to bed",
+  "meaning": "yatmaya gitmek",
+  "pos": "ifade",
+  "example": "After dinner I go to bed.",
+  "exampleTr": "Akşam yemeğinden sonra yatarım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɡəʊ tə ˈbed/"
+ },
+ {
+  "word": "go to work",
+  "meaning": "işe gitmek",
+  "pos": "ifade",
+  "example": "A lot of people in Vietnam go to work by motorbike.",
+  "exampleTr": "Vietnam'da birçok insan işe motosikletle gider.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɡəʊ tə ˈwɜːk/"
+ },
+ {
+  "word": "guitar",
+  "meaning": "gitar",
+  "pos": "isim",
+  "example": "My sister plays the guitar.",
+  "exampleTr": "Kız kardeşim gitar çalar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡɪˈtɑː(r)/"
+ },
+ {
+  "word": "have",
+  "meaning": "sahip olmak / yapmak",
+  "pos": "fiil",
+  "example": "I don't have a car.",
+  "exampleTr": "Arabam yok.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hæv/"
+ },
+ {
+  "word": "have a bath",
+  "meaning": "banyo yapmak",
+  "pos": "ifade",
+  "example": "I have a bath in the evening.",
+  "exampleTr": "Akşamları banyo yaparım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌhæv ə ˈbɑːθ/"
+ },
+ {
+  "word": "have a shower",
+  "meaning": "duş almak",
+  "pos": "ifade",
+  "example": "I get up at 5 a.m. and have a shower.",
+  "exampleTr": "Sabah 5'te kalkıp duş alırım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌhæv ə ˈʃaʊə(r)/"
+ },
+ {
+  "word": "have breakfast",
+  "meaning": "kahvaltı etmek",
+  "pos": "ifade",
+  "example": "Does she have breakfast with her family?",
+  "exampleTr": "Ailesiyle kahvaltı eder mi?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌhæv ˈbrekfəst/"
+ },
+ {
+  "word": "have dinner",
+  "meaning": "akşam yemeği yemek",
+  "pos": "ifade",
+  "example": "I have dinner at 7.30 p.m.",
+  "exampleTr": "Akşam yemeğini 19.30'da yerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌhæv ˈdɪnə(r)/"
+ },
+ {
+  "word": "in my free time",
+  "meaning": "boş zamanımda",
+  "pos": "ifade",
+  "example": "In my free time, I go to the cinema.",
+  "exampleTr": "Boş zamanımda sinemaya giderim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɪn maɪ ˈfriː taɪm/"
+ },
+ {
+  "word": "journey",
+  "meaning": "yolculuk",
+  "pos": "isim",
+  "example": "I really like my journey to work.",
+  "exampleTr": "İşe gidiş yolculuğumu gerçekten seviyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdʒɜːni/"
+ },
+ {
+  "word": "Kenya",
+  "meaning": "Kenya",
+  "pos": "isim",
+  "example": "She lives in Nairobi in Kenya.",
+  "exampleTr": "Kenya'da, Nairobi'de yaşıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkenjə/"
+ },
+ {
+  "word": "like",
+  "meaning": "sevmek",
+  "pos": "fiil",
+  "example": "Bryan and Anna like music.",
+  "exampleTr": "Bryan ve Anna müziği sever.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/laɪk/"
+ },
+ {
+  "word": "live",
+  "meaning": "yaşamak / oturmak",
+  "pos": "fiil",
+  "example": "I don't live in Sydney.",
+  "exampleTr": "Sidney'de yaşamıyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/lɪv/"
+ },
+ {
+  "word": "lives",
+  "meaning": "hayatlar / yaşamlar",
+  "pos": "çoğul isim",
+  "example": "Their lives are very different.",
+  "exampleTr": "Hayatları çok farklı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/laɪvz/"
+ },
+ {
+  "word": "motorbike",
+  "meaning": "motosiklet",
+  "pos": "isim",
+  "example": "Hanoi has three million motorbikes.",
+  "exampleTr": "Hanoi'de üç milyon motosiklet var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈməʊtəbaɪk/"
+ },
+ {
+  "word": "named",
+  "meaning": "… adlı",
+  "pos": "sıfat",
+  "example": "She has a daughter named Akinyi.",
+  "exampleTr": "Akinyi adında bir kızı var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/neɪmd/"
+ },
+ {
+  "word": "need",
+  "meaning": "ihtiyaç duymak",
+  "pos": "fiil",
+  "example": "I need a notepad.",
+  "exampleTr": "Bir not defterine ihtiyacım var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/niːd/"
+ },
+ {
+  "word": "newspaper",
+  "meaning": "gazete",
+  "pos": "isim",
+  "example": "He works for a newspaper.",
+  "exampleTr": "Bir gazetede çalışıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈnjuːzpeɪpə(r)/"
+ },
+ {
+  "word": "over there",
+  "meaning": "şurada / orada",
+  "pos": "zarf",
+  "example": "They're over there near the window.",
+  "exampleTr": "Şurada, pencerenin yanındalar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌəʊvə ˈðeə(r)/"
+ },
+ {
+  "word": "park",
+  "meaning": "park",
+  "pos": "isim",
+  "example": "London Zoo is in The Regent's Park.",
+  "exampleTr": "Londra Hayvanat Bahçesi Regent's Park'ta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pɑːk/"
+ },
+ {
+  "word": "pence",
+  "meaning": "peniler",
+  "pos": "çoğul isim",
+  "example": "It's five pounds ninety-nine pence.",
+  "exampleTr": "Beş sterlin doksan dokuz peni.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pens/"
+ },
+ {
+  "word": "pharmacy",
+  "meaning": "eczane",
+  "pos": "isim",
+  "example": "I need to go to the pharmacy.",
+  "exampleTr": "Eczaneye gitmem gerekiyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfɑːməsi/"
+ },
+ {
+  "word": "play",
+  "meaning": "oynamak / çalmak",
+  "pos": "fiil",
+  "example": "He also plays badminton.",
+  "exampleTr": "Badminton da oynar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pleɪ/"
+ },
+ {
+  "word": "pound",
+  "meaning": "sterlin",
+  "pos": "isim",
+  "example": "It's three pounds.",
+  "exampleTr": "Üç sterlin.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/paʊnd/"
+ },
+ {
+  "word": "public transport",
+  "meaning": "toplu taşıma",
+  "pos": "isim",
+  "example": "In Sydney, 17% of people go to work on public transport.",
+  "exampleTr": "Sidney'de insanların %17'si işe toplu taşımayla gider.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌpʌblɪk ˈtrænspɔːt/"
+ },
+ {
+  "word": "same",
+  "meaning": "aynı",
+  "pos": "sıfat",
+  "example": "They have the same father but different mothers.",
+  "exampleTr": "Babaları aynı ama anneleri farklı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/seɪm/"
+ },
+ {
+  "word": "similar",
+  "meaning": "benzer",
+  "pos": "sıfat",
+  "example": "Auma and her brother have different lives, but their jobs are similar.",
+  "exampleTr": "Auma ile erkek kardeşinin hayatları farklı ama işleri benzer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsɪmələ(r)/"
+ },
+ {
+  "word": "sometimes",
+  "meaning": "bazen",
+  "pos": "zarf",
+  "example": "Sometimes he goes to other countries for his work.",
+  "exampleTr": "Bazen işi için başka ülkelere gider.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsʌmtaɪmz/"
+ },
+ {
+  "word": "South Africa",
+  "meaning": "Güney Afrika",
+  "pos": "isim",
+  "example": "We live in Johannesburg in South Africa.",
+  "exampleTr": "Güney Afrika'da, Johannesburg'da yaşıyoruz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌsaʊθ ˈæfrɪkə/"
+ },
+ {
+  "word": "South Korea",
+  "meaning": "Güney Kore",
+  "pos": "isim",
+  "example": "I live with my parents in South Korea.",
+  "exampleTr": "Güney Kore'de annemle babamla yaşıyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌsaʊθ kəˈriə/"
+ },
+ {
+  "word": "start work",
+  "meaning": "işe başlamak",
+  "pos": "ifade",
+  "example": "I start work at 8 a.m.",
+  "exampleTr": "İşe sabah 8'de başlarım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/stɑːt ˈwɜːk/"
+ },
+ {
+  "word": "Switzerland",
+  "meaning": "İsviçre",
+  "pos": "isim",
+  "example": "A lot of people in Switzerland go to work by train.",
+  "exampleTr": "İsviçre'de birçok insan işe trenle gider.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈswɪtsələnd/"
+ },
+ {
+  "word": "teach",
+  "meaning": "öğretmek",
+  "pos": "fiil",
+  "example": "They teach young people from poor families.",
+  "exampleTr": "Yoksul ailelerden gelen gençlere ders veriyorlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tiːtʃ/"
+ },
+ {
+  "word": "tennis",
+  "meaning": "tenis",
+  "pos": "isim",
+  "example": "At the weekend, Valentina plays tennis.",
+  "exampleTr": "Valentina hafta sonu tenis oynar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtenɪs/"
+ },
+ {
+  "word": "text message",
+  "meaning": "kısa mesaj",
+  "pos": "isim",
+  "example": "I send a lot of text messages to my friends.",
+  "exampleTr": "Arkadaşlarıma çok kısa mesaj gönderirim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtekst ˌmesɪdʒ/"
+ },
+ {
+  "word": "ticket",
+  "meaning": "bilet",
+  "pos": "isim",
+  "example": "You buy your ticket on the bus.",
+  "exampleTr": "Biletini otobüste alırsın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtɪkɪt/"
+ },
+ {
+  "word": "together",
+  "meaning": "birlikte",
+  "pos": "zarf",
+  "example": "We have dinner together.",
+  "exampleTr": "Akşam yemeğini birlikte yeriz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/təˈɡeðə(r)/"
+ },
+ {
+  "word": "Vietnam",
+  "meaning": "Vietnam",
+  "pos": "isim",
+  "example": "My grandparents live in Vietnam.",
+  "exampleTr": "Büyükannemle büyükbabam Vietnam'da yaşıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌvjetˈnæm/"
+ },
+ {
+  "word": "walk",
+  "meaning": "yürümek",
+  "pos": "fiil",
+  "example": "He doesn't walk to work.",
+  "exampleTr": "İşe yürüyerek gitmiyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɔːk/"
+ },
+ {
+  "word": "watch",
+  "meaning": "izlemek",
+  "pos": "fiil",
+  "example": "I watch TV at the weekend.",
+  "exampleTr": "Hafta sonu televizyon izlerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɒtʃ/"
+ },
+ {
+  "word": "writer",
+  "meaning": "yazar",
+  "pos": "isim",
+  "example": "Ben Stiller is a film actor and writer.",
+  "exampleTr": "Ben Stiller bir sinema oyuncusu ve yazar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈraɪtə(r)/"
+ },
+ {
+  "word": "Monday",
+  "meaning": "pazartesi",
+  "pos": "isim",
+  "example": "See you on Monday.",
+  "exampleTr": "Pazartesi görüşürüz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmʌndeɪ/"
+ },
+ {
+  "word": "Tuesday",
+  "meaning": "salı",
+  "pos": "isim",
+  "example": "See you on Tuesday.",
+  "exampleTr": "Salı görüşürüz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtjuːzdeɪ/"
+ },
+ {
+  "word": "Wednesday",
+  "meaning": "çarşamba",
+  "pos": "isim",
+  "example": "See you on Wednesday.",
+  "exampleTr": "Çarşamba görüşürüz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈwenzdeɪ/"
+ },
+ {
+  "word": "Thursday",
+  "meaning": "perşembe",
+  "pos": "isim",
+  "example": "See you on Thursday.",
+  "exampleTr": "Perşembe görüşürüz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈθɜːzdeɪ/"
+ },
+ {
+  "word": "Friday",
+  "meaning": "cuma",
+  "pos": "isim",
+  "example": "See you on Friday.",
+  "exampleTr": "Cuma görüşürüz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfraɪdeɪ/"
+ },
+ {
+  "word": "Saturday",
+  "meaning": "cumartesi",
+  "pos": "isim",
+  "example": "See you on Saturday.",
+  "exampleTr": "Cumartesi görüşürüz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsætədeɪ/"
+ },
+ {
+  "word": "Sunday",
+  "meaning": "pazar",
+  "pos": "isim",
+  "example": "See you on Sunday.",
+  "exampleTr": "Pazar görüşürüz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsʌndeɪ/"
+ },
+ {
+  "word": "a piece of",
+  "meaning": "bir parça / bir adet",
+  "pos": "ifade",
+  "example": "They wear a piece of wood on their heads.",
+  "exampleTr": "Başlarında bir parça tahta taşırlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ə ˈpiːs əv/"
+ },
+ {
+  "word": "adult",
+  "meaning": "yetişkin",
+  "pos": "isim",
+  "example": "The museum costs £5 for children and £10 for adults.",
+  "exampleTr": "Müze çocuklar için 5, yetişkinler için 10 sterlin.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈædʌlt/"
+ },
+ {
+  "word": "always",
+  "meaning": "her zaman",
+  "pos": "zarf",
+  "example": "I always buy my own clothes.",
+  "exampleTr": "Kıyafetlerimi her zaman kendim alırım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɔːlweɪz/"
+ },
+ {
+  "word": "amazing",
+  "meaning": "harika",
+  "pos": "sıfat",
+  "example": "Jenny's clothes are always amazing.",
+  "exampleTr": "Jenny'nin kıyafetleri her zaman harika.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈmeɪzɪŋ/"
+ },
+ {
+  "word": "announcement",
+  "meaning": "duyuru / anons",
+  "pos": "isim",
+  "example": "This is an announcement for passengers on flight FW1632.",
+  "exampleTr": "Bu, FW1632 sefer sayılı uçuşun yolcularına yönelik bir anonstur.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈnaʊnsmənt/"
+ },
+ {
+  "word": "architecture",
+  "meaning": "mimari",
+  "pos": "isim",
+  "example": "I love the architecture in Manchester.",
+  "exampleTr": "Manchester'daki mimariye bayılıyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɑːkɪtektʃə(r)/"
+ },
+ {
+  "word": "arm",
+  "meaning": "kol",
+  "pos": "isim",
+  "example": "People have two arms and two legs.",
+  "exampleTr": "İnsanların iki kolu ve iki bacağı vardır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɑːm/"
+ },
+ {
+  "word": "bank",
+  "meaning": "banka",
+  "pos": "isim",
+  "example": "I always wear smart clothes in the week, because I work in a bank.",
+  "exampleTr": "Bankada çalıştığım için hafta içi hep şık giyinirim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bæŋk/"
+ },
+ {
+  "word": "bare feet",
+  "meaning": "çıplak ayaklar",
+  "pos": "ifade",
+  "example": "Children walk with bare feet in the street.",
+  "exampleTr": "Çocuklar sokakta çıplak ayakla yürüyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/beə(r) ˈfiːt/"
+ },
+ {
+  "word": "basic",
+  "meaning": "temel",
+  "pos": "sıfat",
+  "example": "There are only four basic types of clothes.",
+  "exampleTr": "Sadece dört temel kıyafet türü var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbeɪsɪk/"
+ },
+ {
+  "word": "because",
+  "meaning": "çünkü",
+  "pos": "bağlaç",
+  "example": "I like people's clothes in London, because they are different.",
+  "exampleTr": "Londra'da insanların kıyafetlerini seviyorum çünkü farklılar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɪˈkɒz/"
+ },
+ {
+  "word": "black",
+  "meaning": "siyah",
+  "pos": "sıfat",
+  "example": "I really like old black-and-white films.",
+  "exampleTr": "Eski siyah beyaz filmleri gerçekten seviyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/blæk/"
+ },
+ {
+  "word": "blue",
+  "meaning": "mavi",
+  "pos": "sıfat",
+  "example": "She has a red top and blue jeans.",
+  "exampleTr": "Kırmızı bir üstü ve mavi bir kot pantolonu var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bluː/"
+ },
+ {
+  "word": "body",
+  "meaning": "vücut",
+  "pos": "isim",
+  "example": "Where on the body does a Tuareg man wear a 'tagelmust'?",
+  "exampleTr": "Tuareg erkekleri \"tagelmust\"u vücudun neresine takar?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɒdi/"
+ },
+ {
+  "word": "Bolivia",
+  "meaning": "Bolivya",
+  "pos": "isim",
+  "example": "The Chola women of Bolivia are famous for their style.",
+  "exampleTr": "Bolivyalı Chola kadınları tarzlarıyla ünlüdür.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bəˈlɪviə/"
+ },
+ {
+  "word": "bowler hat",
+  "meaning": "melon şapka",
+  "pos": "isim",
+  "example": "They wear big skirts and bowler hats.",
+  "exampleTr": "Büyük etekler giyer ve melon şapka takarlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌbəʊlə ˈhæt/"
+ },
+ {
+  "word": "brown",
+  "meaning": "kahverengi",
+  "pos": "sıfat",
+  "example": "They want to have brown skin.",
+  "exampleTr": "Bronz tenli olmak istiyorlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/braʊn/"
+ },
+ {
+  "word": "busy",
+  "meaning": "meşgul / yoğun",
+  "pos": "sıfat",
+  "example": "Hi, Hannah. Are you busy on Saturday?",
+  "exampleTr": "Selam Hannah. Cumartesi meşgul müsün?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɪzi/"
+ },
+ {
+  "word": "buy",
+  "meaning": "satın almak",
+  "pos": "fiil",
+  "example": "Where do I buy a ticket?",
+  "exampleTr": "Bileti nereden alabilirim?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/baɪ/"
+ },
+ {
+  "word": "casual",
+  "meaning": "gündelik / rahat",
+  "pos": "sıfat",
+  "example": "I sometimes wear casual clothes.",
+  "exampleTr": "Bazen rahat kıyafetler giyerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkæʒuəl/"
+ },
+ {
+  "word": "change",
+  "meaning": "değiştirmek",
+  "pos": "fiil",
+  "example": "The Allianz Arena changes colour because different teams play there.",
+  "exampleTr": "Allianz Arena'nın rengi değişir çünkü orada farklı takımlar oynar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tʃeɪndʒ/"
+ },
+ {
+  "word": "cinema",
+  "meaning": "sinema",
+  "pos": "isim",
+  "example": "See you at the cinema at 6.15.",
+  "exampleTr": "6.15'te sinemada görüşürüz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsɪnəmə/"
+ },
+ {
+  "word": "close",
+  "meaning": "kapatmak",
+  "pos": "fiil",
+  "example": "When do the shops close on Saturday?",
+  "exampleTr": "Cumartesi günü dükkânlar ne zaman kapanıyor?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kləʊz/"
+ },
+ {
+  "word": "clothes",
+  "meaning": "kıyafetler",
+  "pos": "çoğul isim",
+  "example": "At the weekend I usually wear sports clothes.",
+  "exampleTr": "Hafta sonları genellikle spor kıyafetleri giyerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kləʊðz/"
+ },
+ {
+  "word": "colour",
+  "meaning": "renk",
+  "pos": "isim",
+  "example": "What's your favourite colour?",
+  "exampleTr": "En sevdiğin renk ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkʌlə(r)/"
+ },
+ {
+  "word": "colourful",
+  "meaning": "renkli",
+  "pos": "sıfat",
+  "example": "Their clothes are always really colourful.",
+  "exampleTr": "Kıyafetleri her zaman çok renklidir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkʌləfl/"
+ },
+ {
+  "word": "comment",
+  "meaning": "yorum",
+  "pos": "isim",
+  "example": "I sometimes write comments on websites.",
+  "exampleTr": "Bazen internet sitelerine yorum yazarım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkɒment/"
+ },
+ {
+  "word": "designer",
+  "meaning": "tasarımcı",
+  "pos": "isim",
+  "example": "Emma is a clothes designer, too.",
+  "exampleTr": "Emma da bir kıyafet tasarımcısı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dɪˈzaɪnə(r)/"
+ },
+ {
+  "word": "dress",
+  "meaning": "elbise",
+  "pos": "isim",
+  "example": "Her dresses are amazing!",
+  "exampleTr": "Elbiseleri harika!",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dres/"
+ },
+ {
+  "word": "eat",
+  "meaning": "yemek",
+  "pos": "fiil",
+  "example": "When does your family eat dinner?",
+  "exampleTr": "Ailen akşam yemeğini ne zaman yer?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/iːt/"
+ },
+ {
+  "word": "Europe",
+  "meaning": "Avrupa",
+  "pos": "isim",
+  "example": "In northern Europe people put fake tan on their hands and faces.",
+  "exampleTr": "Kuzey Avrupa'da insanlar ellerine ve yüzlerine yapay bronzlaştırıcı sürer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈjʊərəp/"
+ },
+ {
+  "word": "every day",
+  "meaning": "her gün",
+  "pos": "zarf",
+  "example": "It's open from ten to six every day.",
+  "exampleTr": "Her gün ondan altıya kadar açık.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌevri ˈdeɪ/"
+ },
+ {
+  "word": "example",
+  "meaning": "örnek",
+  "pos": "isim",
+  "example": "Our neighbours, David and Erika, are a good example.",
+  "exampleTr": "Komşularımız David ve Erika buna iyi bir örnek.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪɡˈzɑːmpl/"
+ },
+ {
+  "word": "exciting",
+  "meaning": "heyecan verici",
+  "pos": "sıfat",
+  "example": "Clothes shopping is exciting.",
+  "exampleTr": "Kıyafet alışverişi heyecan vericidir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪkˈsaɪtɪŋ/"
+ },
+ {
+  "word": "face",
+  "meaning": "yüz",
+  "pos": "isim",
+  "example": "She's got a really lovely face.",
+  "exampleTr": "Gerçekten çok güzel bir yüzü var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/feɪs/"
+ },
+ {
+  "word": "fake tan",
+  "meaning": "yapay bronzluk",
+  "pos": "ifade",
+  "example": "People use fake tan because they don't like white skin.",
+  "exampleTr": "İnsanlar beyaz teni sevmedikleri için yapay bronzlaştırıcı kullanıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/feɪk ˈtæn/"
+ },
+ {
+  "word": "famous",
+  "meaning": "ünlü",
+  "pos": "sıfat",
+  "example": "Mt. Angel is famous for its festival – the 'Oktoberfest'.",
+  "exampleTr": "Mt. Angel, Oktoberfest festivaliyle ünlüdür.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfeɪməs/"
+ },
+ {
+  "word": "fashion",
+  "meaning": "moda",
+  "pos": "isim",
+  "example": "They love fashion, but they don't like new clothes.",
+  "exampleTr": "Modayı seviyorlar ama yeni kıyafetleri sevmiyorlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfæʃn/"
+ },
+ {
+  "word": "feature",
+  "meaning": "özellik",
+  "pos": "isim",
+  "example": "The Allianz Arena has an interesting design feature – it changes colour.",
+  "exampleTr": "Allianz Arena'nın ilginç bir tasarım özelliği var: rengi değişiyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfiːtʃə(r)/"
+ },
+ {
+  "word": "first floor",
+  "meaning": "birinci kat",
+  "pos": "isim",
+  "example": "My office is on the first floor.",
+  "exampleTr": "Ofisim birinci katta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌfɜːst ˈflɔː(r)/"
+ },
+ {
+  "word": "floor",
+  "meaning": "kat / zemin",
+  "pos": "isim",
+  "example": "There's a restaurant on the top floor.",
+  "exampleTr": "En üst katta bir restoran var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/flɔː(r)/"
+ },
+ {
+  "word": "flower",
+  "meaning": "çiçek",
+  "pos": "isim",
+  "example": "They put white and red flowers on top of their heads.",
+  "exampleTr": "Başlarının üstüne beyaz ve kırmızı çiçekler koyuyorlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈflaʊə(r)/"
+ },
+ {
+  "word": "foot",
+  "meaning": "ayak",
+  "pos": "isim",
+  "example": "We wear shoes and socks on our feet.",
+  "exampleTr": "Ayaklarımıza ayakkabı ve çorap giyeriz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fʊt/"
+ },
+ {
+  "word": "France",
+  "meaning": "Fransa",
+  "pos": "isim",
+  "example": "My friend has a house in France.",
+  "exampleTr": "Arkadaşımın Fransa'da bir evi var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/frɑːns/"
+ },
+ {
+  "word": "go shopping",
+  "meaning": "alışverişe gitmek",
+  "pos": "ifade",
+  "example": "I sometimes go shopping with my wife.",
+  "exampleTr": "Bazen eşimle alışverişe giderim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɡəʊ ˈʃɒpɪŋ/"
+ },
+ {
+  "word": "good quality",
+  "meaning": "iyi kalite",
+  "pos": "ifade",
+  "example": "Expensive clothes are good quality.",
+  "exampleTr": "Pahalı kıyafetler kalitelidir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡʊd ˈkwɒləti/"
+ },
+ {
+  "word": "green",
+  "meaning": "yeşil",
+  "pos": "sıfat",
+  "example": "I've got brown hair and green eyes.",
+  "exampleTr": "Kahverengi saçlarım ve yeşil gözlerim var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡriːn/"
+ },
+ {
+  "word": "grey",
+  "meaning": "gri",
+  "pos": "sıfat",
+  "example": "I wear grey trousers to work.",
+  "exampleTr": "İşe gri pantolon giyerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡreɪ/"
+ },
+ {
+  "word": "hair",
+  "meaning": "saç",
+  "pos": "isim",
+  "example": "She's got really long hair.",
+  "exampleTr": "Saçları gerçekten çok uzun.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/heə(r)/"
+ },
+ {
+  "word": "hand",
+  "meaning": "el",
+  "pos": "isim",
+  "example": "Some people put fake tan on their hands.",
+  "exampleTr": "Bazı insanlar ellerine yapay bronzlaştırıcı sürer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hænd/"
+ },
+ {
+  "word": "head",
+  "meaning": "baş",
+  "pos": "isim",
+  "example": "They've got very long hair and they put it up on their heads.",
+  "exampleTr": "Saçları çok uzun ve başlarının üstünde toplarlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hed/"
+ },
+ {
+  "word": "important",
+  "meaning": "önemli",
+  "pos": "sıfat",
+  "example": "Clothes aren't important to me.",
+  "exampleTr": "Kıyafetler benim için önemli değil.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪmˈpɔːtnt/"
+ },
+ {
+  "word": "in the week",
+  "meaning": "hafta içi",
+  "pos": "zarf",
+  "example": "I never wear casual clothes in the week.",
+  "exampleTr": "Hafta içi asla rahat kıyafetler giymem.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɪn ðə ˈwiːk/"
+ },
+ {
+  "word": "Indian",
+  "meaning": "Hint / Hindistan'a ait",
+  "pos": "sıfat",
+  "example": "Where do Indian women put henna?",
+  "exampleTr": "Hintli kadınlar kınayı nereye yakar?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɪndiən/"
+ },
+ {
+  "word": "information",
+  "meaning": "bilgi",
+  "pos": "isim",
+  "example": "I have my travel information in an email.",
+  "exampleTr": "Seyahat bilgilerim bir e-postada.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɪnfəˈmeɪʃn/"
+ },
+ {
+  "word": "jacket",
+  "meaning": "ceket",
+  "pos": "isim",
+  "example": "Has he got a red jacket?",
+  "exampleTr": "Kırmızı bir ceketi var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdʒækɪt/"
+ },
+ {
+  "word": "jeans",
+  "meaning": "kot pantolon",
+  "pos": "çoğul isim",
+  "example": "I like Ramon's jeans, but I don't like his hat.",
+  "exampleTr": "Ramon'un kot pantolonunu beğeniyorum ama şapkasını beğenmiyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dʒiːnz/"
+ },
+ {
+  "word": "jumper",
+  "meaning": "kazak",
+  "pos": "isim",
+  "example": "I wear jumpers when it's cold.",
+  "exampleTr": "Hava soğukken kazak giyerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdʒʌmpə(r)/"
+ },
+ {
+  "word": "late",
+  "meaning": "geç",
+  "pos": "sıfat",
+  "example": "'I get up at 8 a.m.' 'That's late.'",
+  "exampleTr": "\"Sabah 8'de kalkarım.\" \"Bu geç.\"",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/leɪt/"
+ },
+ {
+  "word": "leather",
+  "meaning": "deri",
+  "pos": "sıfat",
+  "example": "David often wears cowboy shirts and leather jackets.",
+  "exampleTr": "David sık sık kovboy gömlekleri ve deri ceketler giyer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈleðə(r)/"
+ },
+ {
+  "word": "leave",
+  "meaning": "ayrılmak / çıkmak",
+  "pos": "fiil",
+  "example": "The bus leaves at 9.35.",
+  "exampleTr": "Otobüs 9.35'te kalkıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/liːv/"
+ },
+ {
+  "word": "leg",
+  "meaning": "bacak",
+  "pos": "isim",
+  "example": "Women put it on their arms and legs.",
+  "exampleTr": "Kadınlar onu kollarına ve bacaklarına sürer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/leɡ/"
+ },
+ {
+  "word": "location",
+  "meaning": "konum",
+  "pos": "isim",
+  "example": "What's the location of the hotel?",
+  "exampleTr": "Otelin konumu nerede?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ləʊˈkeɪʃn/"
+ },
+ {
+  "word": "long",
+  "meaning": "uzun",
+  "pos": "sıfat",
+  "example": "In Bolivia, some women wear really long skirts.",
+  "exampleTr": "Bolivya'da bazı kadınlar çok uzun etekler giyer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/lɒŋ/"
+ },
+ {
+  "word": "lunch",
+  "meaning": "öğle yemeği",
+  "pos": "isim",
+  "example": "Do you want to meet for lunch?",
+  "exampleTr": "Öğle yemeği için buluşmak ister misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/lʌntʃ/"
+ },
+ {
+  "word": "magazine",
+  "meaning": "dergi",
+  "pos": "isim",
+  "example": "Fashion magazines often have young people in them.",
+  "exampleTr": "Moda dergilerinde genellikle genç insanlar olur.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌmæɡəˈziːn/"
+ },
+ {
+  "word": "make arrangements",
+  "meaning": "plan yapmak / ayarlamak",
+  "pos": "ifade",
+  "example": "I usually make arrangements with my friends by text message.",
+  "exampleTr": "Arkadaşlarımla genellikle kısa mesajla plan yaparım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/meɪk əˈreɪndʒmənts/"
+ },
+ {
+  "word": "midday",
+  "meaning": "öğle vakti",
+  "pos": "isim",
+  "example": "The restaurant is open from 12 midday to 12 at night.",
+  "exampleTr": "Restoran öğlen 12'den gece 12'ye kadar açık.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌmɪdˈdeɪ/"
+ },
+ {
+  "word": "modern",
+  "meaning": "modern",
+  "pos": "sıfat",
+  "example": "Why do they like that modern building?",
+  "exampleTr": "O modern binayı neden seviyorlar?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmɒdn/"
+ },
+ {
+  "word": "music",
+  "meaning": "müzik",
+  "pos": "isim",
+  "example": "What music does she like?",
+  "exampleTr": "Ne tür müzik sever?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmjuːzɪk/"
+ },
+ {
+  "word": "never",
+  "meaning": "hiçbir zaman",
+  "pos": "zarf",
+  "example": "They never wear the same clothes.",
+  "exampleTr": "Aynı kıyafetleri asla giymezler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈnevə(r)/"
+ },
+ {
+  "word": "next",
+  "meaning": "sonraki",
+  "pos": "sıfat",
+  "example": "What time is the next metro?",
+  "exampleTr": "Sonraki metro saat kaçta?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/nekst/"
+ },
+ {
+  "word": "night",
+  "meaning": "gece",
+  "pos": "isim",
+  "example": "The bar is open from 12 midday to 11 at night.",
+  "exampleTr": "Bar öğlen 12'den gece 11'e kadar açık.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/naɪt/"
+ },
+ {
+  "word": "often",
+  "meaning": "sık sık",
+  "pos": "zarf",
+  "example": "Matt often works at home.",
+  "exampleTr": "Matt sık sık evden çalışır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɒfn/"
+ },
+ {
+  "word": "open",
+  "meaning": "açmak / açık",
+  "pos": "fiil",
+  "example": "What time does the museum open?",
+  "exampleTr": "Müze saat kaçta açılıyor?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈəʊpən/"
+ },
+ {
+  "word": "opening times",
+  "meaning": "açılış saatleri",
+  "pos": "isim",
+  "example": "The opening times of the shop are 9 a.m. in the week and 10 a.m. at weekends.",
+  "exampleTr": "Dükkân hafta içi 9'da, hafta sonu 10'da açılır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈəʊpənɪŋ taɪmz/"
+ },
+ {
+  "word": "orange",
+  "meaning": "turuncu",
+  "pos": "sıfat",
+  "example": "They want to have brown skin, but sometimes the colour is orange!",
+  "exampleTr": "Bronz tenli olmak istiyorlar ama bazen renk turuncu oluyor!",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɒrɪndʒ/"
+ },
+ {
+  "word": "outside",
+  "meaning": "dışarıda",
+  "pos": "zarf",
+  "example": "They don't wear it in the house but they wear it outside.",
+  "exampleTr": "Onu evde giymezler ama dışarıda giyerler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌaʊtˈsaɪd/"
+ },
+ {
+  "word": "popular",
+  "meaning": "popüler",
+  "pos": "sıfat",
+  "example": "The café is a popular place to have food and drink.",
+  "exampleTr": "Kafe, yiyip içmek için sevilen bir yer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpɒpjələ(r)/"
+ },
+ {
+  "word": "public",
+  "meaning": "halk / kamu",
+  "pos": "isim",
+  "example": "Is it open to the public?",
+  "exampleTr": "Halka açık mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpʌblɪk/"
+ },
+ {
+  "word": "really",
+  "meaning": "gerçekten / çok",
+  "pos": "zarf",
+  "example": "He's got really short hair.",
+  "exampleTr": "Saçları gerçekten çok kısa.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈrɪəli/"
+ },
+ {
+  "word": "reason",
+  "meaning": "neden",
+  "pos": "isim",
+  "example": "What's the reason that you are late?",
+  "exampleTr": "Geç kalmanın nedeni ne?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈriːzn/"
+ },
+ {
+  "word": "red",
+  "meaning": "kırmızı",
+  "pos": "sıfat",
+  "example": "Kuniko's got a beautiful red top.",
+  "exampleTr": "Kuniko'nun çok güzel kırmızı bir üstü var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/red/"
+ },
+ {
+  "word": "shawl",
+  "meaning": "şal",
+  "pos": "isim",
+  "example": "They wear a shawl around their body because it is sometimes very cold.",
+  "exampleTr": "Hava bazen çok soğuk olduğu için vücutlarına şal sararlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ʃɔːl/"
+ },
+ {
+  "word": "shirt",
+  "meaning": "gömlek",
+  "pos": "isim",
+  "example": "He has a blue shirt.",
+  "exampleTr": "Mavi bir gömleği var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ʃɜːt/"
+ },
+ {
+  "word": "shoes",
+  "meaning": "ayakkabılar",
+  "pos": "çoğul isim",
+  "example": "In New Zealand, children don't always wear shoes.",
+  "exampleTr": "Yeni Zelanda'da çocuklar her zaman ayakkabı giymez.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ʃuːz/"
+ },
+ {
+  "word": "skin",
+  "meaning": "cilt",
+  "pos": "isim",
+  "example": "People use fake tan because they don't like white skin.",
+  "exampleTr": "İnsanlar beyaz teni sevmedikleri için yapay bronzlaştırıcı kullanıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/skɪn/"
+ },
+ {
+  "word": "skirt",
+  "meaning": "etek",
+  "pos": "isim",
+  "example": "She has a really long skirt.",
+  "exampleTr": "Çok uzun bir eteği var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/skɜːt/"
+ },
+ {
+  "word": "smart",
+  "meaning": "şık",
+  "pos": "sıfat",
+  "example": "I never wear smart clothes at work.",
+  "exampleTr": "İşte asla şık kıyafetler giymem.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/smɑːt/"
+ },
+ {
+  "word": "speak",
+  "meaning": "konuşmak",
+  "pos": "fiil",
+  "example": "Do you speak English?",
+  "exampleTr": "İngilizce konuşuyor musun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/spiːk/"
+ },
+ {
+  "word": "sports",
+  "meaning": "sporlar",
+  "pos": "çoğul isim",
+  "example": "My father sometimes wears sports clothes.",
+  "exampleTr": "Babam bazen spor kıyafetleri giyer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/spɔːts/"
+ },
+ {
+  "word": "stadium",
+  "meaning": "stadyum",
+  "pos": "isim",
+  "example": "The Allianz Arena is a football stadium in Munich.",
+  "exampleTr": "Allianz Arena, Münih'te bir futbol stadyumu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsteɪdiəm/"
+ },
+ {
+  "word": "strange",
+  "meaning": "tuhaf",
+  "pos": "sıfat",
+  "example": "It's really strange to see this.",
+  "exampleTr": "Bunu görmek gerçekten tuhaf.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/streɪndʒ/"
+ },
+ {
+  "word": "strong",
+  "meaning": "güçlü",
+  "pos": "sıfat",
+  "example": "The sun and wind are very strong in the Sahara.",
+  "exampleTr": "Sahra'da güneş ve rüzgâr çok güçlüdür.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/strɒŋ/"
+ },
+ {
+  "word": "style",
+  "meaning": "tarz",
+  "pos": "isim",
+  "example": "Their style is very traditional.",
+  "exampleTr": "Tarzları çok geleneksel.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/staɪl/"
+ },
+ {
+  "word": "sun",
+  "meaning": "güneş",
+  "pos": "isim",
+  "example": "The sun is strong in the Sahara.",
+  "exampleTr": "Sahra'da güneş çok güçlüdür.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sʌn/"
+ },
+ {
+  "word": "swimming pool",
+  "meaning": "yüzme havuzu",
+  "pos": "isim",
+  "example": "There's a swimming pool and a park.",
+  "exampleTr": "Bir yüzme havuzu ve bir park var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈswɪmɪŋ puːl/"
+ },
+ {
+  "word": "team",
+  "meaning": "takım",
+  "pos": "isim",
+  "example": "Different teams play football there.",
+  "exampleTr": "Orada farklı takımlar futbol oynar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tiːm/"
+ },
+ {
+  "word": "think",
+  "meaning": "düşünmek",
+  "pos": "fiil",
+  "example": "They think shoes are bad for their feet.",
+  "exampleTr": "Ayakkabıların ayaklarına zararlı olduğunu düşünüyorlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/θɪŋk/"
+ },
+ {
+  "word": "top",
+  "meaning": "üst giysi",
+  "pos": "isim",
+  "example": "Lucy's got a beautiful yellow top.",
+  "exampleTr": "Lucy'nin çok güzel sarı bir üstü var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tɒp/"
+ },
+ {
+  "word": "town",
+  "meaning": "kasaba",
+  "pos": "isim",
+  "example": "What time is the next bus to the town centre?",
+  "exampleTr": "Kasaba merkezine giden sonraki otobüs saat kaçta?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/taʊn/"
+ },
+ {
+  "word": "traditional",
+  "meaning": "geleneksel",
+  "pos": "sıfat",
+  "example": "On their bodies they wear a traditional dress called a kimono.",
+  "exampleTr": "Vücutlarına kimono adı verilen geleneksel bir giysi giyerler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/trəˈdɪʃənl/"
+ },
+ {
+  "word": "trainers",
+  "meaning": "spor ayakkabıları",
+  "pos": "çoğul isim",
+  "example": "I wear trainers when I go running.",
+  "exampleTr": "Koşuya giderken spor ayakkabı giyerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtreɪnəz/"
+ },
+ {
+  "word": "travel",
+  "meaning": "seyahat etmek",
+  "pos": "fiil",
+  "example": "I travel by bus a lot.",
+  "exampleTr": "Çok sık otobüsle seyahat ederim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtrævl/"
+ },
+ {
+  "word": "trousers",
+  "meaning": "pantolon",
+  "pos": "çoğul isim",
+  "example": "A Sudanese woman doesn't wear trousers.",
+  "exampleTr": "Sudanlı bir kadın pantolon giymez.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtraʊzəz/"
+ },
+ {
+  "word": "T-shirt",
+  "meaning": "tişört",
+  "pos": "isim",
+  "example": "I usually wear a T-shirt on hot days.",
+  "exampleTr": "Sıcak günlerde genellikle tişört giyerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtiːʃɜːt/"
+ },
+ {
+  "word": "type",
+  "meaning": "tür",
+  "pos": "isim",
+  "example": "You probably think that there are many different types of clothes.",
+  "exampleTr": "Muhtemelen çok farklı kıyafet türleri olduğunu düşünüyorsun.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/taɪp/"
+ },
+ {
+  "word": "unusual",
+  "meaning": "alışılmadık",
+  "pos": "sıfat",
+  "example": "This building is unusual – it changes colour.",
+  "exampleTr": "Bu bina alışılmadık: rengi değişiyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ʌnˈjuːʒuəl/"
+ },
+ {
+  "word": "useful",
+  "meaning": "yararlı",
+  "pos": "sıfat",
+  "example": "Why is English a useful language?",
+  "exampleTr": "İngilizce neden yararlı bir dil?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈjuːsfl/"
+ },
+ {
+  "word": "usually",
+  "meaning": "genellikle",
+  "pos": "zarf",
+  "example": "I usually go shopping at the weekend.",
+  "exampleTr": "Genellikle hafta sonu alışverişe giderim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈjuːʒuəli/"
+ },
+ {
+  "word": "wear",
+  "meaning": "giymek",
+  "pos": "fiil",
+  "example": "I often wear smart clothes at work.",
+  "exampleTr": "İşte sık sık şık kıyafetler giyerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/weə(r)/"
+ },
+ {
+  "word": "white",
+  "meaning": "beyaz",
+  "pos": "sıfat",
+  "example": "The Allianz Arena is white for the German national team.",
+  "exampleTr": "Allianz Arena, Alman milli takımı için beyaz olur.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/waɪt/"
+ },
+ {
+  "word": "why",
+  "meaning": "neden",
+  "pos": "soru sözcüğü",
+  "example": "Why do you study English?",
+  "exampleTr": "Neden İngilizce çalışıyorsun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/waɪ/"
+ },
+ {
+  "word": "wind",
+  "meaning": "rüzgâr",
+  "pos": "isim",
+  "example": "The wind is very strong in the Arctic.",
+  "exampleTr": "Kuzey Kutbu'nda rüzgâr çok güçlüdür.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɪnd/"
+ },
+ {
+  "word": "wood",
+  "meaning": "ahşap",
+  "pos": "isim",
+  "example": "On their feet they wear big shoes made of wood.",
+  "exampleTr": "Ayaklarına ahşaptan yapılmış büyük ayakkabılar giyerler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wʊd/"
+ },
+ {
+  "word": "yellow",
+  "meaning": "sarı",
+  "pos": "sıfat",
+  "example": "The man in the yellow shirt is Javier.",
+  "exampleTr": "Sarı gömlekli adam Javier.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈjeləʊ/"
+ },
+ {
+  "word": "access",
+  "meaning": "erişim",
+  "pos": "isim",
+  "example": "Guests have 24-hour access to the hotel.",
+  "exampleTr": "Misafirler otele 24 saat erişebilir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈækses/"
+ },
+ {
+  "word": "air conditioning",
+  "meaning": "klima",
+  "pos": "isim",
+  "example": "There is air conditioning in every room.",
+  "exampleTr": "Her odada klima var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌeə ˈkəndɪʃnɪŋ/"
+ },
+ {
+  "word": "all",
+  "meaning": "tüm / hepsi",
+  "pos": "belirleyici",
+  "example": "All the flats have got lovely balconies.",
+  "exampleTr": "Tüm dairelerin güzel balkonları var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɔːl/"
+ },
+ {
+  "word": "another",
+  "meaning": "başka bir / bir tane daha",
+  "pos": "belirleyici",
+  "example": "You can have another room.",
+  "exampleTr": "Başka bir oda alabilirsiniz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈnʌðə(r)/"
+ },
+ {
+  "word": "area",
+  "meaning": "alan / bölge",
+  "pos": "isim",
+  "example": "There's one dining area for all the students in the flat.",
+  "exampleTr": "Dairedeki tüm öğrenciler için tek bir yemek alanı var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈeəriə/"
+ },
+ {
+  "word": "arrive",
+  "meaning": "varmak",
+  "pos": "fiil",
+  "example": "I arrive in Barcelona at four o'clock.",
+  "exampleTr": "Barselona'ya saat dörtte varıyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈraɪv/"
+ },
+ {
+  "word": "bakery",
+  "meaning": "fırın",
+  "pos": "isim",
+  "example": "There's an amazing bakery – my favourite shop in Lewisburg.",
+  "exampleTr": "Harika bir fırın var; Lewisburg'daki en sevdiğim dükkân.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbeɪkəri/"
+ },
+ {
+  "word": "balcony",
+  "meaning": "balkon",
+  "pos": "isim",
+  "example": "Has each room got a balcony?",
+  "exampleTr": "Her odanın balkonu var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbælkəni/"
+ },
+ {
+  "word": "bath",
+  "meaning": "küvet / banyo",
+  "pos": "isim",
+  "example": "Has our room got a bath?",
+  "exampleTr": "Odamızda küvet var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɑːθ/"
+ },
+ {
+  "word": "bathroom",
+  "meaning": "banyo",
+  "pos": "isim",
+  "example": "Each bathroom has got a shower and a toilet.",
+  "exampleTr": "Her banyoda bir duş ve bir tuvalet var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɑːθrʊm/"
+ },
+ {
+  "word": "bed",
+  "meaning": "yatak",
+  "pos": "isim",
+  "example": "The other bedroom has got a European bed.",
+  "exampleTr": "Diğer yatak odasında Avrupa tipi bir yatak var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bed/"
+ },
+ {
+  "word": "book",
+  "meaning": "rezervasyon yapmak",
+  "pos": "fiil",
+  "example": "It looks great. Let's book it.",
+  "exampleTr": "Harika görünüyor. Hadi rezervasyon yapalım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bʊk/"
+ },
+ {
+  "word": "broken",
+  "meaning": "bozuk / kırık",
+  "pos": "sıfat",
+  "example": "The phone in my room is broken.",
+  "exampleTr": "Odamdaki telefon bozuk.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbrəʊkən/"
+ },
+ {
+  "word": "café",
+  "meaning": "kafe",
+  "pos": "isim",
+  "example": "There's a café near the hotel.",
+  "exampleTr": "Otelin yakınında bir kafe var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkæfeɪ/"
+ },
+ {
+  "word": "car park",
+  "meaning": "otopark",
+  "pos": "isim",
+  "example": "Is there a hotel car park?",
+  "exampleTr": "Otelin otoparkı var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkɑː pɑːk/"
+ },
+ {
+  "word": "chair",
+  "meaning": "sandalye",
+  "pos": "isim",
+  "example": "There is a table and four chairs on each balcony.",
+  "exampleTr": "Her balkonda bir masa ve dört sandalye var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tʃeə(r)/"
+ },
+ {
+  "word": "check-in",
+  "meaning": "giriş işlemi",
+  "pos": "isim",
+  "example": "Check-in is after 2 p.m.",
+  "exampleTr": "Giriş işlemi öğleden sonra 2'den sonra.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtʃek ɪn/"
+ },
+ {
+  "word": "checkout",
+  "meaning": "çıkış işlemi",
+  "pos": "isim",
+  "example": "Checkout is before 11 a.m.",
+  "exampleTr": "Çıkış işlemi sabah 11'den önce.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtʃekaʊt/"
+ },
+ {
+  "word": "clean",
+  "meaning": "temiz",
+  "pos": "sıfat",
+  "example": "The rooms in the hotel are clean.",
+  "exampleTr": "Oteldeki odalar temiz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kliːn/"
+ },
+ {
+  "word": "code",
+  "meaning": "kod",
+  "pos": "isim",
+  "example": "I don't know the code for the door.",
+  "exampleTr": "Kapının kodunu bilmiyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kəʊd/"
+ },
+ {
+  "word": "cupboard",
+  "meaning": "dolap",
+  "pos": "isim",
+  "example": "There are towels in the cupboard.",
+  "exampleTr": "Havlular dolapta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkʌbəd/"
+ },
+ {
+  "word": "dining room",
+  "meaning": "yemek odası",
+  "pos": "isim",
+  "example": "The flat has got a small bathroom, a kitchen and a dining room.",
+  "exampleTr": "Dairede küçük bir banyo, bir mutfak ve bir yemek odası var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdaɪnɪŋ rʊm/"
+ },
+ {
+  "word": "dirty",
+  "meaning": "kirli",
+  "pos": "sıfat",
+  "example": "The bathroom is very dirty.",
+  "exampleTr": "Banyo çok kirli.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdɜːti/"
+ },
+ {
+  "word": "drink",
+  "meaning": "içecek",
+  "pos": "isim",
+  "example": "Are there any drinks in the fridge?",
+  "exampleTr": "Buzdolabında içecek var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/drɪŋk/"
+ },
+ {
+  "word": "each",
+  "meaning": "her biri",
+  "pos": "belirleyici",
+  "example": "Has each flat got a kitchen?",
+  "exampleTr": "Her dairenin mutfağı var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/iːtʃ/"
+ },
+ {
+  "word": "facilities",
+  "meaning": "olanaklar",
+  "pos": "çoğul isim",
+  "example": "Mt. Angel doesn't have a lot of facilities.",
+  "exampleTr": "Mt. Angel'da pek fazla olanak yok.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fəˈsɪlətiz/"
+ },
+ {
+  "word": "festival",
+  "meaning": "festival",
+  "pos": "isim",
+  "example": "Mt. Angel has a famous festival.",
+  "exampleTr": "Mt. Angel'ın ünlü bir festivali var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfestɪvl/"
+ },
+ {
+  "word": "fishing",
+  "meaning": "balık tutma",
+  "pos": "isim",
+  "example": "There are lots of things to do – walking, swimming and fishing.",
+  "exampleTr": "Yapacak çok şey var: yürüyüş, yüzme ve balık tutma.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfɪʃɪŋ/"
+ },
+ {
+  "word": "for hours",
+  "meaning": "saatlerce",
+  "pos": "ifade",
+  "example": "He can listen to the Beatles for hours.",
+  "exampleTr": "Beatles'ı saatlerce dinleyebilir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fə(r) ˈaʊəz/"
+ },
+ {
+  "word": "forest",
+  "meaning": "orman",
+  "pos": "isim",
+  "example": "People walk in the forest and in the mountains.",
+  "exampleTr": "İnsanlar ormanda ve dağlarda yürüyüş yapar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfɒrɪst/"
+ },
+ {
+  "word": "free parking",
+  "meaning": "ücretsiz otopark",
+  "pos": "ifade",
+  "example": "The hotel has free parking, Wi-fi and a gym.",
+  "exampleTr": "Otelde ücretsiz otopark, kablosuz internet ve spor salonu var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/friː ˈpɑːkɪŋ/"
+ },
+ {
+  "word": "fridge",
+  "meaning": "buzdolabı",
+  "pos": "isim",
+  "example": "There's a small kitchen with a fridge and microwave.",
+  "exampleTr": "Buzdolabı ve mikrodalga fırını olan küçük bir mutfak var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/frɪdʒ/"
+ },
+ {
+  "word": "give",
+  "meaning": "vermek",
+  "pos": "fiil",
+  "example": "Please give me the code.",
+  "exampleTr": "Lütfen bana kodu ver.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡɪv/"
+ },
+ {
+  "word": "golf course",
+  "meaning": "golf sahası",
+  "pos": "isim",
+  "example": "There's a golf course near the town.",
+  "exampleTr": "Kasabanın yakınında bir golf sahası var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɡɒlf kɔːs/"
+ },
+ {
+  "word": "guest",
+  "meaning": "misafir",
+  "pos": "isim",
+  "example": "Is there free Wi-fi for guests?",
+  "exampleTr": "Misafirler için ücretsiz kablosuz internet var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡest/"
+ },
+ {
+  "word": "gym",
+  "meaning": "spor salonu",
+  "pos": "isim",
+  "example": "It has a lot of good facilities: tennis, mini-golf and a gym.",
+  "exampleTr": "Birçok güzel olanağı var: tenis, mini golf ve spor salonu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dʒɪm/"
+ },
+ {
+  "word": "have a reservation",
+  "meaning": "rezervasyonu olmak",
+  "pos": "ifade",
+  "example": "I have a reservation. The name is Davis.",
+  "exampleTr": "Rezervasyonum var. Davis adına.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hæv ə ˌrezəˈveɪʃn/"
+ },
+ {
+  "word": "heater",
+  "meaning": "ısıtıcı",
+  "pos": "isim",
+  "example": "There's a heater in the room.",
+  "exampleTr": "Odada bir ısıtıcı var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhiːtə(r)/"
+ },
+ {
+  "word": "instructions",
+  "meaning": "talimatlar",
+  "pos": "çoğul isim",
+  "example": "They can't understand the instructions.",
+  "exampleTr": "Talimatları anlayamıyorlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪnˈstrʌkʃnz/"
+ },
+ {
+  "word": "internet",
+  "meaning": "internet",
+  "pos": "isim",
+  "example": "Are you on the internet?",
+  "exampleTr": "İnternette misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɪntənet/"
+ },
+ {
+  "word": "iron",
+  "meaning": "ütü",
+  "pos": "isim",
+  "example": "Is there an iron in the room?",
+  "exampleTr": "Odada ütü var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈaɪən/"
+ },
+ {
+  "word": "ironing board",
+  "meaning": "ütü masası",
+  "pos": "isim",
+  "example": "Each room has an ironing board.",
+  "exampleTr": "Her odada bir ütü masası var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈaɪənɪŋ bɔːd/"
+ },
+ {
+  "word": "kitchen",
+  "meaning": "mutfak",
+  "pos": "isim",
+  "example": "Each kitchen has got a big fridge.",
+  "exampleTr": "Her mutfakta büyük bir buzdolabı var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkɪtʃɪn/"
+ },
+ {
+  "word": "lift",
+  "meaning": "asansör",
+  "pos": "isim",
+  "example": "There isn't a lift in this hotel.",
+  "exampleTr": "Bu otelde asansör yok.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/lɪft/"
+ },
+ {
+  "word": "like me",
+  "meaning": "benim gibi",
+  "pos": "ifade",
+  "example": "It's a great place for people like me.",
+  "exampleTr": "Benim gibi insanlar için harika bir yer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/laɪk ˈmi/"
+ },
+ {
+  "word": "link",
+  "meaning": "bağlantı",
+  "pos": "isim",
+  "example": "I'll send you the link to the flats.",
+  "exampleTr": "Sana dairelerin bağlantısını göndereceğim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/lɪŋk/"
+ },
+ {
+  "word": "living room",
+  "meaning": "oturma odası",
+  "pos": "isim",
+  "example": "There's a living room for all the flats.",
+  "exampleTr": "Tüm daireler için bir oturma odası var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlɪvɪŋ ruːm/"
+ },
+ {
+  "word": "local",
+  "meaning": "yerel",
+  "pos": "sıfat",
+  "example": "A bus goes to the local town, Nikiti.",
+  "exampleTr": "Yerel kasaba Nikiti'ye bir otobüs gidiyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈləʊkl/"
+ },
+ {
+  "word": "love",
+  "meaning": "çok sevmek",
+  "pos": "fiil",
+  "example": "I live in Lewisburg and I love the place.",
+  "exampleTr": "Lewisburg'da yaşıyorum ve burayı çok seviyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/lʌv/"
+ },
+ {
+  "word": "lucky",
+  "meaning": "şanslı",
+  "pos": "sıfat",
+  "example": "There are a lot of things to do – we're very lucky.",
+  "exampleTr": "Yapacak çok şey var; çok şanslıyız.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlʌki/"
+ },
+ {
+  "word": "microwave",
+  "meaning": "mikrodalga fırın",
+  "pos": "isim",
+  "example": "The fridge and the microwave are in the kitchen.",
+  "exampleTr": "Buzdolabı ve mikrodalga fırın mutfakta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmaɪkrəweɪv/"
+ },
+ {
+  "word": "mini-bar",
+  "meaning": "minibar",
+  "pos": "isim",
+  "example": "The mini-bar has got tea, coffee and water.",
+  "exampleTr": "Minibarda çay, kahve ve su var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmɪnibɑː(r)/"
+ },
+ {
+  "word": "minute",
+  "meaning": "dakika",
+  "pos": "isim",
+  "example": "This flat in Hiroshima is twenty minutes from the city centre.",
+  "exampleTr": "Hiroşima'daki bu daire şehir merkezine yirmi dakika uzaklıkta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmɪnɪt/"
+ },
+ {
+  "word": "mountain",
+  "meaning": "dağ",
+  "pos": "isim",
+  "example": "There are mountains near here.",
+  "exampleTr": "Buranın yakınında dağlar var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmaʊntən/"
+ },
+ {
+  "word": "noisy",
+  "meaning": "gürültülü",
+  "pos": "sıfat",
+  "example": "Our room is very noisy.",
+  "exampleTr": "Odamız çok gürültülü.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈnɔɪzi/"
+ },
+ {
+  "word": "own",
+  "meaning": "kendi",
+  "pos": "sıfat",
+  "example": "Have all the flats got their own kitchen?",
+  "exampleTr": "Tüm dairelerin kendi mutfağı var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əʊn/"
+ },
+ {
+  "word": "password",
+  "meaning": "şifre",
+  "pos": "isim",
+  "example": "The Wi-fi password is 'guest'.",
+  "exampleTr": "Kablosuz internet şifresi \"guest\".",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpɑːswɜːd/"
+ },
+ {
+  "word": "pizza",
+  "meaning": "pizza",
+  "pos": "isim",
+  "example": "There's a great pizza restaurant on my street.",
+  "exampleTr": "Sokağımda harika bir pizzacı var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpiːtsə/"
+ },
+ {
+  "word": "problem",
+  "meaning": "sorun",
+  "pos": "isim",
+  "example": "One problem is that Lewisburg has a lot of visitors.",
+  "exampleTr": "Bir sorun, Lewisburg'a çok fazla ziyaretçi gelmesi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈprɒbləm/"
+ },
+ {
+  "word": "quiet",
+  "meaning": "sessiz",
+  "pos": "sıfat",
+  "example": "She's got a quiet room in the hotel.",
+  "exampleTr": "Otelde sessiz bir odası var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkwaɪət/"
+ },
+ {
+  "word": "reception",
+  "meaning": "resepsiyon",
+  "pos": "isim",
+  "example": "There is free Wi-fi in reception.",
+  "exampleTr": "Resepsiyonda ücretsiz kablosuz internet var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rɪˈsepʃn/"
+ },
+ {
+  "word": "receptionist",
+  "meaning": "resepsiyon görevlisi",
+  "pos": "isim",
+  "example": "My sister works as a receptionist in a hotel.",
+  "exampleTr": "Kız kardeşim bir otelde resepsiyon görevlisi olarak çalışıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rɪˈsepʃənɪst/"
+ },
+ {
+  "word": "refreshments",
+  "meaning": "yiyecek ve içecek ikramları",
+  "pos": "çoğul isim",
+  "example": "I like refreshments in my room.",
+  "exampleTr": "Odamda ikram edilen yiyecek ve içecekleri severim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rɪˈfreʃmənts/"
+ },
+ {
+  "word": "safe",
+  "meaning": "kasa",
+  "pos": "isim",
+  "example": "The code for the safe is B50079.",
+  "exampleTr": "Kasanın kodu B50079.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/seɪf/"
+ },
+ {
+  "word": "send",
+  "meaning": "göndermek",
+  "pos": "fiil",
+  "example": "I'll send someone to help.",
+  "exampleTr": "Yardım etmesi için birini göndereceğim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/send/"
+ },
+ {
+  "word": "shower",
+  "meaning": "duş",
+  "pos": "isim",
+  "example": "The shower in my room is broken.",
+  "exampleTr": "Odamdaki duş bozuk.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈʃaʊə(r)/"
+ },
+ {
+  "word": "sofa",
+  "meaning": "kanepe",
+  "pos": "isim",
+  "example": "The sofa is in the living room.",
+  "exampleTr": "Kanepe oturma odasında.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsəʊfə/"
+ },
+ {
+  "word": "staff",
+  "meaning": "personel",
+  "pos": "isim",
+  "example": "The staff are lovely.",
+  "exampleTr": "Personel çok hoş.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/stɑːf/"
+ },
+ {
+  "word": "supermarket",
+  "meaning": "süpermarket",
+  "pos": "isim",
+  "example": "There is a big supermarket in the town.",
+  "exampleTr": "Kasabada büyük bir süpermarket var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsuːpəmɑːkɪt/"
+ },
+ {
+  "word": "switch",
+  "meaning": "düğme / anahtar",
+  "pos": "isim",
+  "example": "The switch is near the door.",
+  "exampleTr": "Düğme kapının yanında.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/swɪtʃ/"
+ },
+ {
+  "word": "table",
+  "meaning": "masa",
+  "pos": "isim",
+  "example": "The table is on the balcony.",
+  "exampleTr": "Masa balkonda.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈteɪbl/"
+ },
+ {
+  "word": "tea",
+  "meaning": "çay",
+  "pos": "isim",
+  "example": "The restaurant serves tea and coffee.",
+  "exampleTr": "Restoran çay ve kahve servis ediyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tiː/"
+ },
+ {
+  "word": "theatre",
+  "meaning": "tiyatro",
+  "pos": "isim",
+  "example": "There's a Shakespeare play on at the theatre.",
+  "exampleTr": "Tiyatroda bir Shakespeare oyunu oynuyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈθɪətə(r)/"
+ },
+ {
+  "word": "theme",
+  "meaning": "tema",
+  "pos": "isim",
+  "example": "Each room has a car theme.",
+  "exampleTr": "Her odanın araba teması var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/θiːm/"
+ },
+ {
+  "word": "towels",
+  "meaning": "havlular",
+  "pos": "çoğul isim",
+  "example": "There aren't any towels in the bathroom.",
+  "exampleTr": "Banyoda hiç havlu yok.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtaʊəlz/"
+ },
+ {
+  "word": "tree house",
+  "meaning": "ağaç ev",
+  "pos": "isim",
+  "example": "It looks like a big tree house.",
+  "exampleTr": "Büyük bir ağaç eve benziyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtriː haʊs/"
+ },
+ {
+  "word": "try",
+  "meaning": "denemek",
+  "pos": "fiil",
+  "example": "Try in the cupboard near the window.",
+  "exampleTr": "Pencerenin yanındaki dolaba bak.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/traɪ/"
+ },
+ {
+  "word": "visitor",
+  "meaning": "ziyaretçi",
+  "pos": "isim",
+  "example": "Lewisburg has a lot of visitors.",
+  "exampleTr": "Lewisburg'a çok ziyaretçi gelir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈvɪzɪtə(r)/"
+ },
+ {
+  "word": "water",
+  "meaning": "su",
+  "pos": "isim",
+  "example": "All the rooms have cold and hot water.",
+  "exampleTr": "Tüm odalarda soğuk ve sıcak su var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈwɔːtə(r)/"
+ },
+ {
+  "word": "website",
+  "meaning": "internet sitesi",
+  "pos": "isim",
+  "example": "There are some really nice flats on this website.",
+  "exampleTr": "Bu sitede gerçekten güzel daireler var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈwebsaɪt/"
+ },
+ {
+  "word": "Wi-fi",
+  "meaning": "kablosuz internet",
+  "pos": "isim",
+  "example": "Is there free Wi-fi in the hotel?",
+  "exampleTr": "Otelde ücretsiz kablosuz internet var mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈwaɪ faɪ/"
+ },
+ {
+  "word": "ability",
+  "meaning": "yetenek",
+  "pos": "isim",
+  "example": "Koko has an unusual ability: she understands language.",
+  "exampleTr": "Koko'nun alışılmadık bir yeteneği var: dili anlıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈbɪləti/"
+ },
+ {
+  "word": "advert",
+  "meaning": "ilan / reklam",
+  "pos": "isim",
+  "example": "Look at this job advert – it looks really interesting.",
+  "exampleTr": "Şu iş ilanına bak, gerçekten ilginç görünüyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈædvɜːt/"
+ },
+ {
+  "word": "Algeria",
+  "meaning": "Cezayir",
+  "pos": "isim",
+  "example": "My name is Khalid. I'm from Algeria.",
+  "exampleTr": "Adım Khalid. Cezayirliyim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ælˈdʒɪəriə/"
+ },
+ {
+  "word": "animal",
+  "meaning": "hayvan",
+  "pos": "isim",
+  "example": "She can't paint animals.",
+  "exampleTr": "Hayvan resmi yapamıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈænɪml/"
+ },
+ {
+  "word": "bird",
+  "meaning": "kuş",
+  "pos": "isim",
+  "example": "Murphy's an amazing bird.",
+  "exampleTr": "Murphy harika bir kuş.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɜːd/"
+ },
+ {
+  "word": "bored",
+  "meaning": "sıkılmış",
+  "pos": "sıfat",
+  "example": "I'm always bored at the weekend.",
+  "exampleTr": "Hafta sonları hep canım sıkılıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɔːd/"
+ },
+ {
+  "word": "boring",
+  "meaning": "sıkıcı",
+  "pos": "sıfat",
+  "example": "I don't like watching football – it's really boring.",
+  "exampleTr": "Futbol izlemeyi sevmiyorum, gerçekten sıkıcı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɔːrɪŋ/"
+ },
+ {
+  "word": "box",
+  "meaning": "kutu",
+  "pos": "isim",
+  "example": "I can't open this box.",
+  "exampleTr": "Bu kutuyu açamıyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɒks/"
+ },
+ {
+  "word": "computer skills",
+  "meaning": "bilgisayar becerileri",
+  "pos": "çoğul isim",
+  "example": "It's very useful to have good computer skills.",
+  "exampleTr": "İyi bilgisayar becerilerine sahip olmak çok faydalı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kəmˈpjuːtə(r) skɪlz/"
+ },
+ {
+  "word": "cook",
+  "meaning": "yemek pişirmek",
+  "pos": "fiil",
+  "example": "My partner cooks delicious food.",
+  "exampleTr": "Eşim çok lezzetli yemekler yapar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kʊk/"
+ },
+ {
+  "word": "dance",
+  "meaning": "dans etmek",
+  "pos": "fiil",
+  "example": "I can't dance very well.",
+  "exampleTr": "Pek iyi dans edemem.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dɑːns/"
+ },
+ {
+  "word": "dolphin",
+  "meaning": "yunus",
+  "pos": "isim",
+  "example": "Dolphins can understand about sixty words.",
+  "exampleTr": "Yunuslar yaklaşık altmış kelime anlayabilir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdɒlfɪn/"
+ },
+ {
+  "word": "electric piano",
+  "meaning": "elektrikli piyano",
+  "pos": "isim",
+  "example": "Koko can play an electric piano.",
+  "exampleTr": "Koko elektrikli piyano çalabiliyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪˌlektrɪk ˈpjɑːnəʊ/"
+ },
+ {
+  "word": "fast",
+  "meaning": "hızlı",
+  "pos": "sıfat",
+  "example": "I'm a fast learner.",
+  "exampleTr": "Hızlı öğrenirim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fɑːst/"
+ },
+ {
+  "word": "fast",
+  "meaning": "hızlıca",
+  "pos": "zarf",
+  "example": "She can type fast.",
+  "exampleTr": "Hızlı yazabiliyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fɑːst/"
+ },
+ {
+  "word": "fly",
+  "meaning": "uçmak",
+  "pos": "fiil",
+  "example": "Birds can fly.",
+  "exampleTr": "Kuşlar uçabilir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/flaɪ/"
+ },
+ {
+  "word": "foreign language",
+  "meaning": "yabancı dil",
+  "pos": "isim",
+  "example": "I can speak three foreign languages.",
+  "exampleTr": "Üç yabancı dil konuşabiliyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌfɒrən ˈlæŋɡwɪdʒ/"
+ },
+ {
+  "word": "go on Facebook/Twitter",
+  "meaning": "Facebook'a / Twitter'a girmek",
+  "pos": "ifade",
+  "example": "I sometimes go on Facebook at work.",
+  "exampleTr": "İşteyken bazen Facebook'a girerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡəʊ ɒn ˈfeɪsbʊk, ˈtwɪtə(r)/"
+ },
+ {
+  "word": "go out with friends",
+  "meaning": "arkadaşlarla dışarı çıkmak",
+  "pos": "ifade",
+  "example": "At the weekend, I go out with friends.",
+  "exampleTr": "Hafta sonu arkadaşlarla dışarı çıkarım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡəʊ aʊt wɪð ˈfrendz/"
+ },
+ {
+  "word": "go to the cinema",
+  "meaning": "sinemaya gitmek",
+  "pos": "ifade",
+  "example": "We go to the cinema every weekend.",
+  "exampleTr": "Her hafta sonu sinemaya gideriz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡəʊ tə ðə ˈsɪnəmə/"
+ },
+ {
+  "word": "go to the theatre",
+  "meaning": "tiyatroya gitmek",
+  "pos": "ifade",
+  "example": "I never go to the theatre.",
+  "exampleTr": "Asla tiyatroya gitmem.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡəʊ tə ðə ˈθɪətə(r)/"
+ },
+ {
+  "word": "gorilla",
+  "meaning": "goril",
+  "pos": "isim",
+  "example": "Koko is a gorilla.",
+  "exampleTr": "Koko bir goril.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡəˈrɪlə/"
+ },
+ {
+  "word": "hate",
+  "meaning": "nefret etmek",
+  "pos": "fiil",
+  "example": "I hate playing tennis.",
+  "exampleTr": "Tenis oynamaktan nefret ederim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/heɪt/"
+ },
+ {
+  "word": "hobby",
+  "meaning": "hobi",
+  "pos": "isim",
+  "example": "My hobbies are football and rock music.",
+  "exampleTr": "Hobilerim futbol ve rock müzik.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhɒbi/"
+ },
+ {
+  "word": "know",
+  "meaning": "bilmek",
+  "pos": "fiil",
+  "example": "Do you know any clever animals?",
+  "exampleTr": "Zeki hayvanlar biliyor musun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/nəʊ/"
+ },
+ {
+  "word": "Lebanon",
+  "meaning": "Lübnan",
+  "pos": "isim",
+  "example": "Ziad Fazah, from Lebanon, can speak fifty-eight languages.",
+  "exampleTr": "Lübnanlı Ziad Fazah elli sekiz dil konuşabiliyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈlebənən/"
+ },
+ {
+  "word": "listen to music",
+  "meaning": "müzik dinlemek",
+  "pos": "ifade",
+  "example": "I always listen to music in the car.",
+  "exampleTr": "Arabada hep müzik dinlerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌlɪsn tə ˈmjuːzɪk/"
+ },
+ {
+  "word": "parrot",
+  "meaning": "papağan",
+  "pos": "isim",
+  "example": "My neighbours have a parrot, Murphy.",
+  "exampleTr": "Komşularımın Murphy adında bir papağanı var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpærət/"
+ },
+ {
+  "word": "picture",
+  "meaning": "resim",
+  "pos": "isim",
+  "example": "Koko can paint a picture of a bird.",
+  "exampleTr": "Koko bir kuş resmi yapabiliyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpɪktʃə(r)/"
+ },
+ {
+  "word": "play sport",
+  "meaning": "spor yapmak",
+  "pos": "ifade",
+  "example": "I often play sport in the evenings.",
+  "exampleTr": "Akşamları sık sık spor yaparım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pleɪ ˈspɔːt/"
+ },
+ {
+  "word": "play video games",
+  "meaning": "video oyunu oynamak",
+  "pos": "ifade",
+  "example": "My son plays video games all weekend!",
+  "exampleTr": "Oğlum bütün hafta sonu video oyunu oynuyor!",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pleɪ ˈvɪdiəʊ ɡeɪmz/"
+ },
+ {
+  "word": "post",
+  "meaning": "gönderi / yazı (internette)",
+  "pos": "isim",
+  "example": "I write a post on my blog every day.",
+  "exampleTr": "Bloguma her gün bir yazı yazarım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/pəʊst/"
+ },
+ {
+  "word": "record",
+  "meaning": "kaydetmek",
+  "pos": "fiil",
+  "example": "When you learn a new word, record it in a notebook.",
+  "exampleTr": "Yeni bir kelime öğrendiğinde onu bir deftere kaydet.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rɪˈkɔːd/"
+ },
+ {
+  "word": "remember",
+  "meaning": "hatırlamak",
+  "pos": "fiil",
+  "example": "She remembers people's faces.",
+  "exampleTr": "İnsanların yüzlerini hatırlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rɪˈmembə(r)/"
+ },
+ {
+  "word": "research",
+  "meaning": "araştırma",
+  "pos": "isim",
+  "example": "My friend works with gorillas on a research project.",
+  "exampleTr": "Arkadaşım bir araştırma projesinde gorillerle çalışıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈriːsɜːtʃ/"
+ },
+ {
+  "word": "ride",
+  "meaning": "binmek / sürmek",
+  "pos": "fiil",
+  "example": "She can ride a motorbike.",
+  "exampleTr": "Motosiklet sürebiliyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/raɪd/"
+ },
+ {
+  "word": "run",
+  "meaning": "koşmak",
+  "pos": "fiil",
+  "example": "I can't run fast.",
+  "exampleTr": "Hızlı koşamam.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/rʌn/"
+ },
+ {
+  "word": "seat",
+  "meaning": "koltuk",
+  "pos": "isim",
+  "example": "Excuse me. That's my seat.",
+  "exampleTr": "Affedersiniz, orası benim koltuğum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/siːt/"
+ },
+ {
+  "word": "shop online",
+  "meaning": "internetten alışveriş yapmak",
+  "pos": "ifade",
+  "example": "I shop online for clothes because it's easy and cheap.",
+  "exampleTr": "Kıyafetleri internetten alırım çünkü kolay ve ucuz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ʃɒp ˌɒnˈlaɪn/"
+ },
+ {
+  "word": "sign",
+  "meaning": "işaret / tabela",
+  "pos": "isim",
+  "example": "She can use over 1,000 signs.",
+  "exampleTr": "1.000'den fazla işaret kullanabiliyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/saɪn/"
+ },
+ {
+  "word": "sing",
+  "meaning": "şarkı söylemek",
+  "pos": "fiil",
+  "example": "Murphy can sing and speak.",
+  "exampleTr": "Murphy şarkı söyleyebiliyor ve konuşabiliyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sɪŋ/"
+ },
+ {
+  "word": "skill",
+  "meaning": "beceri",
+  "pos": "isim",
+  "example": "It's important to learn new skills.",
+  "exampleTr": "Yeni beceriler öğrenmek önemli.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/skɪl/"
+ },
+ {
+  "word": "slowly",
+  "meaning": "yavaşça",
+  "pos": "zarf",
+  "example": "Can you speak slowly?",
+  "exampleTr": "Yavaş konuşabilir misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsləʊli/"
+ },
+ {
+  "word": "social media",
+  "meaning": "sosyal medya",
+  "pos": "isim",
+  "example": "I use social media to talk to my friends and family.",
+  "exampleTr": "Arkadaşlarım ve ailemle konuşmak için sosyal medyayı kullanırım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌsəʊʃl ˈmiːdiə/"
+ },
+ {
+  "word": "Spanish",
+  "meaning": "İspanyolca",
+  "pos": "isim",
+  "example": "I can't speak Spanish.",
+  "exampleTr": "İspanyolca konuşamam.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈspænɪʃ/"
+ },
+ {
+  "word": "swim",
+  "meaning": "yüzmek",
+  "pos": "fiil",
+  "example": "You can swim well.",
+  "exampleTr": "İyi yüzebiliyorsun.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/swɪm/"
+ },
+ {
+  "word": "swimmer",
+  "meaning": "yüzücü",
+  "pos": "isim",
+  "example": "Is Jack a good swimmer?",
+  "exampleTr": "Jack iyi bir yüzücü mü?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈswɪmə(r)/"
+ },
+ {
+  "word": "take photos",
+  "meaning": "fotoğraf çekmek",
+  "pos": "ifade",
+  "example": "What do you take photos of?",
+  "exampleTr": "Neyin fotoğrafını çekiyorsun?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/teɪk ˈfəʊtəʊz/"
+ },
+ {
+  "word": "thirsty",
+  "meaning": "susamış",
+  "pos": "sıfat",
+  "example": "I'm really thirsty.",
+  "exampleTr": "Çok susadım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈθɜːsti/"
+ },
+ {
+  "word": "tourist",
+  "meaning": "turist",
+  "pos": "isim",
+  "example": "A lot of tourists visit Lewisburg.",
+  "exampleTr": "Lewisburg'u birçok turist ziyaret ediyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtʊərɪst/"
+ },
+ {
+  "word": "translator",
+  "meaning": "çevirmen",
+  "pos": "isim",
+  "example": "My wife Jane is a translator.",
+  "exampleTr": "Eşim Jane çevirmen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/trænsˈleɪtə(r)/"
+ },
+ {
+  "word": "type",
+  "meaning": "klavyeyle yazmak",
+  "pos": "fiil",
+  "example": "I type very slowly.",
+  "exampleTr": "Klavyede çok yavaş yazarım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/taɪp/"
+ },
+ {
+  "word": "typist",
+  "meaning": "klavyeyle yazan kişi / daktilograf",
+  "pos": "isim",
+  "example": "I am a bad typist.",
+  "exampleTr": "Klavyede yazmakta kötüyüm.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtaɪpɪst/"
+ },
+ {
+  "word": "Uruguay",
+  "meaning": "Uruguay",
+  "pos": "isim",
+  "example": "In Uruguay people never speak English.",
+  "exampleTr": "Uruguay'da insanlar asla İngilizce konuşmaz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈjʊərəɡwaɪ/"
+ },
+ {
+  "word": "video",
+  "meaning": "video",
+  "pos": "isim",
+  "example": "In one video, we watch Koko as she uses a paintbrush.",
+  "exampleTr": "Bir videoda Koko'yu fırça kullanırken izliyoruz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈvɪdiəʊ/"
+ },
+ {
+  "word": "volunteer",
+  "meaning": "gönüllü",
+  "pos": "isim",
+  "example": "I'm a volunteer on a research project in Zanzibar.",
+  "exampleTr": "Zanzibar'da bir araştırma projesinde gönüllüyüm.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌvɒlənˈtɪə(r)/"
+ },
+ {
+  "word": "watch sport",
+  "meaning": "spor izlemek",
+  "pos": "ifade",
+  "example": "I watch sport on TV with my friends.",
+  "exampleTr": "Arkadaşlarımla televizyonda spor izlerim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɒtʃ ˈspɔːt/"
+ },
+ {
+  "word": "well",
+  "meaning": "iyi bir şekilde",
+  "pos": "zarf",
+  "example": "They can't use a computer well.",
+  "exampleTr": "Bilgisayarı iyi kullanamıyorlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wel/"
+ },
+ {
+  "word": "work in the garden",
+  "meaning": "bahçede çalışmak",
+  "pos": "ifade",
+  "example": "My grandfather always works in the garden on sunny days.",
+  "exampleTr": "Büyükbabam güneşli günlerde hep bahçede çalışır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌwɜːk ɪn ðə ˈɡɑːdn/"
+ },
+ {
+  "word": "accident",
+  "meaning": "kaza",
+  "pos": "isim",
+  "example": "He died in a flying accident in 1869.",
+  "exampleTr": "1869'da bir uçuş kazasında öldü.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈæksɪdənt/"
+ },
+ {
+  "word": "actress",
+  "meaning": "kadın oyuncu",
+  "pos": "isim",
+  "example": "Ingrid Bergman was an actress from Sweden.",
+  "exampleTr": "Ingrid Bergman İsveçli bir oyuncuydu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈæktrəs/"
+ },
+ {
+  "word": "adventure",
+  "meaning": "macera",
+  "pos": "isim",
+  "example": "They both loved adventure.",
+  "exampleTr": "İkisi de macerayı çok severdi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ədˈventʃə(r)/"
+ },
+ {
+  "word": "astronaut",
+  "meaning": "astronot",
+  "pos": "isim",
+  "example": "His dream was to be an astronaut.",
+  "exampleTr": "Hayali astronot olmaktı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈæstrənɔːt/"
+ },
+ {
+  "word": "birthday",
+  "meaning": "doğum günü",
+  "pos": "isim",
+  "example": "When is your birthday?",
+  "exampleTr": "Doğum günün ne zaman?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɜːθdeɪ/"
+ },
+ {
+  "word": "boss",
+  "meaning": "patron",
+  "pos": "isim",
+  "example": "Bill Gates was the boss of Microsoft.",
+  "exampleTr": "Bill Gates, Microsoft'un patronuydu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɒs/"
+ },
+ {
+  "word": "characters",
+  "meaning": "karakterler",
+  "pos": "çoğul isim",
+  "example": "The characters were real children from different places in England.",
+  "exampleTr": "Karakterler İngiltere'nin farklı yerlerinden gerçek çocuklardı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkærəktəz/"
+ },
+ {
+  "word": "die",
+  "meaning": "ölmek",
+  "pos": "fiil",
+  "example": "After their father died, life was very difficult.",
+  "exampleTr": "Babaları öldükten sonra hayat çok zordu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/daɪ/"
+ },
+ {
+  "word": "document",
+  "meaning": "belge",
+  "pos": "isim",
+  "example": "The films are important historical documents.",
+  "exampleTr": "Filmler önemli tarihi belgeler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdɒkjumənt/"
+ },
+ {
+  "word": "dream",
+  "meaning": "hayal / rüya",
+  "pos": "isim",
+  "example": "Her dream was to be married and have a family.",
+  "exampleTr": "Hayali evlenmek ve bir aile kurmaktı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/driːm/"
+ },
+ {
+  "word": "grow up",
+  "meaning": "büyümek",
+  "pos": "çok sözcüklü fiil",
+  "example": "We watch him as he grows up.",
+  "exampleTr": "Onun büyüyüşünü izliyoruz.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡrəʊ ˈʌp/"
+ },
+ {
+  "word": "horse",
+  "meaning": "at",
+  "pos": "isim",
+  "example": "She and her father travelled around California on horses.",
+  "exampleTr": "O ve babası at sırtında Kaliforniya'yı dolaştılar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hɔːs/"
+ },
+ {
+  "word": "last (year)",
+  "meaning": "geçen (yıl)",
+  "pos": "belirleyici",
+  "example": "We were on holiday in South Africa last year.",
+  "exampleTr": "Geçen yıl Güney Afrika'da tatildeydik.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/lɑːst/",
+  "note": "last + zaman sözcüğü, ör. last year."
+ },
+ {
+  "word": "leader",
+  "meaning": "lider",
+  "pos": "isim",
+  "example": "He was a civil rights leader from the USA.",
+  "exampleTr": "ABD'li bir sivil haklar lideriydi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈliːdə(r)/"
+ },
+ {
+  "word": "party",
+  "meaning": "parti",
+  "pos": "isim",
+  "example": "I can come to your party.",
+  "exampleTr": "Partine gelebilirim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈpɑːti/"
+ },
+ {
+  "word": "real",
+  "meaning": "gerçek",
+  "pos": "sıfat",
+  "example": "The characters were real children.",
+  "exampleTr": "Karakterler gerçek çocuklardı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈriːəl/"
+ },
+ {
+  "word": "scientist",
+  "meaning": "bilim insanı",
+  "pos": "isim",
+  "example": "Marie Skłodowska-Curie was a scientist from Poland.",
+  "exampleTr": "Marie Skłodowska-Curie Polonyalı bir bilim insanıydı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsaɪəntɪst/"
+ },
+ {
+  "word": "was/were born",
+  "meaning": "doğdu / doğmak",
+  "pos": "ifade",
+  "example": "They were born in Hanau, Germany.",
+  "exampleTr": "Almanya'nın Hanau kentinde doğdular.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɒz, wɜː(r) bɔːn/",
+  "note": "I/he/she/it was born, you/we/they were born."
+ },
+ {
+  "word": "yesterday",
+  "meaning": "dün",
+  "pos": "zarf",
+  "example": "I listened to her for two hours yesterday.",
+  "exampleTr": "Dün onu iki saat dinledim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈjestədeɪ/"
+ },
+ {
+  "word": "first",
+  "meaning": "birinci",
+  "pos": "sıra sayısı",
+  "example": "the first of May",
+  "exampleTr": "bir mayıs (mayısın biri)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fɜːst/"
+ },
+ {
+  "word": "second",
+  "meaning": "ikinci",
+  "pos": "sıra sayısı",
+  "example": "the second of May",
+  "exampleTr": "iki mayıs (mayısın ikisi)",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsekənd/"
+ },
+ {
+  "word": "third",
+  "meaning": "üçüncü",
+  "pos": "sıra sayısı",
+  "example": "the third of May",
+  "exampleTr": "üç mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/θɜːd/"
+ },
+ {
+  "word": "fourth",
+  "meaning": "dördüncü",
+  "pos": "sıra sayısı",
+  "example": "the fourth of May",
+  "exampleTr": "dört mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fɔːθ/"
+ },
+ {
+  "word": "fifth",
+  "meaning": "beşinci",
+  "pos": "sıra sayısı",
+  "example": "the fifth of May",
+  "exampleTr": "beş mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fɪfθ/"
+ },
+ {
+  "word": "sixth",
+  "meaning": "altıncı",
+  "pos": "sıra sayısı",
+  "example": "the sixth of May",
+  "exampleTr": "altı mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sɪksθ/"
+ },
+ {
+  "word": "seventh",
+  "meaning": "yedinci",
+  "pos": "sıra sayısı",
+  "example": "the seventh of May",
+  "exampleTr": "yedi mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsevnθ/"
+ },
+ {
+  "word": "eighth",
+  "meaning": "sekizinci",
+  "pos": "sıra sayısı",
+  "example": "the eighth of May",
+  "exampleTr": "sekiz mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/eɪtθ/"
+ },
+ {
+  "word": "ninth",
+  "meaning": "dokuzuncu",
+  "pos": "sıra sayısı",
+  "example": "the ninth of May",
+  "exampleTr": "dokuz mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/naɪnθ/"
+ },
+ {
+  "word": "tenth",
+  "meaning": "onuncu",
+  "pos": "sıra sayısı",
+  "example": "the tenth of May",
+  "exampleTr": "on mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tenθ/"
+ },
+ {
+  "word": "eleventh",
+  "meaning": "on birinci",
+  "pos": "sıra sayısı",
+  "example": "the eleventh of May",
+  "exampleTr": "on bir mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪˈlevnθ/"
+ },
+ {
+  "word": "twelfth",
+  "meaning": "on ikinci",
+  "pos": "sıra sayısı",
+  "example": "the twelfth of May",
+  "exampleTr": "on iki mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/twelfθ/"
+ },
+ {
+  "word": "twentieth",
+  "meaning": "yirminci",
+  "pos": "sıra sayısı",
+  "example": "the twentieth of May",
+  "exampleTr": "yirmi mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtwentiəθ/"
+ },
+ {
+  "word": "twenty-first",
+  "meaning": "yirmi birinci",
+  "pos": "sıra sayısı",
+  "example": "the twenty-first of May",
+  "exampleTr": "yirmi bir mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌtwenti ˈfɜːst/"
+ },
+ {
+  "word": "twenty-third",
+  "meaning": "yirmi üçüncü",
+  "pos": "sıra sayısı",
+  "example": "the twenty-third of May",
+  "exampleTr": "yirmi üç mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌtwenti ˈθɜːd/"
+ },
+ {
+  "word": "thirtieth",
+  "meaning": "otuzuncu",
+  "pos": "sıra sayısı",
+  "example": "the thirtieth of May",
+  "exampleTr": "otuz mayıs",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈθɜːtiəθ/"
+ },
+ {
+  "word": "thirty-first",
+  "meaning": "otuz birinci",
+  "pos": "sıra sayısı",
+  "example": "the thirty-first of March",
+  "exampleTr": "otuz bir mart",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌθɜːti ˈfɜːst/"
+ },
+ {
+  "word": "January",
+  "meaning": "ocak",
+  "pos": "isim",
+  "example": "My birthday is in January.",
+  "exampleTr": "Doğum günüm ocakta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdʒænjuəri/"
+ },
+ {
+  "word": "February",
+  "meaning": "şubat",
+  "pos": "isim",
+  "example": "My birthday is in February.",
+  "exampleTr": "Doğum günüm şubatta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈfebruəri/"
+ },
+ {
+  "word": "March",
+  "meaning": "mart",
+  "pos": "isim",
+  "example": "My birthday is in March.",
+  "exampleTr": "Doğum günüm martta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/mɑːtʃ/"
+ },
+ {
+  "word": "April",
+  "meaning": "nisan",
+  "pos": "isim",
+  "example": "My birthday is in April.",
+  "exampleTr": "Doğum günüm nisanda.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈeɪprəl/"
+ },
+ {
+  "word": "May",
+  "meaning": "mayıs",
+  "pos": "isim",
+  "example": "My birthday is in May.",
+  "exampleTr": "Doğum günüm mayısta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/meɪ/"
+ },
+ {
+  "word": "June",
+  "meaning": "haziran",
+  "pos": "isim",
+  "example": "My birthday is in June.",
+  "exampleTr": "Doğum günüm haziranda.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dʒuːn/"
+ },
+ {
+  "word": "July",
+  "meaning": "temmuz",
+  "pos": "isim",
+  "example": "My birthday is in July.",
+  "exampleTr": "Doğum günüm temmuzda.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dʒuˈlaɪ/"
+ },
+ {
+  "word": "August",
+  "meaning": "ağustos",
+  "pos": "isim",
+  "example": "My birthday is in August.",
+  "exampleTr": "Doğum günüm ağustosta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɔːɡəst/"
+ },
+ {
+  "word": "September",
+  "meaning": "eylül",
+  "pos": "isim",
+  "example": "My birthday is in September.",
+  "exampleTr": "Doğum günüm eylülde.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sepˈtembə(r)/"
+ },
+ {
+  "word": "October",
+  "meaning": "ekim",
+  "pos": "isim",
+  "example": "My birthday is in October.",
+  "exampleTr": "Doğum günüm ekimde.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɒkˈtəʊbə(r)/"
+ },
+ {
+  "word": "November",
+  "meaning": "kasım",
+  "pos": "isim",
+  "example": "My birthday is in November.",
+  "exampleTr": "Doğum günüm kasımda.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/nəʊˈvembə(r)/"
+ },
+ {
+  "word": "December",
+  "meaning": "aralık",
+  "pos": "isim",
+  "example": "My birthday is in December.",
+  "exampleTr": "Doğum günüm aralıkta.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dɪˈsembə(r)/"
+ },
+ {
+  "word": "ago",
+  "meaning": "önce",
+  "pos": "zarf",
+  "example": "The train left an hour ago.",
+  "exampleTr": "Tren bir saat önce kalktı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/əˈɡəʊ/",
+  "note": "Süre + ago."
+ },
+ {
+  "word": "atmosphere",
+  "meaning": "atmosfer / ortam",
+  "pos": "isim",
+  "example": "The atmosphere was great.",
+  "exampleTr": "Ortam harikaydı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈætməsfɪə(r)/"
+ },
+ {
+  "word": "autumn",
+  "meaning": "sonbahar",
+  "pos": "isim",
+  "example": "In autumn it isn't hot, but it is warm.",
+  "exampleTr": "Sonbaharda hava sıcak değil ama ılıktır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɔːtəm/"
+ },
+ {
+  "word": "bill",
+  "meaning": "hesap / fatura",
+  "pos": "isim",
+  "example": "A customer left a $3,000 tip on an $88 bill.",
+  "exampleTr": "Bir müşteri 88 dolarlık hesaba 3.000 dolar bahşiş bıraktı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/bɪl/"
+ },
+ {
+  "word": "cloudy",
+  "meaning": "bulutlu",
+  "pos": "sıfat",
+  "example": "In winter it is cloudy and often rainy.",
+  "exampleTr": "Kışın hava bulutlu ve sık sık yağmurludur.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈklaʊdi/"
+ },
+ {
+  "word": "come",
+  "meaning": "gelmek",
+  "pos": "fiil",
+  "example": "Deborah often came to England to visit Clive.",
+  "exampleTr": "Deborah, Clive'ı ziyaret etmek için sık sık İngiltere'ye gelirdi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kʌm/"
+ },
+ {
+  "word": "comedian",
+  "meaning": "komedyen",
+  "pos": "isim",
+  "example": "We saw a comedian but he wasn't very funny.",
+  "exampleTr": "Bir komedyen izledik ama pek komik değildi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kəˈmiːdiən/"
+ },
+ {
+  "word": "difficult",
+  "meaning": "zor",
+  "pos": "sıfat",
+  "example": "Life was very difficult for them.",
+  "exampleTr": "Hayat onlar için çok zordu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdɪfɪkəlt/"
+ },
+ {
+  "word": "ending",
+  "meaning": "son / bitiş",
+  "pos": "isim",
+  "example": "The film has a really sad ending.",
+  "exampleTr": "Filmin gerçekten üzücü bir sonu var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈendɪŋ/"
+ },
+ {
+  "word": "event",
+  "meaning": "etkinlik / olay",
+  "pos": "isim",
+  "example": "Lots of events happened in my life last year.",
+  "exampleTr": "Geçen yıl hayatımda birçok olay yaşandı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪˈvent/"
+ },
+ {
+  "word": "fall",
+  "meaning": "düşmek",
+  "pos": "fiil",
+  "example": "I was in the kitchen and the fridge fell on me.",
+  "exampleTr": "Mutfaktaydım ve buzdolabı üstüme düştü.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fɔːl/"
+ },
+ {
+  "word": "fall in love",
+  "meaning": "âşık olmak",
+  "pos": "ifade",
+  "example": "They fell in love and married in 1984.",
+  "exampleTr": "Birbirlerine âşık oldular ve 1984'te evlendiler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌfɔːl ɪn ˈlʌv/"
+ },
+ {
+  "word": "forget",
+  "meaning": "unutmak",
+  "pos": "fiil",
+  "example": "I forgot the time of my meeting with the team.",
+  "exampleTr": "Ekiple toplantımın saatini unuttum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fəˈɡet/"
+ },
+ {
+  "word": "get",
+  "meaning": "almak / edinmek",
+  "pos": "fiil",
+  "example": "Why did you get the bus today?",
+  "exampleTr": "Bugün neden otobüse bindin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɡet/"
+ },
+ {
+  "word": "have a good time",
+  "meaning": "iyi vakit geçirmek",
+  "pos": "ifade",
+  "example": "Did you have a good time?",
+  "exampleTr": "İyi vakit geçirdin mi?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hæv ə ˌɡʊd ˈtaɪm/"
+ },
+ {
+  "word": "headache",
+  "meaning": "baş ağrısı",
+  "pos": "isim",
+  "example": "She had a really bad headache and felt sick.",
+  "exampleTr": "Çok kötü bir baş ağrısı vardı ve midesi bulanıyordu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhedeɪk/"
+ },
+ {
+  "word": "horror film",
+  "meaning": "korku filmi",
+  "pos": "isim",
+  "example": "I watched a horror film and I couldn't sleep.",
+  "exampleTr": "Bir korku filmi izledim ve uyuyamadım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhɒrə(r) fɪlm/"
+ },
+ {
+  "word": "huge",
+  "meaning": "çok büyük",
+  "pos": "sıfat",
+  "example": "A waiter got a huge tip – $7,000 – on a $50 bill.",
+  "exampleTr": "Bir garson 50 dolarlık hesaba 7.000 dolar gibi çok büyük bir bahşiş aldı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/hjuːdʒ/"
+ },
+ {
+  "word": "illness",
+  "meaning": "hastalık",
+  "pos": "isim",
+  "example": "After his illness, he couldn't remember anything.",
+  "exampleTr": "Hastalığından sonra hiçbir şey hatırlayamadı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɪlnəs/"
+ },
+ {
+  "word": "keep (warm)",
+  "meaning": "sıcak tutmak / sıcak kalmak",
+  "pos": "fiil",
+  "example": "Diaz gave him his wallet and his jacket to keep him warm.",
+  "exampleTr": "Diaz, onu sıcak tutmak için cüzdanını ve ceketini verdi.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/kiːp/"
+ },
+ {
+  "word": "knife",
+  "meaning": "bıçak",
+  "pos": "isim",
+  "example": "He saw a boy with a knife.",
+  "exampleTr": "Elinde bıçak olan bir çocuk gördü.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/naɪf/"
+ },
+ {
+  "word": "lose",
+  "meaning": "kaybetmek",
+  "pos": "fiil",
+  "example": "He got very ill and lost his memory.",
+  "exampleTr": "Çok hastalandı ve hafızasını kaybetti.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/luːz/"
+ },
+ {
+  "word": "meet",
+  "meaning": "buluşmak / tanışmak",
+  "pos": "fiil",
+  "example": "I met my husband, John, when I was five years old!",
+  "exampleTr": "Kocam John ile beş yaşındayken tanıştım!",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/miːt/"
+ },
+ {
+  "word": "memory",
+  "meaning": "anı / hafıza",
+  "pos": "isim",
+  "example": "Bob had an amazing memory.",
+  "exampleTr": "Bob'un harika bir hafızası vardı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmeməri/"
+ },
+ {
+  "word": "millionaire",
+  "meaning": "milyoner",
+  "pos": "isim",
+  "example": "People think that it is a group of internet millionaires from California.",
+  "exampleTr": "İnsanlar bunun Kaliforniyalı bir grup internet milyoneri olduğunu düşünüyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌmɪljəˈneə(r)/"
+ },
+ {
+  "word": "rainy",
+  "meaning": "yağmurlu",
+  "pos": "sıfat",
+  "example": "It was cold and rainy so we went to the cinema.",
+  "exampleTr": "Hava soğuk ve yağmurluydu, bu yüzden sinemaya gittik.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈreɪni/"
+ },
+ {
+  "word": "see",
+  "meaning": "görmek",
+  "pos": "fiil",
+  "example": "We saw a lot of different things at the festival.",
+  "exampleTr": "Festivalde birçok farklı şey gördük.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/siː/"
+ },
+ {
+  "word": "sell",
+  "meaning": "satmak",
+  "pos": "fiil",
+  "example": "Deborah sold their flat in London and moved back to the USA.",
+  "exampleTr": "Deborah Londra'daki dairelerini sattı ve ABD'ye geri taşındı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sel/"
+ },
+ {
+  "word": "service",
+  "meaning": "hizmet / servis",
+  "pos": "isim",
+  "example": "A waiter got a $6,000 tip for his service.",
+  "exampleTr": "Bir garson verdiği hizmet için 6.000 dolar bahşiş aldı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsɜːvɪs/"
+ },
+ {
+  "word": "sleep",
+  "meaning": "uyumak",
+  "pos": "fiil",
+  "example": "I slept badly, so I got up very late.",
+  "exampleTr": "Kötü uyudum, bu yüzden çok geç kalktım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sliːp/"
+ },
+ {
+  "word": "snowy",
+  "meaning": "karlı",
+  "pos": "sıfat",
+  "example": "It's very cold and it's often snowy, too.",
+  "exampleTr": "Hava çok soğuk ve sık sık kar da yağıyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsnəʊi/"
+ },
+ {
+  "word": "spring",
+  "meaning": "ilkbahar",
+  "pos": "isim",
+  "example": "In spring it is around 18°C, but it is still rainy.",
+  "exampleTr": "İlkbaharda hava 18 derece civarında ama hâlâ yağmurlu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/sprɪŋ/"
+ },
+ {
+  "word": "stormy",
+  "meaning": "fırtınalı",
+  "pos": "sıfat",
+  "example": "It was stormy in Tokyo yesterday, so we didn't go out.",
+  "exampleTr": "Dün Tokyo'da hava fırtınalıydı, bu yüzden dışarı çıkmadık.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈstɔːmi/"
+ },
+ {
+  "word": "story",
+  "meaning": "hikâye",
+  "pos": "isim",
+  "example": "You wrote a story, but they said it wasn't good.",
+  "exampleTr": "Bir hikâye yazdın ama iyi olmadığını söylediler.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈstɔːri/"
+ },
+ {
+  "word": "summer",
+  "meaning": "yaz",
+  "pos": "isim",
+  "example": "It's very hot here in the summer.",
+  "exampleTr": "Burada yazın hava çok sıcak.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsʌmə(r)/"
+ },
+ {
+  "word": "sunny",
+  "meaning": "güneşli",
+  "pos": "sıfat",
+  "example": "It was sunny in London so we went to the park.",
+  "exampleTr": "Londra'da hava güneşliydi, bu yüzden parka gittik.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsʌni/"
+ },
+ {
+  "word": "temperature",
+  "meaning": "sıcaklık",
+  "pos": "isim",
+  "example": "In summer the temperature is 20–24°C.",
+  "exampleTr": "Yazın sıcaklık 20–24 derece.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈtemprətʃə(r)/"
+ },
+ {
+  "word": "tip",
+  "meaning": "bahşiş",
+  "pos": "isim",
+  "example": "What is a normal tip in America?",
+  "exampleTr": "Amerika'da normal bahşiş ne kadar?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tɪp/"
+ },
+ {
+  "word": "waitress",
+  "meaning": "kadın garson",
+  "pos": "isim",
+  "example": "Customers in American restaurants always leave a tip for the waiter or waitress.",
+  "exampleTr": "Amerikan restoranlarında müşteriler garsona her zaman bahşiş bırakır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈweɪtrəs/"
+ },
+ {
+  "word": "warm",
+  "meaning": "ılık / sıcak",
+  "pos": "sıfat",
+  "example": "The sea is not very warm in May.",
+  "exampleTr": "Mayıs ayında deniz pek ılık değil.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wɔːm/"
+ },
+ {
+  "word": "weather",
+  "meaning": "hava durumu",
+  "pos": "isim",
+  "example": "What's the weather like with you?",
+  "exampleTr": "Senin oralarda hava nasıl?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈweðə(r)/"
+ },
+ {
+  "word": "winter",
+  "meaning": "kış",
+  "pos": "isim",
+  "example": "What's the weather like in winter in New York?",
+  "exampleTr": "New York'ta kışın hava nasıl?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈwɪntə(r)/"
+ },
+ {
+  "word": "a cup of",
+  "meaning": "bir fincan",
+  "pos": "ifade",
+  "example": "I'd like a cup of tea, please.",
+  "exampleTr": "Bir fincan çay alayım, lütfen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ə ˈkʌp əv/"
+ },
+ {
+  "word": "a kind of",
+  "meaning": "bir tür",
+  "pos": "ifade",
+  "example": "Sachertorte is a kind of chocolate cake.",
+  "exampleTr": "Sachertorte bir tür çikolatalı pastadır.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ə ˈkaɪnd əv/"
+ },
+ {
+  "word": "apple juice",
+  "meaning": "elma suyu",
+  "pos": "isim",
+  "example": "Apple juice is my favourite kind of juice.",
+  "exampleTr": "Elma suyu en sevdiğim meyve suyu.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈæpl dʒuːs/"
+ },
+ {
+  "word": "biscuit",
+  "meaning": "bisküvi",
+  "pos": "isim",
+  "example": "Would you like a biscuit?",
+  "exampleTr": "Bisküvi ister misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɪskɪt/"
+ },
+ {
+  "word": "burger",
+  "meaning": "burger",
+  "pos": "isim",
+  "example": "A burger and chips, please.",
+  "exampleTr": "Bir burger ve patates kızartması, lütfen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈbɜːɡə(r)/"
+ },
+ {
+  "word": "buy a house",
+  "meaning": "ev satın almak",
+  "pos": "ifade",
+  "example": "I'm probably not going to buy a house.",
+  "exampleTr": "Muhtemelen ev satın almayacağım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌbaɪ ə ˈhaʊs/"
+ },
+ {
+  "word": "cake",
+  "meaning": "pasta / kek",
+  "pos": "isim",
+  "example": "Try the popular Tres Leches cake, made with three kinds of milk.",
+  "exampleTr": "Üç çeşit sütle yapılan meşhur Tres Leches pastasını dene.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/keɪk/"
+ },
+ {
+  "word": "change jobs",
+  "meaning": "iş değiştirmek",
+  "pos": "ifade",
+  "example": "Are you going to change jobs next year?",
+  "exampleTr": "Gelecek yıl iş değiştirecek misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌtʃeɪndʒ ˈdʒɒbz/"
+ },
+ {
+  "word": "cupcake",
+  "meaning": "küçük porsiyon kek",
+  "pos": "isim",
+  "example": "Try a colourful cupcake with your coffee.",
+  "exampleTr": "Kahvenin yanında renkli bir cupcake dene.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈkʌpkeɪk/"
+ },
+ {
+  "word": "dessert",
+  "meaning": "tatlı",
+  "pos": "isim",
+  "example": "I'd like to have some dessert.",
+  "exampleTr": "Biraz tatlı yemek istiyorum.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dɪˈzɜːt/"
+ },
+ {
+  "word": "doughnut",
+  "meaning": "donut / halka tatlı",
+  "pos": "isim",
+  "example": "Would you like a doughnut or a biscuit?",
+  "exampleTr": "Donut mu yoksa bisküvi mi istersin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdəʊnʌt/"
+ },
+ {
+  "word": "during",
+  "meaning": "sırasında",
+  "pos": "edat",
+  "example": "They can't pay for the hotels or food during the tour.",
+  "exampleTr": "Tur sırasında otellerin ya da yemeklerin parasını ödeyemiyorlar.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈdjʊərɪŋ/"
+ },
+ {
+  "word": "environment",
+  "meaning": "çevre",
+  "pos": "isim",
+  "example": "We're going to study the environment in Alaska.",
+  "exampleTr": "Alaska'da çevre üzerine çalışacağız.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ɪnˈvaɪrənmənt/"
+ },
+ {
+  "word": "finish school",
+  "meaning": "okulu bitirmek",
+  "pos": "ifade",
+  "example": "When did you finish school?",
+  "exampleTr": "Okulu ne zaman bitirdin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌfɪnɪʃ ˈskuːl/"
+ },
+ {
+  "word": "flight",
+  "meaning": "uçuş",
+  "pos": "isim",
+  "example": "My flight to Vienna is at 12.15.",
+  "exampleTr": "Viyana uçuşum 12.15'te.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/flaɪt/"
+ },
+ {
+  "word": "food",
+  "meaning": "yemek / yiyecek",
+  "pos": "isim",
+  "example": "There was interesting food from all over the world.",
+  "exampleTr": "Dünyanın her yerinden ilginç yemekler vardı.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/fuːd/"
+ },
+ {
+  "word": "have a baby",
+  "meaning": "bebek sahibi olmak",
+  "pos": "ifade",
+  "example": "Is she going to have a baby?",
+  "exampleTr": "Bebeği olacak mı?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌhæv ə ˈbeɪbi/"
+ },
+ {
+  "word": "hot dog",
+  "meaning": "sosisli sandviç",
+  "pos": "isim",
+  "example": "A large hot dog, please.",
+  "exampleTr": "Büyük bir sosisli sandviç, lütfen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈhɒt dɒɡ/"
+ },
+ {
+  "word": "international",
+  "meaning": "uluslararası",
+  "pos": "sıfat",
+  "example": "Every year there is an international Coffee Expo there.",
+  "exampleTr": "Orada her yıl uluslararası bir Kahve Fuarı düzenleniyor.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɪntəˈnæʃnəl/"
+ },
+ {
+  "word": "island",
+  "meaning": "ada",
+  "pos": "isim",
+  "example": "We're going to live in a small house on another island.",
+  "exampleTr": "Başka bir adada küçük bir evde yaşayacağız.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈaɪlənd/"
+ },
+ {
+  "word": "join",
+  "meaning": "katılmak",
+  "pos": "fiil",
+  "example": "My friend and I are going to join a group there.",
+  "exampleTr": "Arkadaşım ve ben orada bir gruba katılacağız.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/dʒɔɪn/"
+ },
+ {
+  "word": "learn a new language",
+  "meaning": "yeni bir dil öğrenmek",
+  "pos": "ifade",
+  "example": "I'm going to learn a new language next year.",
+  "exampleTr": "Gelecek yıl yeni bir dil öğreneceğim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌlɜːn ə njuː ˈlæŋɡwɪdʒ/"
+ },
+ {
+  "word": "menu",
+  "meaning": "menü",
+  "pos": "isim",
+  "example": "Would you like to see the menu?",
+  "exampleTr": "Menüyü görmek ister misiniz?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈmenjuː/"
+ },
+ {
+  "word": "milk",
+  "meaning": "süt",
+  "pos": "isim",
+  "example": "Would you like milk with your coffee?",
+  "exampleTr": "Kahvenize süt ister misiniz?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/mɪlk/"
+ },
+ {
+  "word": "next (month)",
+  "meaning": "gelecek (ay)",
+  "pos": "sıfat",
+  "example": "I'm going to be a volunteer in Bolivia next month.",
+  "exampleTr": "Gelecek ay Bolivya'da gönüllü olacağım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/nekst/",
+  "note": "next + zaman sözcüğü, ör. next month."
+ },
+ {
+  "word": "orange juice",
+  "meaning": "portakal suyu",
+  "pos": "isim",
+  "example": "Some people have orange juice for breakfast.",
+  "exampleTr": "Bazı insanlar kahvaltıda portakal suyu içer.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɒrɪndʒ dʒuːs/"
+ },
+ {
+  "word": "order",
+  "meaning": "sipariş",
+  "pos": "isim",
+  "example": "Can I take your order?",
+  "exampleTr": "Siparişinizi alabilir miyim?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɔːdə(r)/"
+ },
+ {
+  "word": "order",
+  "meaning": "sipariş vermek",
+  "pos": "fiil",
+  "example": "Would you like to order?",
+  "exampleTr": "Sipariş vermek ister misiniz?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈɔːdə(r)/"
+ },
+ {
+  "word": "organization",
+  "meaning": "kuruluş",
+  "pos": "isim",
+  "example": "I'm going to walk 150 kilometres to help an international organization for dogs.",
+  "exampleTr": "Köpekler için çalışan uluslararası bir kuruluşa yardım etmek için 150 kilometre yürüyeceğim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌɔːɡənaɪˈzeɪʃn/"
+ },
+ {
+  "word": "rice",
+  "meaning": "pirinç / pilav",
+  "pos": "isim",
+  "example": "Japanese food has got a lot of rice in it.",
+  "exampleTr": "Japon yemeklerinde çok pirinç var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/raɪs/"
+ },
+ {
+  "word": "salad",
+  "meaning": "salata",
+  "pos": "isim",
+  "example": "A small salad, please.",
+  "exampleTr": "Küçük bir salata, lütfen.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsæləd/"
+ },
+ {
+  "word": "sandwich",
+  "meaning": "sandviç",
+  "pos": "isim",
+  "example": "A croque monsieur is a kind of sandwich.",
+  "exampleTr": "Croque monsieur bir tür sandviçtir.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈsænwɪtʃ/"
+ },
+ {
+  "word": "special",
+  "meaning": "özel",
+  "pos": "sıfat",
+  "example": "There are some very special cakes to try.",
+  "exampleTr": "Denenecek çok özel pastalar var.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˈspeʃl/"
+ },
+ {
+  "word": "sweet",
+  "meaning": "tatlı",
+  "pos": "sıfat",
+  "example": "I love sweet food, and I always order a dessert.",
+  "exampleTr": "Tatlı yiyecekleri çok severim ve her zaman tatlı sipariş ederim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/swiːt/"
+ },
+ {
+  "word": "this evening",
+  "meaning": "bu akşam",
+  "pos": "zarf",
+  "example": "I'm not going to have pizza for dinner this evening.",
+  "exampleTr": "Bu akşam yemekte pizza yemeyeceğim.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/ˌðɪs ˈiːvnɪŋ/"
+ },
+ {
+  "word": "today",
+  "meaning": "bugün",
+  "pos": "zarf",
+  "example": "You aren't going to buy a new skirt today.",
+  "exampleTr": "Bugün yeni bir etek almayacaksın.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/təˈdeɪ/"
+ },
+ {
+  "word": "tomorrow",
+  "meaning": "yarın",
+  "pos": "zarf",
+  "example": "Rafael is going to clean the kitchen tomorrow.",
+  "exampleTr": "Rafael yarın mutfağı temizleyecek.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/təˈmɒrəʊ/"
+ },
+ {
+  "word": "tour",
+  "meaning": "tur",
+  "pos": "isim",
+  "example": "I'm going to do a tour of London next week.",
+  "exampleTr": "Gelecek hafta bir Londra turuna katılacağım.",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/tɔː(r)/"
+ },
+ {
+  "word": "would like",
+  "meaning": "istemek (kibarca)",
+  "pos": "ifade",
+  "example": "Would you like something to eat?",
+  "exampleTr": "Yiyecek bir şey ister misin?",
+  "tags": [
+   "A1",
+   "günlük"
+  ],
+  "ipa": "/wʊd ˈlaɪk/",
+  "note": "would like + isim veya to + fiil."
+ }
+]
