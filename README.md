@@ -22,16 +22,31 @@ Her adres (ve her tarayıcı) kendi verisini tutar. Bilgisayardan telefona geçe
 
 ## İlk açılış
 
-Uygulama sunucudan (GitHub Pages veya yerel sunucu) açıldığında ilk seferde `kelimeler/kelimelerim-tumu.json` içindeki tüm kelimeler (2.043, iş İngilizcesi önce) otomatik yüklenir. Günde 5 yeni kelime gelir; bu sayıyı *Ayarlar*'dan değiştirebilirsin. `index.html` dosyadan açılırsa liste okunamaz, o zaman 20 örnek kart yüklenir.
+Uygulama sunucudan (GitHub Pages veya yerel sunucu) açıldığında ilk seferde `kelimeler/kelimelerim-tumu.json` içindeki tüm kelimeler (2.043, iş İngilizcesi önce) otomatik yüklenir. Günlük sınır yoktur. `index.html` dosyadan açılırsa liste okunamaz, o zaman 20 örnek kart yüklenir.
 
 Yayın adresi: https://onlyfatih.github.io/english-cards/
 
-## Fiil halleri ve alıştırma
+## Çalışma setleri
+
+Ana ekranda ne çalışacağını seçersin; seçtiğin setin dışından kart gelmez ve kart sayısında sınır yoktur. *Bitir* diyene ya da set bitene kadar sürer.
+
+| Set | İçerik |
+|---|---|
+| Karışık | Bütün seviyeler dönüşümlü |
+| A1, A2, B1, B2+ | Yalnızca o seviyenin kelimeleri |
+| İş İngilizcesi | Mesleki liste ve iş kelimeleri |
+| Zorlandıklarım | Son cevabı “Bilmiyorum” veya “Zorlandım” olanlar |
+| V1 V2 V3 | Düzensiz fiiller: V1 sorulur, V2 ve V3 cevaptır |
+| Kalıplar | Fiilden sonra +ing mi, to + V1 mi |
+| Zamanlar / Karışık test | Çoktan seçmeli sorular; yanlış yapılanlar daha sık çıkar |
+| Konuya göre | Seçtiğin etiketin kelimeleri |
+
+V1 V2 V3 ve Kalıplar setlerinin ilerlemesi, kelimenin anlamından ayrı tutulur. Set bitince *Baştan tekrar et* ile aynı kartları yeniden çalışabilirsin.
+
+## Fiil halleri
 
 - Fiil kartlarının arkasında **V1 – V2 – V3** halleri görünür (düzensiz fiiller `düzensiz fiil` etiketli).
 - Ardından **+ing** mi **to + V1** mi geldiği (`fiil kalıbı` etiketi) kısa not ve örnekle gösterilir.
-- **Sınırsız çalışma (varsayılan):** seans bitince *Devam et* ile sıradaki yeni kelimeler tekrarlarla karışık gelir. *Ayarlar*dan kapatırsan günlük yeni kelime sınırı geçerli olur.
-- **Çalış → Zaman & fiil alıştırması**: 10 soruluk kısa test (zaman seçme, V2/V3, +ing / to). Yanlış yapılanlar daha sık çıkar; sonuçlar yedeğe girer.
 - Excel'de olmayan, Claude'un eklediği kelimeler `Claude · seviye` etiketiyle görünür.
 
 ## Kelime içe aktarma
@@ -84,12 +99,13 @@ deadline,son teslim tarihi,isim,The deadline is Friday.,Son teslim tarihi cuma.,
 
 - Aynı gün içindeki tekrarlar uzun süreli ilerlemeyi artırmaz.
 - Farklı günlerde 3 kez "Biliyorum" denen kart **öğrenildi** sayılır, 30 günde bir sorulmaya devam eder.
-- Önce gecikmiş, sonra bugünkü tekrarlar gelir. Tekrar sayısı arttıkça yeni kelime azalır. Günlük yeni kelime sınırı varsayılan 5.
+- Zamanı gelen tekrarlar (en gecikmiş önce) ile yeni kartlar dönüşümlü gelir. Günlük sınır yoktur.
+- Zamanı gelmemiş bir kartı ek olarak çalışıp “Biliyorum” demek planı değiştirmez.
 - Tarihler cihazın yerel gününe göre hesaplanır.
 
 ## Klavye
 
-`Boşluk`/`Enter`: cevabı göster · `1` `2` `3`: değerlendir · `G`: geç · `Esc`: ara ver
+`Boşluk`/`Enter`: cevabı göster · `1` `2` `3`: değerlendir · `G`: geç · `Esc`: bitir
 
 ## Dosyalar
 
@@ -97,6 +113,7 @@ deadline,son teslim tarihi,isim,The deadline is Friday.,Son teslim tarihi cuma.,
 index.html      arayüz
 style.css       görünüm
 js/srs.js       tekrar mantığı (saf fonksiyonlar)
+js/decks.js     çalışma setleri
 js/store.js     IndexedDB, içe/dışa aktarma, yedek
 js/samples.js   liste alınamazsa (dosyadan açılınca) yüklenen 20 örnek kart
 js/app.js       ekranlar ve akışlar

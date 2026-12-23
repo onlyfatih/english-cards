@@ -5,7 +5,7 @@
   var DB_NAME = 'kelime-kartlari';
   var DB_VERSION = 1;
   var APP_ID = 'kelime-kartlari';
-  var DEFAULT_SETTINGS = { sessionSize: 10, newPerDay: 5, unlimitedNew: true, newSource: 'mix', direction: 'en-tr' };
+  var DEFAULT_SETTINGS = { direction: 'en-tr' };
 
   /* ---------- Yardımcılar ---------- */
 
@@ -91,7 +91,9 @@
         createdAt: now,
         updatedAt: now,
         order: now,
-        srs: null
+        srs: null,   // kelimenin anlamı
+        srsV: null,  // V1-V2-V3 hâlleri
+        srsP: null   // +ing / to kalıbı
       }
     };
   }
@@ -293,7 +295,7 @@
       if (!c || typeof c !== 'object') { errors.push('Kart ' + (i + 1) + ': geçersiz'); return; }
       if (typeof c.id !== 'string' || !c.id) { errors.push('Kart ' + (i + 1) + ': id yok'); return; }
       if (!clean(c.word)) { errors.push('Kart ' + (i + 1) + ': kelime boş'); return; }
-      if (!validState(c.srs)) { errors.push('Kart ' + (i + 1) + ': tekrar durumu bozuk'); return; }
+      if (!validState(c.srs) || !validState(c.srsV) || !validState(c.srsP)) { errors.push('Kart ' + (i + 1) + ': tekrar durumu bozuk'); return; }
       if (ids[c.id]) return; // yedek içindeki kopyaları atla
       ids[c.id] = true;
       cards.push({
@@ -302,16 +304,13 @@
         forms: clean(c.forms), pattern: cleanPattern(c.pattern), patternEx: clean(c.patternEx), patternNote: clean(c.patternNote),
         usage: clean(c.usage), colloc: cleanPairs(c.colloc, false), examples: cleanPairs(c.examples, true),
         tags: cleanTags(c.tags || []), units: cleanTags(c.units || []), createdAt: +c.createdAt || Date.now(), updatedAt: +c.updatedAt || 0,
-        order: +c.order || +c.createdAt || 0, srs: c.srs || null
+        order: +c.order || +c.createdAt || 0, srs: c.srs || null,
+        srsV: c.srsV || null, srsP: c.srsP || null
       });
     });
     var settings = Object.assign({}, DEFAULT_SETTINGS);
     if (data.settings && typeof data.settings === 'object') {
       var s = data.settings;
-      if (+s.sessionSize >= 1 && +s.sessionSize <= 100) settings.sessionSize = +s.sessionSize;
-      if (+s.newPerDay >= 0 && +s.newPerDay <= 100) settings.newPerDay = +s.newPerDay;
-      if (typeof s.unlimitedNew === 'boolean') settings.unlimitedNew = s.unlimitedNew;
-      if (['mix', 'daily', 'work', 'A1', 'A2', 'B1', 'claude'].indexOf(s.newSource) >= 0) settings.newSource = s.newSource;
       if (s.direction === 'tr-en' || s.direction === 'en-tr') settings.direction = s.direction;
     }
     return { errors: errors, cards: cards, settings: settings, drill: cleanDrill(data.drill) };

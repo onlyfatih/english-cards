@@ -8,7 +8,7 @@
   <meta http-equiv="Cache-Control" content="no-cache">
   <title>Kelime Kartları</title>
   <meta name="claude:search" content="Kişisel İngilizce kelime kartı uygulaması. Kartın ön yüzünde İngilizce kelime, arka yüzünde Türkçe anlam ve örnek cümle görünür; Bilmiyorum, Zorlandım, Biliyorum düğmeleriyle aralıklı tekrar yapılır. Mobil öncelikli, sade, mavi tonlu bir flashcard uygulaması.">
-  <link rel="stylesheet" href="style.css?v=1.6">
+  <link rel="stylesheet" href="style.css?v=1.7">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231f4e79'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'%3EK%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -21,55 +21,25 @@
   <main id="main">
     <!-- ÇALIŞ -->
     <section id="view-home" class="view">
-      <div class="today">
-        <p class="today-label">Bugün çalışılacak</p>
-        <p class="today-num" id="today-num">0</p>
-        <p class="today-detail" id="today-detail"></p>
-      </div>
-      <button id="btn-start" class="btn btn-primary btn-huge">Çalışmaya başla</button>
-      <p id="home-msg" class="muted center"></p>
-      <button id="btn-extra" class="btn btn-secondary" hidden>5 yeni kelime daha çalış</button>
-      <button id="btn-drill" class="btn btn-secondary drill-btn" title="Zaman seçme, V1-V2-V3 ve +ing / to soruları">Zaman &amp; fiil alıştırması <span class="muted small">· 10 soru</span></button>
-
-      <details class="options" id="study-options">
-        <summary>Çalışma seçenekleri</summary>
-        <div class="field">
-          <span class="label">Kart yönü</span>
-          <div class="seg" role="radiogroup" aria-label="Kart yönü">
-            <label><input type="radio" name="dir" value="en-tr"> İngilizce → Türkçe</label>
-            <label><input type="radio" name="dir" value="tr-en"> Türkçe → İngilizce</label>
-          </div>
+      <header class="home-head">
+        <h1>Ne çalışmak istersin?</h1>
+        <p id="home-sub" class="muted"></p>
+      </header>
+      <p id="home-msg" class="home-msg" hidden></p>
+      <div id="home-decks"></div>
+      <form id="topic-form" class="topic" hidden>
+        <label class="label" for="topic">Konuya göre çalış</label>
+        <div class="row">
+          <select id="topic" required></select>
+          <button class="btn btn-secondary" type="submit">Başla</button>
         </div>
-        <div class="field">
-          <span class="label">Çalışma modu</span>
-          <div class="seg" role="radiogroup" aria-label="Çalışma modu">
-            <label><input type="radio" name="mode" value="normal" checked> Günlük tekrar</label>
-            <label><input type="radio" name="mode" value="weak"> Sadece bilmediklerim <span id="weak-count" class="pill"></span></label>
-          </div>
-        </div>
-        <label class="field">
-          <span class="label">Yeni kelime kaynağı</span>
-          <select id="new-source">
-            <option value="mix">Karışık (A1, A2, B1, iş İngilizcesi)</option>
-            <option value="daily">Sadece günlük İngilizce</option>
-            <option value="work">Sadece Mesleki İngilizce</option>
-            <option value="A1">Sadece A1</option>
-            <option value="A2">Sadece A2</option>
-            <option value="B1">Sadece B1</option>
-            <option value="claude">Sadece Claude'un ekledikleri</option>
-          </select>
-        </label>
-        <label class="field">
-          <span class="label">Konu (etiket)</span>
-          <select id="study-tag"><option value="">Tüm kelimeler</option></select>
-        </label>
-      </details>
+      </form>
     </section>
 
     <!-- KART ÇALIŞMA -->
     <section id="view-study" class="view" hidden>
       <div class="study-top">
-        <button id="btn-pause" class="btn btn-ghost" title="Ara ver (Esc)">✕ Ara ver</button>
+        <button id="btn-pause" class="btn btn-ghost" title="Bitir (Esc)">✕ Bitir</button>
         <span id="study-progress" class="muted"></span>
       </div>
       <div class="bar"><div id="study-bar"></div></div>
@@ -85,6 +55,7 @@
           <hr>
           <p id="card-a" class="card-a"></p>
           <p id="card-a-sub" class="muted"></p>
+          <div id="card-v23" class="v23" lang="en" hidden></div>
           <p id="card-forms" class="forms" hidden></p>
           <div id="card-pattern" class="pattern" hidden></div>
           <p id="card-usage" class="usage" hidden></p>
@@ -119,7 +90,6 @@
         <button id="btn-drill-quit" class="btn btn-ghost">✕ Bitir</button>
         <span id="drill-progress" class="muted"></span>
       </div>
-      <div class="bar"><div id="drill-bar"></div></div>
       <article class="card drill-card" aria-live="polite">
         <p id="drill-kind" class="muted small"></p>
         <p id="drill-q" class="drill-q" lang="en"></p>
@@ -132,11 +102,12 @@
 
     <!-- SEANS SONU -->
     <section id="view-done" class="view" hidden>
-      <h2>Seans bitti</h2>
+      <p id="done-deck" class="done-deck"></p>
+      <h2 id="done-title">Seans bitti</h2>
       <div class="stats3" id="done-stats"></div>
       <p id="done-msg" class="muted"></p>
       <button id="btn-done-more" class="btn btn-primary btn-huge" hidden>Devam et</button>
-      <button id="btn-done-home" class="btn btn-secondary btn-huge">Ana ekrana dön</button>
+      <button id="btn-done-home" class="btn btn-secondary btn-huge">Başka bir set seç</button>
     </section>
 
     <!-- KELİMELERİM -->
@@ -237,14 +208,6 @@ deadline,son teslim tarihi,isim,The deadline is Friday.,Son teslim tarihi cuma.,
       <div class="stats" id="stats"></div>
       <p class="muted small">Bir kelime, farklı günlerde en az 3 kez “Biliyorum” dendiğinde <b>öğrenildi</b> sayılır. Öğrenilen kelimeler de seyrek aralıklarla (en çok 30 günde bir) sorulmaya devam eder.</p>
 
-      <h3>Ayarlar</h3>
-      <form id="settings-form" class="settings">
-        <label class="field"><span class="label">Seanstaki kart sayısı</span><input type="number" name="sessionSize" min="1" max="100" inputmode="numeric"></label>
-        <label class="check"><input type="checkbox" name="unlimitedNew"> Sınırsız: seans bitince devam et, sıradaki yeni kelimeler tekrarlarla karışık gelsin</label>
-        <label class="field"><span class="label">Günlük yeni kelime sınırı (sınırsız kapalıyken)</span><input type="number" name="newPerDay" min="0" max="100" inputmode="numeric"></label>
-        <button class="btn btn-secondary" type="submit">Ayarları kaydet</button>
-      </form>
-
       <h3>Yedek</h3>
       <p class="muted small">Yedek; kelimeleri, ayarları ve tekrar durumlarını birlikte içerir. Telefon ile bilgisayar arasında aktarmak için bir cihazda yedeği indir, diğerinde geri yükle.</p>
       <div class="row wrap">
@@ -263,7 +226,7 @@ deadline,son teslim tarihi,isim,The deadline is Friday.,Son teslim tarihi cuma.,
         <p class="muted small">Bu cihazdaki tüm kelimeler ve ilerleme silinir, kelime listesi yeniden yüklenir. Önce yedek almanı öneririm.</p>
         <button id="btn-wipe" class="btn btn-again">Her şeyi sil</button>
       </details>
-      <p class="muted small center">Uygulama sürümü: <b id="app-version">v1.6</b></p>
+      <p class="muted small center">Uygulama sürümü: <b id="app-version">v1.7</b></p>
     </section>
   </main>
 
@@ -325,9 +288,10 @@ deadline,son teslim tarihi,isim,The deadline is Friday.,Son teslim tarihi cuma.,
   </datalist>
   <datalist id="tag-list"></datalist>
 
-  <script src="js/srs.js?v=1.6"></script>
-  <script src="js/store.js?v=1.6"></script>
-  <script src="js/samples.js?v=1.6"></script>
-  <script src="js/app.js?v=1.6"></script>
+  <script src="js/srs.js?v=1.7"></script>
+  <script src="js/decks.js?v=1.7"></script>
+  <script src="js/store.js?v=1.7"></script>
+  <script src="js/samples.js?v=1.7"></script>
+  <script src="js/app.js?v=1.7"></script>
 </body>
 </html>
