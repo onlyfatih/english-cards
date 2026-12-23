@@ -72,7 +72,9 @@
       s.due = tomorrow;                                     // ertesi gün yeniden sor
       if (s.status === 'new') s.status = 'learning';
     } else if (result === 'good') {
-      if (firstReviewToday) {
+      if (firstReviewToday && s.status !== 'new' && s.due && s.due > today) {
+        // Zamanı gelmeden yapılan ek tekrar (seti baştan çalışma): plan ve başarı sayısı değişmez
+      } else if (firstReviewToday) {
         // Sadece günün İLK değerlendirmesi uzun süreli başarıyı artırır
         s.successCount += 1;
         s.step = Math.min(s.step + 1, LADDER.length);
@@ -117,8 +119,8 @@
     return (card.tags || []).some(function (x) { return x.toLocaleLowerCase('tr') === t; });
   }
 
-  function introducedToday(cards, today) {
-    return cards.filter(function (c) { return c.srs && c.srs.firstSeenDay === today; }).length;
+  function byOrder(a, b) {
+    return (a.order || 0) - (b.order || 0) || (a.createdAt || 0) - (b.createdAt || 0);
   }
 
   /* Yeni kelime kaynağı: kartın Excel sayfası / Claude etiketi */
@@ -137,14 +139,7 @@
   /* Karışık sıra: A1, A2, B1 ikişer, Mesleki ve Claude birer pay (iş İngilizcesi ~%12).
    * Her kaynağın kendi içindeki sırası (dosya sırası) korunur. */
   var MIX = ['A1', 'A2', 'B1', 'work', 'A1', 'A2', 'B1', 'claude', 'B2', 'other'];
-  function orderNew(cards, source) {
-    if (source && source !== 'mix') {
-      return cards.filter(function (c) {
-        var s = sourceOf(c);
-        if (source === 'daily') return s !== 'work' && (c.tags || []).indexOf('iş') < 0;
-        return s === source;
-      });
-    }
+  function mixSources(cards) {
     var groups = {};
     cards.forEach(function (c) { var s = sourceOf(c); (groups[s] = groups[s] || []).push(c); });
     var out = [], idx = {}, left = cards.length;
@@ -159,67 +154,30 @@
     return out;
   }
 
-  /* Bugünün planı: gecikmiş + zamanı gelen tekrarlar ve izin verilen yeni kart sayısı. */
-  function plan(cards, settings, today, tag) {
-    var pool = cards.filter(function (c) { return hasContent(c) && hasTag(c, tag); });
-    var due = pool.filter(function (c) { return isDue(c, today); })
-      .sort(function (a, b) {
-        return (a.srs.due < b.srs.due ? -1 : a.srs.due > b.srs.due ? 1 : 0) ||
-          ((a.srs.lastReviewDay || '') < (b.srs.lastReviewDay || '') ? -1 : 1);
-      });
-    var newCards = orderNew(pool.filter(isNew).sort(function (a, b) {
-      return (a.order || 0) - (b.order || 0) || (a.createdAt || 0) - (b.createdAt || 0);
-    }), settings.newSource || 'mix');
-    var size = settings.sessionSize;
-    var unlimited = settings.unlimitedNew !== false;
-    var newLeft, newAllowed, dueInSession;
-    if (unlimited) {
-      // Sınırsız: her seans dolu gelir. Tekrarlar önce gelir ama seansın en az %30'u yeni kelimedir
-      // (tekrar yükü yeni kelimeleri yavaşlatır, durdurmaz). Seans bitince yenisi başlatılabilir.
-      newLeft = newCards.length;
-      newAllowed = Math.min(newCards.length, Math.max(size - due.length, Math.ceil(size * 0.3)));
-      dueInSession = Math.min(due.length, size - newAllowed);
-    } else {
-      newLeft = Math.max(0, settings.newPerDay - introducedToday(cards, today));
-      // Tekrar yükü arttıkça yeni kart sayısı azalır; seans tekrarla dolarsa yeni yok
-      newAllowed = Math.min(newLeft, Math.max(0, size - due.length), newCards.length);
-      dueInSession = Math.min(due.length, size);
-    }
-    return {
-      unlimited: unlimited,
-      dueInSession: dueInSession,
-      due: due,
-      overdue: due.filter(function (c) { return c.srs.due < today; }).length,
-      newCards: newCards,
-      newLeft: newLeft,
-      newAllowed: newAllowed,
-      totalToday: due.length + newAllowed
-    };
-  }
-
-  /* Seans kuyruğu (kart id listesi). mode: normal | weak | extra */
-  function buildQueue(cards, settings, today, mode, tag) {
-    var size = settings.sessionSize;
-    if (mode === 'weak') {
-      return cards.filter(function (c) { return hasContent(c) && hasTag(c, tag) && isWeak(c); })
-        .sort(function (a, b) { return (a.srs.lastFailDay || '') > (b.srs.lastFailDay || '') ? -1 : 1; })
-        .slice(0, size).map(function (c) { return c.id; });
-    }
-    var p = plan(cards, settings, today, tag);
-    if (mode === 'extra') {
-      // Kullanıcı açıkça istediğinde günlük sınırın dışında 5 yeni kart
-      return p.newCards.slice(0, Math.min(5, size)).map(function (c) { return c.id; });
-    }
-    var dueIds = p.due.slice(0, p.dueInSession).map(function (c) { return c.id; });
-    var newIds = p.newCards.slice(0, p.newAllowed).map(function (c) { return c.id; });
-    if (!p.unlimited) return dueIds.concat(newIds);
-    // Tekrarlar ile yeni kelimeleri karıştır: tekrar, yeni, tekrar, yeni…
-    var ids = [];
-    while (dueIds.length || newIds.length) {
-      if (dueIds.length) ids.push(dueIds.shift());
-      if (newIds.length) ids.push(newIds.shift());
+  /* Sıradaki n kart: zamanı gelen tekrarlar (en gecikmiş önce) ile yeni kartlar dönüşümlü gelir.
+   * cards yeni kartların geleceği sırada olmalı. exclude: { kartId: true } zaten kuyrukta olanlar.
+   * Sınır yoktur: seans, bu fonksiyon boş liste döndürene kadar uzar. */
+  function nextBatch(cards, today, exclude, n) {
+    var pool = cards.filter(function (c) { return !exclude[c.id]; });
+    var due = pool.filter(function (c) { return isDue(c, today); }).sort(function (a, b) {
+      return a.srs.due < b.srs.due ? -1 : a.srs.due > b.srs.due ? 1 : 0;
+    });
+    var fresh = pool.filter(isNew);
+    var ids = [], i = 0;
+    while (ids.length < n && (i < due.length || i < fresh.length)) {
+      if (i < due.length) ids.push(due[i].id);
+      if (i < fresh.length && ids.length < n) ids.push(fresh[i].id);
+      i++;
     }
     return ids;
+  }
+
+  /* Seti baştan çalışma: en uzun süredir görülmeyen önce, tüm kartlar. */
+  function practiceQueue(cards) {
+    return cards.slice().sort(function (a, b) {
+      var x = (a.srs && a.srs.lastReviewDay) || '', y = (b.srs && b.srs.lastReviewDay) || '';
+      return x < y ? -1 : x > y ? 1 : 0;
+    }).map(function (c) { return c.id; });
   }
 
   /* Seans içinde "Bilmiyorum" sonrası kartı en az REQUEUE_GAP farklı karttan sonra yeniden koyar.
@@ -247,7 +205,7 @@
     dayStr: dayStr, addDays: addDays, diffDays: diffDays,
     newState: newState, rate: rate, hasContent: hasContent,
     isDue: isDue, isNew: isNew, isWeak: isWeak, hasTag: hasTag,
-    plan: plan, buildQueue: buildQueue, sourceOf: sourceOf, orderNew: orderNew, requeue: requeue, introducedToday: introducedToday
+    byOrder: byOrder, sourceOf: sourceOf, mixSources: mixSources, nextBatch: nextBatch, practiceQueue: practiceQueue, requeue: requeue
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.SRS = api;

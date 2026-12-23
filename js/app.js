@@ -15,6 +15,7 @@
     lastDeleted: null,
     drill: {},
     drillRun: null,
+    onMore: null,
     today: SRS.dayStr()
   };
 
@@ -94,120 +95,196 @@
   }
 
   function refreshTagUI() {
-    fillTagSelect($('#study-tag'), 'Tüm kelimeler');
     fillTagSelect($('#filter-tag'), 'Tüm etiketler');
     $('#tag-list').innerHTML = allTags().map(function (t) { return '<option value="' + esc(t) + '">'; }).join('');
   }
 
   /* ---------- ÇALIŞ (ana ekran) ---------- */
-  function currentMode() { return ($('input[name=mode]:checked') || {}).value || 'normal'; }
+  function homeMsg(text) {
+    $('#home-msg').textContent = text;
+    $('#home-msg').hidden = !text;
+  }
+
+  function num(n) { return n.toLocaleString('tr-TR'); }
+
+  /* Tek bir seçenek kutusu. o: {attr, cls, big, name, sample, st, unit} */
+  function tile(o) {
+    var st = o.st, foot = o.foot || '', bar = '';
+    if (st) {
+      foot = st.seen ? num(st.seen) + ' / ' + num(st.total) + ' çalışıldı' : num(st.total) + ' ' + o.unit;
+      var pct = function (n) { return (n / st.total * 100).toFixed(1) + '%'; };
+      bar = '<span class="tile-bar" aria-hidden="true"><i style="width:' + pct(st.seen) + '"></i><i class="done" style="width:' + pct(st.learned) + '"></i></span>';
+    }
+    return '<button type="button" class="tile ' + (o.cls || '') + '" ' + o.attr + '>' +
+      (o.big ? '<span class="tile-big">' + esc(o.big) + '</span>' : '') +
+      (o.name ? '<span class="tile-name">' + esc(o.name) + '</span>' : '') +
+      (o.sample ? '<span class="tile-sample" lang="en">' + o.sample + '</span>' : '') +
+      '<span class="tile-foot"><span>' + esc(foot) + '</span>' +
+      (st && st.due ? '<span class="tile-due">' + num(st.due) + ' tekrar</span>' : '') + '</span>' + bar + '</button>';
+  }
+
+  function deckTile(key, d, o) {
+    var st = Decks.stats(Decks.items(S.cards, key), d);
+    if (!st.total) return '';
+    o.attr = 'data-deck="' + key + '"';
+    o.st = st;
+    o.unit = o.unit || 'kelime';
+    return tile(o);
+  }
 
   function renderHome() {
     var d = today();
-    var tag = $('#study-tag').value;
-    var p = SRS.plan(S.cards, S.settings, d, tag);
-    var weak = S.cards.filter(function (c) { return SRS.hasContent(c) && SRS.hasTag(c, tag) && SRS.isWeak(c); }).length;
-    $('#weak-count').textContent = weak;
-    $$('input[name=dir]').forEach(function (r) { r.checked = r.value === S.settings.direction; });
-    $('#new-source').value = S.settings.newSource || 'mix';
+    var todayCount = S.cards.filter(function (c) {
+      return Decks.TRACKS.some(function (t) { return c[t] && c[t].lastReviewDay === d; });
+    }).length;
+    $('#home-sub').textContent = todayCount ? 'Bugün ' + num(todayCount) + ' kart çalıştın. Sınır yok, istediğin kadar devam et.' :
+      'Bir set seç, istediğin kadar çalış.';
 
-    var mode = currentMode();
-    var btn = $('#btn-start'), msg = $('#home-msg'), extra = $('#btn-extra');
-    var sess = S.session && S.session.day === d && S.session.pos < S.session.queue.length ? S.session : null;
-    extra.hidden = true;
-    msg.textContent = '';
+    var weak = Decks.items(S.cards, 'weak').length;
+    var words = deckTile('mix', d, { cls: 'tile-mix', name: 'Karışık', sample: '<span lang="tr">Bütün seviyelerden sırayla</span>' }) +
+      deckTile('A1', d, { cls: 'c-a1', big: 'A1', name: 'Başlangıç' }) +
+      deckTile('A2', d, { cls: 'c-a2', big: 'A2', name: 'Temel' }) +
+      deckTile('B1', d, { cls: 'c-b1', big: 'B1', name: 'Orta' }) +
+      deckTile('B2', d, { cls: 'c-b2', big: 'B2+', name: 'İleri' }) +
+      deckTile('work', d, { cls: 'c-work' + (weak ? '' : ' tile-wide'), big: 'İş', name: 'İş İngilizcesi' });
+    if (weak) words += tile({ attr: 'data-deck="weak"', cls: 'c-weak', big: 'Zor', name: 'Zorlandıklarım', foot: num(weak) + ' kelime' });
 
-    if (mode === 'weak') {
-      $('#today-num').textContent = Math.min(weak, S.settings.sessionSize);
-      $('#today-detail').textContent = weak + ' kelimede son cevabın “Bilmiyorum” veya “Zorlandım” idi.';
-    } else {
-      $('#today-num').textContent = p.totalToday;
-      $('.today-label').textContent = p.unlimited ? 'Sıradaki seans' : 'Bugün çalışılacak';
-      var parts = [(p.unlimited ? p.dueInSession : p.due.length) + ' tekrar'];
-      if (p.overdue) parts[0] += ' (' + p.overdue + ' gecikmiş)';
-      parts.push(p.newAllowed + ' yeni');
-      if (p.unlimited) parts.push('toplam ' + p.due.length + ' tekrar, ' + p.newCards.length + ' yeni sırada');
-      $('#today-detail').textContent = parts.join(' · ');
-    }
+    var verbs = deckTile('verbs', d, { cls: 'c-verb', name: 'V1 V2 V3', unit: 'fiil', sample: 'go <b>went</b> <b>gone</b>' }) +
+      deckTile('patterns', d, { cls: 'c-pat', name: 'Kalıplar', unit: 'fiil', sample: 'enjoy <b>doing</b>, want <b>to do</b>' });
+    var tests = tile({ attr: 'data-drill="tense"', cls: 'c-test', name: 'Zamanlar', sample: 'Yesterday I <b>___</b> it.', foot: 'Doğru zamanı seç' }) +
+      tile({ attr: 'data-drill="all"', cls: 'c-test', name: 'Karışık test', sample: '<span lang="tr">Zaman, V2 / V3, kalıp</span>', foot: 'Çoktan seçmeli' });
 
-    if (sess) {
-      btn.textContent = 'Devam et (' + (sess.pos + 1) + ' / ' + sess.queue.length + ')';
-      btn.disabled = false;
-      msg.textContent = 'Yarım kalan seansın var. Seçenekler yeni seansta geçerli olur.';
-    } else {
-      btn.textContent = 'Çalışmaya başla';
-      var count = mode === 'weak' ? weak : p.totalToday;
-      btn.disabled = count === 0;
-      if (count === 0) {
-        if (mode === 'weak') msg.textContent = 'Şu an zorlandığın kelime yok.';
-        else {
-          msg.textContent = p.newCards.length ? 'Bugünkü tekrarların bitti. İstersen ek yeni kelime çalışabilirsin.' :
-            'Bugünkü tekrarların bitti. Yeni kelime kalmadı; Kelimelerim’den ekleyebilirsin.';
-          extra.hidden = !p.newCards.length;
-        }
-      }
-    }
+    var dirBtn = function (v, label, long) {
+      return '<button type="button" data-dir="' + v + '" aria-pressed="' + (S.settings.direction === v) + '" aria-label="' + long + '">' + label + '</button>';
+    };
+    var sec = function (title, extra, body) {
+      return body ? '<section class="deck-sec"><div class="deck-head"><h2>' + title + '</h2>' + extra + '</div><div class="tiles">' + body + '</div></section>' : '';
+    };
+    $('#home-decks').innerHTML =
+      sec('Kelime öğren', '<div class="dir" role="group" aria-label="Kart yönü">' +
+        dirBtn('en-tr', 'EN → TR', 'İngilizceden Türkçeye') + dirBtn('tr-en', 'TR → EN', 'Türkçeden İngilizceye') + '</div>', words) +
+      sec('Fiiller', '', verbs) + sec('Test çöz', '', tests);
+
+    // Kutusu olan etiketler konu listesinde tekrarlanmaz
+    var skip = ['A1', 'A2', 'B1', 'iş', 'düzensiz fiil', 'fiil kalıbı'];
+    var topics = allTags().filter(function (t) { return skip.indexOf(t) < 0; });
+    var sel = $('#topic'), cur = sel.value;
+    sel.innerHTML = '<option value="">Konu seç…</option>' + topics.map(function (t) {
+      return '<option value="' + esc('tag:' + t) + '">' + esc(t) + '</option>';
+    }).join('') + (Decks.items(S.cards, 'claude').length ? '<option value="claude">Claude\'un ekledikleri</option>' : '');
+    sel.value = cur;
+    if (sel.selectedIndex < 0) sel.value = '';
+    $('#topic-form').hidden = sel.options.length < 2;
+
     var missing = S.cards.filter(function (c) { return !SRS.hasContent(c); }).length;
-    if (missing) msg.textContent += (msg.textContent ? ' ' : '') + missing + ' kelimenin anlamı eksik; çalışmaya katılmaz, Kelimelerim’den tamamlayabilirsin.';
+    homeMsg(missing ? missing + ' kelimenin anlamı eksik; çalışmaya katılmaz. Kelimelerim’den tamamlayabilirsin.' : '');
   }
 
-  /* ---------- KART ÇALIŞMA ---------- */
+  function setDirection(v) {
+    S.settings.direction = v;
+    Store.setMeta('settings', S.settings).catch(showError);
+    renderHome();
+    $('[data-dir="' + v + '"]').focus({ preventScroll: true });
+  }
+
+  /* ---------- KART ÇALIŞMA ----------
+   * Seansın kart sınırı yoktur: kuyruk azaldıkça setten yeni kartlar eklenir. */
+  var REFILL_AT = 6, BATCH = 20;
+
   function saveSession() {
     return Store.setMeta('session', S.session);
   }
 
-  function startSession(mode) {
-    var d = today();
-    if (mode !== 'extra' && S.session && S.session.day === d && S.session.pos < S.session.queue.length) {
+  function refill() {
+    var s = S.session;
+    if (s.practice) return;
+    var rest = s.queue.slice(s.pos);
+    if (rest.filter(function (id) { return !s.skips[id]; }).length >= REFILL_AT) return;
+    var inQueue = {};
+    rest.forEach(function (id) { inQueue[id] = true; });
+    s.queue = rest.concat(SRS.nextBatch(Decks.items(S.cards, s.deck), today(), inQueue, BATCH)); // geçmiş kartlar kuyruktan düşer
+    s.pos = 0;
+  }
+
+  /* fromStart: zamanı gelmemiş olsa da setin tüm kartlarını sorar */
+  function startDeck(key, fromStart) {
+    var d = today(), deck = Decks.get(key);
+    var s = S.session;
+    if (!fromStart && s && s.deck === key && s.day === d && s.pos < s.queue.length) { // aynı güne ait yarım seans
       show('study'); renderCard(); return;
     }
-    var tag = $('#study-tag').value;
-    var queue = SRS.buildQueue(S.cards, S.settings, d, mode, tag);
-    if (!queue.length) { renderHome(); return; }
     S.session = {
-      day: d, mode: mode, tag: tag, direction: S.settings.direction,
-      queue: queue, pos: 0, requeue: {}, skips: {},
-      counts: { again: 0, hard: 0, good: 0, skip: 0 }, revealed: false
+      day: d, deck: key, practice: !!(fromStart || deck.practice), queue: [], pos: 0, requeue: {}, skips: {},
+      done: 0, counts: { again: 0, hard: 0, good: 0 }, revealed: false
     };
-    saveSession();
+    refill();
+    if (!S.session.queue.length) { // yeni veya zamanı gelen kart yok: seti baştan çalış
+      S.session.practice = true;
+      S.session.queue = SRS.practiceQueue(Decks.items(S.cards, key));
+    }
+    if (!S.session.queue.length) { S.session = null; toast('Bu sette çalışılacak kart yok.'); show('home'); return; }
+    saveSession().catch(showError);
     show('study');
     renderCard();
   }
 
+  function usable(c, key) {
+    return !!c && SRS.hasContent(c) && (key !== 'verbs' || !!Decks.verbParts(c)) && (key !== 'patterns' || !!c.pattern);
+  }
+
   function currentCard() {
     var s = S.session;
-    while (s.pos < s.queue.length && !S.byId[s.queue[s.pos]]) s.queue.splice(s.pos, 1); // silinmiş kartları atla
+    while (s.pos < s.queue.length && !usable(S.byId[s.queue[s.pos]], s.deck)) s.queue.splice(s.pos, 1); // silinmiş kartları atla
     return S.byId[s.queue[s.pos]];
   }
+
+  var PATTERN_SHORT = { ing: 'fiil + ing', to: 'to + V1', both: '+ing veya to + V1', diff: '+ing veya to + V1' };
 
   function renderCard() {
     var s = S.session;
     var c = currentCard();
     if (!c) { finishSession(); return; }
-    var total = s.queue.length;
-    $('#study-progress').textContent = (s.pos + 1) + ' / ' + total;
-    $('#study-bar').style.width = Math.round(s.pos / total * 100) + '%';
+    var deckKey = s.deck, deck = Decks.get(deckKey), words = deck.track === 'srs';
+    var pct;
+    if (s.practice) {
+      $('#study-progress').textContent = deck.name + ' · ' + (s.pos + 1) + ' / ' + s.queue.length;
+      pct = s.pos / s.queue.length;
+    } else {
+      var ds = Decks.stats(Decks.items(S.cards, deckKey), today());
+      $('#study-progress').textContent = deck.name + ' · ' + (s.done + 1) + '. kart';
+      pct = ds.total ? ds.seen / ds.total : 0; // çubuk setin ne kadarının görüldüğünü gösterir
+    }
+    $('#study-bar').style.width = (pct * 100).toFixed(1) + '%';
 
-    var enFirst = s.direction !== 'tr-en';
-    var st = statusOf(c);
-    $('#card-hint').textContent = (st === 'new' ? 'Yeni kelime' : STATUS_TR[st]) +
-      (enFirst ? ' · Türkçesi ne?' : ' · İngilizcesi ne?');
-    $('#card-q').textContent = enFirst ? c.word : (c.meaning || 'İçerik eksik');
-    $('#card-q-sub').textContent = c.pos || '';
+    var enFirst = S.settings.direction !== 'tr-en';
+    var st = (c[deck.track] && c[deck.track].status) || 'new';
+    var parts = Decks.verbParts(c);
+    var ask, q, sub, a;
+    if (deckKey === 'verbs') { ask = 'V2 ve V3 ne?'; q = parts[0]; sub = c.meaning; a = ''; }
+    else if (deckKey === 'patterns') { ask = '+ing mi, to + V1 mi?'; q = Decks.patternWord(c) + ' + ?'; sub = c.meaning; a = PATTERN_SHORT[c.pattern]; }
+    else if (enFirst) { ask = 'Türkçesi ne?'; q = c.word; sub = c.pos; a = c.meaning; }
+    else { ask = 'İngilizcesi ne?'; q = c.meaning; sub = c.pos; a = c.word; }
+    $('#card-hint').textContent = (st === 'new' ? (words ? 'Yeni kelime' : 'Yeni fiil') : STATUS_TR[st]) + ' · ' + ask;
+    $('#card-q').textContent = q;
+    $('#card-q-sub').textContent = sub || '';
     $('#card-units').innerHTML = unitChips(c);
-    $('#card-a').textContent = enFirst ? (c.meaning || '') : c.word;
-    $('#card-a-sub').textContent = c.ipa || '';
+    $('#card-a').textContent = a;
+    $('#card-a').hidden = !a;
+    $('#card-a-sub').textContent = words ? c.ipa || '' : '';
+    var v23 = $('#card-v23');
+    v23.hidden = deckKey !== 'verbs';
+    v23.innerHTML = deckKey === 'verbs' ? '<p><span>V2</span><b>' + esc(parts[1]).replace(/\//g, ' / ') + '</b></p><p><span>V3</span><b>' + esc(parts[2]).replace(/\//g, ' / ') + '</b></p>' : '';
     var fm = $('#card-forms');
-    fm.hidden = !c.forms;
+    fm.hidden = !c.forms || deckKey === 'verbs';
     fm.innerHTML = c.forms ? '<span class="lbl">V1 – V2 – V3</span> <span lang="en">' + esc(c.forms) + '</span>' : '';
     var pt = $('#card-pattern');
-    pt.hidden = !c.pattern;
+    pt.hidden = !c.pattern || deckKey === 'verbs';
     pt.innerHTML = c.pattern ? patternHtml(c) : '';
     var us = $('#card-usage');
-    us.hidden = !c.usage;
+    us.hidden = !c.usage || !words;
     us.textContent = c.usage ? '📍 ' + c.usage : '';
     var col = $('#card-colloc'), cl = c.colloc || [];
-    col.hidden = !cl.length;
+    col.hidden = !cl.length || !words;
     col.innerHTML = cl.map(function (x) {
       return '<li><b lang="en">' + esc(x.en) + '</b>' + (x.tr ? ' <span>' + esc(x.tr) + '</span>' : '') + '</li>';
     }).join('');
@@ -224,13 +301,13 @@
         (c.exampleTr ? '<p class="tr">' + esc(c.exampleTr) + '</p>' : '');
     }
     $('#card-example').innerHTML = ex;
-    $('#card-example').hidden = !ex;
+    $('#card-example').hidden = !ex || deckKey === 'patterns' && !!c.patternEx;
     $('#card-note').textContent = c.note || '';
     var miss = [];
     if (!c.meaning) miss.push('Türkçe anlam');
     if (!c.example) miss.push('örnek cümle');
     else if (!c.exampleTr) miss.push('örneğin Türkçesi');
-    $('#card-missing').hidden = !miss.length;
+    $('#card-missing').hidden = !miss.length || !words;
     if (miss.length) $('#card-missing').firstChild.textContent = 'İçerik eksik: ' + miss.join(', ') + '. ';
     setRevealed(!!s.revealed);
   }
@@ -256,13 +333,16 @@
     if (!s || !s.revealed) return;
     var c = currentCard();
     if (!c) return;
-    var d = today();
-    c.srs = SRS.rate(c.srs, result, d);
+    var track = Decks.get(s.deck).track;
+    c[track] = SRS.rate(c[track], result, today());
     c.updatedAt = Date.now();
     s.counts[result]++;
-    if (result === 'again') SRS.requeue(s.queue, s.pos, c.id, s.requeue);
+    s.done++;
+    delete s.skips[c.id];
     s.pos++;
     s.revealed = false;
+    refill(); // önce doldur ki "Bilmiyorum" denen kartın arasına girecek yeterli kart olsun
+    if (result === 'again') SRS.requeue(s.queue, s.pos - 1, c.id, s.requeue);
     Promise.all([Store.putCards([c]), saveSession()]).catch(showError);
     if (s.pos >= s.queue.length) finishSession(); else renderCard();
   }
@@ -272,46 +352,54 @@
     if (!s) return;
     var c = currentCard();
     if (!c) return;
+    s.skips[c.id] = true;
+    refill();
     var othersLeft = s.queue.slice(s.pos + 1).some(function (id) { return id !== c.id; });
-    s.counts.skip++;
-    if (!othersLeft) {
-      // Başka kart yok: kart değerlendirilmeden bırakılır, plan değişmez
-      s.queue.splice(s.pos, 1);
-      saveSession();
+    s.queue.splice(s.pos, 1);
+    s.revealed = false;
+    if (!othersLeft) { // başka kart yok: kart değerlendirilmeden bırakılır, plan değişmez
       finishSession();
       return;
     }
-    s.queue.splice(s.pos, 1);
     s.queue.push(c.id);
-    s.revealed = false;
-    saveSession();
+    saveSession().catch(showError);
     renderCard();
   }
 
-  function pauseSession() {
+  /* Seans saklanır; aynı gün aynı set seçilirse kaldığı yerden sürer. */
+  function quitSession() {
+    var s = S.session;
     saveSession().catch(showError);
-    show('home');
-    toast('Seans kaydedildi. “Devam et” ile kaldığın yerden sürdürebilirsin.');
+    if (!s.done) { show('home'); return; }
+    showDone(s, 'Bugünlük bu kadar', 'İlerlemen kaydedildi.', 'Çalışmaya devam et', function () { startDeck(s.deck); });
   }
 
   function finishSession() {
     var s = S.session;
-    var n = s.counts;
-    $('#done-stats').innerHTML =
-      '<div class="stat"><b>' + n.good + '</b><span>Biliyorum</span></div>' +
-      '<div class="stat"><b>' + n.hard + '</b><span>Zorlandım</span></div>' +
-      '<div class="stat"><b>' + n.again + '</b><span>Bilmiyorum</span></div>';
-    var p = SRS.plan(S.cards, S.settings, today(), '');
-    $('#done-msg').textContent = p.totalToday ?
-      (p.unlimited ? 'Sıradaki seans hazır: ' + p.dueInSession + ' tekrar, ' + p.newAllowed + ' yeni kelime.' :
-        'Bugün için ' + p.totalToday + ' kart daha var. İstersen yeni bir seans başlatabilirsin.') :
-      'Bugünkü tekrarların tamam. Bilmediğin kelimeler yarın yeniden gelecek.';
-    var more = $('#btn-done-more');
-    more.hidden = !p.totalToday;
-    more.textContent = 'Devam et (' + p.totalToday + ' kart)';
     S.session = null;
-    S.doneMore = 'cards';
     Store.setMeta('session', null).catch(showError);
+    var n = Decks.items(S.cards, s.deck).length;
+    showDone(s, 'Seti bitirdin', s.deck === 'weak' ?
+      (n ? 'Hâlâ zorlandığın ' + n + ' kelime var.' : 'Zorlandığın kelime kalmadı.') :
+      'Bu sette şimdilik yeni ya da zamanı gelen kart kalmadı. İstersen baştan tekrar edebilirsin; bu, tekrar günlerini ileri atmaz.',
+      n ? 'Baştan tekrar et (' + n + ' kart)' : '', function () { startDeck(s.deck, true); });
+  }
+
+  function showDone(s, title, msg, moreText, onMore) {
+    var n = s.counts;
+    renderDone(Decks.get(s.deck).name, title, [[n.good, 'Biliyorum'], [n.hard, 'Zorlandım'], [n.again, 'Bilmiyorum']], msg, moreText, onMore);
+  }
+
+  function renderDone(deckName, title, stats, msg, moreText, onMore) {
+    $('#done-deck').textContent = deckName;
+    $('#done-title').textContent = title;
+    $('#done-stats').innerHTML = stats.map(function (x) {
+      return '<div class="stat"><b>' + x[0] + '</b><span>' + x[1] + '</span></div>';
+    }).join('');
+    $('#done-msg').textContent = msg;
+    $('#btn-done-more').hidden = !moreText;
+    $('#btn-done-more').textContent = moreText;
+    S.onMore = onMore;
     show('done');
   }
 
@@ -440,7 +528,7 @@
     var c = S.byId[id];
     confirmBox('“' + c.word + '” kelimesinin ilerlemesi sıfırlansın mı? Kelime “Yeni” olur.').then(function (ok) {
       if (!ok) return;
-      c.srs = null; c.updatedAt = Date.now();
+      Decks.TRACKS.forEach(function (t) { c[t] = null; }); c.updatedAt = Date.now();
       Store.putCards([c]).then(function () { rerender(); toast('İlerleme sıfırlandı.'); });
     });
   }
@@ -512,19 +600,12 @@
       if (SRS.isDue(c, d) && SRS.hasContent(c)) n.due++;
       if (!SRS.hasContent(c)) n.missing++;
     });
-    var p = SRS.plan(S.cards, S.settings, d, '');
     var stat = function (v, l, cls) { return '<div class="stat' + (cls ? ' ' + cls : '') + '"><b>' + v + '</b><span>' + l + '</span></div>'; };
     $('#stats').innerHTML = stat(n.total, 'Toplam kelime', 'wide') + stat(n['new'], 'Yeni') + stat(n.learning, 'Öğreniliyor') +
       stat(n.learned, 'Öğrenildi') + stat(n.due, 'Bugün tekrar edilecek') +
-      (p.unlimited ? stat(p.newCards.length, 'Sırada bekleyen yeni kelime', 'wide') :
-        (p.newAllowed ? stat(p.newAllowed, 'Bugün eklenecek yeni', 'wide') : '')) +
       (n.missing ? stat(n.missing, 'İçerik eksik', 'wide') : '');
     var dt = drillTotals();
     if (dt.r + dt.w) $('#stats').innerHTML += stat(dt.r + ' / ' + (dt.r + dt.w), 'Alıştırmada doğru cevap', 'wide');
-    var f = $('#settings-form');
-    f.elements.sessionSize.value = S.settings.sessionSize;
-    f.elements.newPerDay.value = S.settings.newPerDay;
-    f.elements.unlimitedNew.checked = S.settings.unlimitedNew !== false;
     Store.getMeta('lastBackup').then(function (v) {
       $('#backup-info').textContent = v ? 'Son yedek: ' + new Date(v).toLocaleString('tr-TR') : 'Henüz yedek indirilmedi.';
     });
@@ -599,7 +680,7 @@
   }
 
   /* ---------- ZAMAN & FİİL ALIŞTIRMASI ----------
-   * 10 soru: zaman seçme (kelimeler/zaman-alistirmasi.json), V2/V3 sorma ve +ing / to kalıbı.
+   * Bitir denene kadar 10'arlı gruplarla sürer: zaman seçme (kelimeler/zaman-alistirmasi.json), V2/V3 sorma ve +ing / to kalıbı.
    * Sorular sabittir; sonuçlar IndexedDB'de "drill" olarak tutulur ve yedeğe girer. */
   var TENSE_URL = 'kelimeler/zaman-alistirmasi.json';
   var tenseItems = null;
@@ -630,16 +711,11 @@
     return scored.slice(0, n).map(function (x) { return x.q; });
   }
 
-  function verbParts(c) {
-    var p = (c.forms || '').split('|')[0].split('–').map(function (x) { return x.trim(); });
-    return p.length === 3 && p[0] && p[1] && p[2] ? p : null;
-  }
-
   function formQuestions() {
     var out = [], seen = {};
     S.cards.forEach(function (c) {
       if (!c.forms || (c.tags || []).indexOf('düzensiz fiil') < 0 || /\(past/.test(c.word)) return;
-      var p = verbParts(c);
+      var p = Decks.verbParts(c);
       if (!p || seen[p[0]]) return;
       seen[p[0]] = true;
       var v1 = p[0].split(' ')[0];
@@ -664,7 +740,7 @@
     var out = [];
     S.cards.forEach(function (c) {
       if (!PAT_OPTS[c.pattern]) return;
-      var w = c.word.split(' (')[0];
+      var w = Decks.patternWord(c);
       out.push({
         id: 'p:' + Store.norm(w), kind: 'Fiil kalıbı · ardından ne gelir?',
         q: w + ' + ___ ?', hint: c.meaning,
@@ -675,29 +751,37 @@
     return out;
   }
 
-  function startDrill() {
+  var DRILL_NAME = { tense: 'Zamanlar', all: 'Karışık test' };
+
+  /* Sıradaki 10 soru. kind: 'tense' yalnızca zaman soruları, 'all' hepsi karışık */
+  function drillBatch(items, kind) {
+    var tq = items.map(function (t) {
+      return { id: 'z:' + t.id, kind: 'Zaman seç · doğru hâli hangisi?', q: t.q, hint: '(' + t.verb + ')',
+        options: shuffle(t.options), answer: t.options[t.answer], why: t.tense + ': ' + t.why };
+    });
+    if (kind === 'tense') return shuffle(pick(tq, 10));
+    var fq = formQuestions(), pq = patternQuestions();
+    var qs = pick(tq, 5).concat(pick(fq, 3), pick(pq, 2));
+    if (qs.length < 10) {
+      var rest = tq.concat(fq, pq).filter(function (q) { return qs.indexOf(q) < 0; });
+      qs = qs.concat(pick(rest, 10 - qs.length));
+    }
+    return shuffle(qs);
+  }
+
+  function startDrill(kind) {
     loadTense().then(function (items) {
-      var tq = items.map(function (t) {
-        return { id: 'z:' + t.id, kind: 'Zaman seç · doğru hâli hangisi?', q: t.q, hint: '(' + t.verb + ')',
-          options: shuffle(t.options), answer: t.options[t.answer], why: t.tense + ': ' + t.why };
-      });
-      var fq = formQuestions(), pq = patternQuestions();
-      var qs = pick(tq, 5).concat(pick(fq, 3), pick(pq, 2));
-      if (qs.length < 10) {
-        var rest = tq.concat(fq, pq).filter(function (q) { return qs.indexOf(q) < 0; });
-        qs = qs.concat(pick(rest, 10 - qs.length));
-      }
-      if (!qs.length) { toast('Alıştırma soruları yüklenemedi.'); return; }
-      S.drillRun = { qs: shuffle(qs), pos: 0, right: 0, answered: false };
+      var qs = drillBatch(items, kind);
+      if (!qs.length) { toast('Test soruları yüklenemedi. İnternet bağlantını kontrol et.'); return; }
+      S.drillRun = { kind: kind, items: items, qs: qs, pos: 0, right: 0, wrong: 0, answered: false };
       show('drill');
       renderDrill();
-    });
+    }).catch(showError);
   }
 
   function renderDrill() {
-    var r = S.drillRun, q = r.qs[r.pos];
-    $('#drill-progress').textContent = (r.pos + 1) + ' / ' + r.qs.length;
-    $('#drill-bar').style.width = Math.round(r.pos / r.qs.length * 100) + '%';
+    var r = S.drillRun, q = r.qs[r.pos], n = r.right + r.wrong;
+    $('#drill-progress').textContent = DRILL_NAME[r.kind] + ' · ' + (n + 1) + '. soru' + (n ? ' · ' + r.right + ' doğru' : '');
     $('#drill-kind').textContent = q.kind;
     $('#drill-q').innerHTML = esc(q.q).replace('___', '<span class="blank">___</span>');
     $('#drill-hint').textContent = q.hint || '';
@@ -716,7 +800,7 @@
     if (chosen === undefined) return;
     r.answered = true;
     var ok = chosen === q.answer;
-    if (ok) r.right++;
+    if (ok) r.right++; else r.wrong++;
     $$('.drill-opt').forEach(function (b) {
       var o = q.options[+b.dataset.i];
       b.disabled = true;
@@ -739,16 +823,16 @@
     var r = S.drillRun;
     if (!r || !r.answered) return;
     r.pos++;
-    if (r.pos < r.qs.length) { renderDrill(); return; }
-    var n = r.qs.length;
+    if (r.pos >= r.qs.length) { r.qs = drillBatch(r.items, r.kind); r.pos = 0; }
+    renderDrill();
+  }
+
+  function quitDrill() {
+    var r = S.drillRun;
     S.drillRun = null;
-    $('#done-stats').innerHTML = '<div class="stat"><b>' + r.right + '</b><span>Doğru</span></div>' +
-      '<div class="stat"><b>' + (n - r.right) + '</b><span>Yanlış</span></div>';
-    $('#done-msg').textContent = 'Yanlış yaptıkların sonraki alıştırmalarda daha sık çıkar.';
-    $('#btn-done-more').hidden = false;
-    $('#btn-done-more').textContent = 'Yeni 10 soru';
-    S.doneMore = 'drill';
-    show('done');
+    if (!r || !(r.right + r.wrong)) { show('home'); return; }
+    renderDone(DRILL_NAME[r.kind], 'Bugünlük bu kadar', [[r.right, 'Doğru'], [r.wrong, 'Yanlış']],
+      'Yanlış yaptıkların sonraki testlerde daha sık çıkar.', 'Teste devam et', function () { startDrill(r.kind); });
   }
 
   function drillTotals() {
@@ -764,7 +848,7 @@
       S.drill = r[3] || {};
       S.settings = Object.assign({}, Store.DEFAULT_SETTINGS, r[1] || {});
       S.session = r[2] || null;
-      if (S.session && S.session.day !== today()) S.session = null; // dünden kalan seans
+      if (S.session && (S.session.day !== today() || !Decks.get(S.session.deck))) S.session = null; // dünden veya eski sürümden kalan seans
       index();
     });
   }
@@ -844,10 +928,18 @@
     });
     $$('[data-go]').forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.go); }); });
 
-    $('#btn-start').addEventListener('click', function () { startSession(currentMode()); });
-    $('#btn-extra').addEventListener('click', function () { startSession('extra'); });
-    $('#btn-drill').addEventListener('click', startDrill);
-    $('#btn-drill-quit').addEventListener('click', function () { S.drillRun = null; show('home'); });
+    $('#home-decks').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-deck], [data-drill], [data-dir]');
+      if (!b) return;
+      if (b.dataset.deck) startDeck(b.dataset.deck);
+      else if (b.dataset.drill) startDrill(b.dataset.drill);
+      else setDirection(b.dataset.dir);
+    });
+    $('#topic-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if ($('#topic').value) startDeck($('#topic').value);
+    });
+    $('#btn-drill-quit').addEventListener('click', quitDrill);
     $('#btn-drill-next').addEventListener('click', nextDrill);
     $('#drill-options').addEventListener('click', function (e) {
       var b = e.target.closest('.drill-opt');
@@ -858,35 +950,23 @@
       if (e.ctrlKey || e.metaKey || e.altKey) return;
       if (/^[1-4]$/.test(e.key)) { e.preventDefault(); answerDrill(+e.key - 1); }
       else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); nextDrill(); }
-      else if (e.key === 'Escape') { e.preventDefault(); S.drillRun = null; show('home'); }
+      else if (e.key === 'Escape') { e.preventDefault(); quitDrill(); }
     });
-    $$('input[name=mode]').forEach(function (r) { r.addEventListener('change', renderHome); });
-    $('#study-tag').addEventListener('change', renderHome);
-    $('#new-source').addEventListener('change', function (e) {
-      S.settings.newSource = e.target.value;
-      Store.setMeta('settings', S.settings).then(renderHome).catch(showError);
-    });
-    $$('input[name=dir]').forEach(function (r) {
-      r.addEventListener('change', function () {
-        S.settings.direction = r.value;
-        Store.setMeta('settings', S.settings);
-      });
-    });
-
     $('#btn-show').addEventListener('click', reveal);
     $$('[data-rate]').forEach(function (b) { b.addEventListener('click', function () { rateCurrent(b.dataset.rate); }); });
     $('#btn-skip').addEventListener('click', skipCurrent);
-    $('#btn-pause').addEventListener('click', pauseSession);
+    $('#btn-pause').addEventListener('click', quitSession);
     $('#btn-done-home').addEventListener('click', function () { show('home'); });
-    $('#btn-done-more').addEventListener('click', function () {
-      if (S.doneMore === 'drill') startDrill(); else startSession(currentMode());
-    });
+    $('#btn-done-more').addEventListener('click', function () { if (S.onMore) S.onMore(); });
     $('#btn-fix').addEventListener('click', function () { var c = currentCard(); if (c) openEdit(c.id); });
     $('#btn-speak').addEventListener('click', function () {
       var c = currentCard();
       if (!c || !window.speechSynthesis) return;
-      if (S.session.direction === 'tr-en' && !S.session.revealed) return;
-      var u = new SpeechSynthesisUtterance(c.word);
+      var key = S.session.deck, said = c.word, parts = Decks.verbParts(c);
+      if (key === 'verbs' && parts) said = S.session.revealed ? parts.join(', ').replace(/\//g, ' or ') : parts[0];
+      else if (key === 'patterns') said = Decks.patternWord(c);
+      else if (S.settings.direction === 'tr-en' && !S.session.revealed) return;
+      var u = new SpeechSynthesisUtterance(said);
       u.lang = 'en-US';
       speechSynthesis.cancel(); speechSynthesis.speak(u);
     });
@@ -902,7 +982,7 @@
         e.preventDefault(); rateCurrent({ '1': 'again', '2': 'hard', '3': 'good' }[k]);
       } else if (S.session.revealed && (k === ' ' || k === 'Enter')) { e.preventDefault(); }
       else if (k === 'g' || k === 'G' || k === 's' || k === 'S') { e.preventDefault(); skipCurrent(); }
-      else if (k === 'Escape') { e.preventDefault(); pauseSession(); }
+      else if (k === 'Escape') { e.preventDefault(); quitSession(); }
     });
 
     // Kelimelerim
@@ -960,15 +1040,6 @@
     });
 
     // İlerlemem
-    $('#settings-form').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var f = e.target;
-      var size = Math.round(+f.elements.sessionSize.value), np = Math.round(+f.elements.newPerDay.value);
-      if (!(size >= 1 && size <= 100) || !(np >= 0 && np <= 100)) { toast('Değerler 1–100 (yeni kelime için 0–100) arasında olmalı.'); return; }
-      S.settings.sessionSize = size; S.settings.newPerDay = np;
-      S.settings.unlimitedNew = f.elements.unlimitedNew.checked;
-      Store.setMeta('settings', S.settings).then(function () { toast('Ayarlar kaydedildi.'); renderProgress(); });
-    });
     $('#btn-export').addEventListener('click', exportBackup);
     $('#restore-file').addEventListener('change', function (e) {
       var file = e.target.files[0];
@@ -1004,7 +1075,7 @@
   }
 
   /* Sürüm kontrolü: sunucuda daha yeni sürüm varsa yenileme önerir (tarayıcı önbelleği eski kodu tutabilir). */
-  var APP_VERSION = '1.6';
+  var APP_VERSION = '1.7';
   function checkVersion() {
     if (!window.fetch || location.protocol === 'file:') return;
     fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; })
@@ -1018,7 +1089,7 @@
     checkVersion();
     bind();
     if (!window.indexedDB) {
-      $('#home-msg').textContent = 'Bu tarayıcı IndexedDB desteklemiyor; veriler kaydedilemez.';
+      homeMsg('Bu tarayıcı IndexedDB desteklemiyor; veriler kaydedilemez.');
       return;
     }
     loadAll().then(seedIfNeeded).then(function () {
@@ -1028,7 +1099,7 @@
       document.documentElement.dataset.ready = '1';
     }).catch(function (e) {
       showError(e);
-      $('#home-msg').textContent = 'Veriler açılamadı. Gizli sekmede veya kısıtlı modda olabilirsin.';
+      homeMsg('Veriler açılamadı. Gizli sekmede veya kısıtlı modda olabilirsin.');
     });
   }
 
